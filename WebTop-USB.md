@@ -11,8 +11,7 @@
 
 **WebTop USB** is a Wi-Fi Wireless Access Point add-on device, which can be used in combination with certain SoftRF Editions, such as:<br>
 * [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
-* [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ,
-* [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) ,
+* [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) , <!-- * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) , -->
 * [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ,
 * [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) .
 
