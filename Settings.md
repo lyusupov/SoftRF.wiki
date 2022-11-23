@@ -8,12 +8,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Legacy** <sup>2</sup> - [Air V6](https://pastebin.com/YK2f8bfm) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **OGNTP** &nbsp; - [OGN Tracking Protocol](http://wiki.glidernet.org/ogn-tracking-protocol) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](https://global-uploads.webflow.com/5d56c24810fbfdbe08b488cd/5fce83cb59b87b89c2407997_Protocol.pdf) <!-- (http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf)--> ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** <sup>3</sup>&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAT** <sup>4</sup> &nbsp;&nbsp;&nbsp;&nbsp; - [ADS-B @ 978 MHz](https://en.wikipedia.org/wiki/Automatic_dependent_surveillance_%E2%80%93_broadcast#Universal_Access_Transceiver_(UAT)) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **1090ES** <sup>5</sup> - [ADS-B @ 1090 MHz](https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast#1090_MHz_extended_squitter).<br>
 
-<sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
+<sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
 <sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;<br>
@@ -58,7 +58,7 @@ Your aircraft type.
 
 ### Tx Power
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Full** - transmit position beacons at rated power (limited by regional regulations) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Full** - transmit position beacons at rated power **(limited by [regional](https://github.com/lyusupov/SoftRF/wiki/Settings#region-6) regulations)** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** - transmit position beacons at 2 dBm or less ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp; - disable transmitter.<br>
 
@@ -84,9 +84,9 @@ Applicable for Standalone Edition only.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>10</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar software as well).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>10</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar and LK8000 software as well).<br>
 
-<sup>9</sup> - mode selection is available for SoftRF firmware running on ESP32 platform only.<br>
+<sup>9</sup> - mode selection is available for SoftRF firmware running on ESP32 and ESP32-S3 platforms only. ESP32 can do either Bluetooth SPP or LE ; ESP32-S3 can operate in LE mode only.<br>
 <sup>10</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
@@ -104,7 +104,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **TCP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (TCP source port 2000) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>11</sup><br>
 
-<sup>11</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>11</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3 and nRF52 platforms only.
 
 ### GDL90
 
@@ -113,7 +113,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>12</sup><br>
 
-<sup>12</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>12</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3 and nRF52 platforms only.
 
 ### Dump1090
 
@@ -121,7 +121,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-4) Bluetooth. <sup>13</sup><br>
 
-<sup>13</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32 and nRF52 platforms only.
+<sup>13</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3 and nRF52 platforms only.
 
 ### Power save
 
@@ -162,10 +162,11 @@ Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/fil
 
 This feature is available in recent [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
 It is applicable for certain platforms only:
-- ESP32
+- ESP32 and ESP32-S3
 - nRF52
-- CC1352R
+- CC1352R and CC1312R
 - RP2040
+- STM32WLE5
 
 Access to the hexadecimal key on the ESP32 is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
 
