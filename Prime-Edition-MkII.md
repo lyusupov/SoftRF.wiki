@@ -76,7 +76,7 @@ In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tre
 
 ## Certificates
 
-**TTGO T-Beam V1.1** has the following certificate of compliance :
+Effective from July 26th of year 2022 the **TTGO T-Beam V1.1** has the following certificate of compliance :
 
 * (US) FCC ID : [2ASYE-T-BEAM](https://fccid.io/2ASYE-T-BEAM)
 
