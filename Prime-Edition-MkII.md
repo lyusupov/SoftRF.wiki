@@ -10,8 +10,8 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-on-t-beam-board) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
-* [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-on-t-beam-board) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) -->
+* [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
 
@@ -180,7 +180,7 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Additional information on T-Beam board
 
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1265)
-2. Schematics: [V07](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V0.7.pdf)&nbsp;,&nbsp;[V10](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.0.pdf)&nbsp;,&nbsp;[V11](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.1.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+2. Schematics: [V07](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V0.7.pdf)&nbsp;,&nbsp;[V10](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.0.pdf)&nbsp;,&nbsp;[V11](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.1.pdf)
 3. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
