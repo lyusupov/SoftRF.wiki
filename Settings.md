@@ -160,10 +160,10 @@ A 128-bit hexadecimal key that is in use to encrypt an aircraft position informa
 Use a key provided by your gliding contest organizer.<br>
 Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/files/6_3_1_bussiness_plan_for_secure_igc_flight_data_trackers_v1.5.pdf) document for more information.
 
-This feature is available in recent [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
-It is applicable for certain platforms only:
+This feature is available since [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
+It is applicable for certain hardware platforms only:
 - ESP32 and ESP32-S3
-- nRF52
+- nRF52840
 - CC1352R and CC1312R
 - RP2040
 - STM32WLE5
