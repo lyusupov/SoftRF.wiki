@@ -4,8 +4,9 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-3)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#certificates) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
-* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
 * [Air pressure option](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#air-pressure-option)
 * [Comparison with Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#comparison-with-prime-edition-mkii)
@@ -88,6 +89,12 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Certificates
+
+Effective from November 16th of year 2022 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) the **LilyGO T-Echo** has the following certificate of compliance :
+
+* (US) FCC ID : [2ASYE-T-ECHO](https://fccid.io/2ASYE-T-ECHO)
 
 ## Operating range
 
