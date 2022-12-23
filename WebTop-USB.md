@@ -5,6 +5,7 @@
 
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#quick-start)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#additional-information)
 
 <br>
@@ -13,7 +14,8 @@
 * [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
 * [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) , <!-- * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) , -->
 * [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ,
-* [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) .
+* [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ,
+* [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) .
 
 The **WebTop USB** provides a Web interface and data transport to:
 * monitor status of connected SoftRF device , and
@@ -77,6 +79,10 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 1|LilyGO&#174; 4 pin cable|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-4.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DdLiquf)
 2|'noname' NEO-6M GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-2.jpg" height="266" width="317">|[AliExpress](https://www.aliexpress.com/item/32647149909.html)
+
+## Quick start
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB.-Quick-start) to start operating with your delivered **T-Dongle** board.
 
 ## Additional information
 
