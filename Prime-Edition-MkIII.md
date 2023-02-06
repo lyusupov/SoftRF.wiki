@@ -1,12 +1,13 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)
 
-
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#compatibility-1)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#settings)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
+
+<br>
 
 TBD
 
@@ -27,20 +28,24 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+## Supreme vs Classic
+
+This is a picture of the T-Beam **Classic** and T-Beam **Supreme**, side by side:
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-11.jpg)
 
 ## Disclaimer
 
-
 SoftRF firmware for Prime Edition Mark III is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
- 
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with TTGO T-Beam board. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of TTGO T-Beam in the firmware at any time.
 
 For the time being ( Feb '23 ) there were **no** critical hardware issues reported for current version of the T-Beam board. However things my change over the time...<br>
 If you have issues with bringing up your new T-Beam or just not happy with the board - be prepared to execute your Purchase Protection plan.
-
 
 ## Bill of materials
 
@@ -63,6 +68,33 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-M
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Components
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
+
+## GNSS
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-13.jpg)
+
+## Buttons
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-10.jpg)
+
+### Power (PWR) button function
+
+When unit is **Off**:<br>
+- press, wait then release Power button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release Power button to scroll onto next OLED information page, or
+- press and keep holding Power button for 2-3 seconds to turn the unit **Off**.
+
+## LEDs
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-12.jpg)
+
+User LED flashes when built-in GNSS module has proper satellites fix.<br>
 
 ## Optional equipment
 
