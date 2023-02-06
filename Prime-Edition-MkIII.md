@@ -12,6 +12,7 @@
 TBD
 
 ## Compatibility <sup>1</sup>
+
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
 Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
@@ -36,6 +37,27 @@ This is a picture of the T-Beam **Classic** and T-Beam **Supreme**, side by side
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-11.jpg)
 
+<br>
+
+Component|Classic|Supreme|
+---|---|---
+SoC|ESP32|ESP32-S3
+Flash|4 MB|**8** MB
+PSRAM|8 MB|8 MB
+Wi-Fi|802.11 b/g/n|802.11 b/g/n
+Bluetooth|4.2 **Classic** and LE|5 LE only
+sub-1GHz radio|SX1276 or SX1262|SX1262
+PMU|AXP192|**AXP2101**
+Battery|18650 Li-Ion|18650 Li-Ion
+GNSS|Ublox NEO-6 or NEO-8|**Ublox-M10** or Quectel L76K
+Display|optional 0.96" OLED|built-in **1.3"** OLED
+USB||**2.0 FS<br>Client/Host**
+Air pressure sensor||**BME280**
+IMU||**QMI8658**
+Magnetometer||**QMC6310**
+RTC||**PCF8563**
+Card||**micro-SD**
+
 ## Disclaimer
 
 SoftRF firmware for Prime Edition Mark III is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
@@ -51,7 +73,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|TBD|TBD
+1|LilyGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
 2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
@@ -69,7 +91,7 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-M
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
-## Components
+## Hardware components
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
 
