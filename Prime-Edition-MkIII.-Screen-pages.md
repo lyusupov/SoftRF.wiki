@@ -1,0 +1,45 @@
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro)
+* [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load)
+
+Regardless of the screen page being selected, the **Prime Edition Mark III** does execute the same background tasks all the time.<br>
+It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Prime Mark III** by Wi-Fi or Bluetooth LE - it is safe to switch the **Mark III** into 'Status', 'Baro' or 'G load' screen mode and you will not loose anything this case.
+
+## Radio
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)
+
+**ID** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - unique device ID of this **Prime Mark III** unit<br>
+**PROTOCOL** - current radio protocol in use<br>
+**RX** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - radio packets received<br>
+**TX** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - radio packets transmitted<br>
+
+## Status
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)
+
+**ACFTS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - a number of aircrafts 'in sight'<br>
+**SATS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - a number of satellites in use<br>
+**FIX** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - indicates if the device has a positive GNSS fix<br>
+**UPTIME** &nbsp;&nbsp;&nbsp;&nbsp; - time since power on or reset<br>
+**BAT** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - battery voltage<br>
+
+## Text
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+
+## Baro
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
+
+**ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
+
+## G load
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-8.jpg)
+
+**ATTENTION**:
+1. 'G load' page is not available when the IMU sensor is missing ;
+2. **uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
