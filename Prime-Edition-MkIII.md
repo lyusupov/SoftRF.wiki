@@ -5,11 +5,16 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#settings)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 
 <br>
 
-TBD
+**Prime Edition Mark III** is a direct successor of SoftRF [**Prime Edition Mark II**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+
+**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam Supreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ## Compatibility <sup>1</sup>
 
@@ -42,21 +47,39 @@ This is a picture of the T-Beam **Classic** and T-Beam **Supreme**, side by side
 Component|Classic|Supreme|
 ---|---|---
 SoC|ESP32|ESP32-S3
-Flash|4 MB|**8** MB
+LF clock source||**32K XTAL**
+Flash memory|4 MB|**8** MB
 PSRAM|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **Classic** and LE|5 LE only
 sub-1GHz radio|SX1276 or SX1262|SX1262
 PMU|AXP192|**AXP2101**
 Battery|18650 Li-Ion|18650 Li-Ion
-GNSS|Ublox NEO-6 or NEO-8|**Ublox-M10** or Quectel L76K
+GNSS|Ublox NEO-6 or NEO-8|**Ublox M10** or Quectel L76K
 Display|optional 0.96" OLED|built-in **1.3"** OLED
 USB||**2.0 FS<br>Client/Host**
-Air pressure sensor||**BME280**
+Air pressure sensor||**BME280** <sup>2</sup>
 IMU||**QMI8658**
 Magnetometer||**QMC6310**
 RTC||**PCF8563**
-Card||**micro-SD**
+Card||**micro-SD** _(SPI only)_
+
+<sup>2</sup> - some of the LilyGO&#174; T-Beam product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order.
+
+## Air pressure option
+
+SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [International Standard Atmosphere (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
+
+The values from (optional) Bosch air pressure sensor are in use for:
+1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>3</sup>
+2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Badge**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc... ;
+3) reporting of your aircraft Pressure Altitude on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. This value can be used as the altitude backup source when your primary instrument is inoperative ;
+4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
+
+Is it a lot? Probably, not much...<br>
+However, the sensor option costs only a fraction of the **T-Beam** full price. It is up to you to decide - does this option has a worth for you or it does not.
+
+<sup>3</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
 ## Disclaimer
 
@@ -73,14 +96,14 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
-2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
+1|LilyGO&#174; T-Beam <sup>4</sup><!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
+2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
-<sup>1</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<sup>2</sup> - avoid purchasing of **T-Beam** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-s3) by yourself<br>
+<!-- <sup>2</sup> - avoid purchasing of **T-Beam** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-s3) by yourself<br> -->
 <br>
 
 ## Quick start
@@ -92,6 +115,11 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-M
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 ## Hardware components
+
+SoftRF **Prime Mark III** is an assembly of three major components:
+* LilyGO&#174; T-Beam Supreme Main board ;
+* LilyGO&#174; T-Beam S3 Core board ;
+* acrylic chassis.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
 
@@ -117,6 +145,17 @@ When unit is **On**:<br>
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-12.jpg)
 
 User LED flashes when built-in GNSS module has proper satellites fix.<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+T-Beam variant|Ublox M10|Quectel L76K
+---|---|--- 
+Active mode|<p align="center">TBD</p>|<p align="center">TBD</p>
+Power off|<p align="center">TBD</p>|<p align="center">TBD</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 ## Optional equipment
 
