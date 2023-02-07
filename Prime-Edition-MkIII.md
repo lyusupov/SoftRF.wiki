@@ -46,6 +46,7 @@ This is a picture of the T-Beam **Classic** and T-Beam **Supreme**, side by side
 
 Component|Classic|Supreme|
 ---|---|---
+First appearance|2018|2023
 SoC|ESP32|ESP32-S3
 LF clock source||**32K XTAL**
 Flash memory|4 MB|**8** MB
@@ -73,8 +74,8 @@ SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_
 The values from (optional) Bosch air pressure sensor are in use for:
 1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>3</sup>
 2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Badge**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc... ;
-3) reporting of your aircraft Pressure Altitude on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. This value can be used as the altitude backup source when your primary instrument is inoperative ;
-4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
+3) reporting of your aircraft Pressure Altitude on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) screen. This value can be used as the altitude backup source when your primary instrument is inoperative ;
+4) reporting of the atmosphere pressure value on the [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) screen. You can monitor it while on the ground to anticipate any upcoming weather change. 
 
 Is it a lot? Probably, not much...<br>
 However, the sensor option costs only a fraction of the **T-Beam** full price. It is up to you to decide - does this option has a worth for you or it does not.
@@ -139,6 +140,29 @@ When unit is **Off**:<br>
 When unit is **On**:<br>
 - press and release Power button to scroll onto next OLED information page, or
 - press and keep holding Power button for 2-3 seconds to turn the unit **Off**.
+
+## Screen pages
+
+There are five different screens available:
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>5</sup>
+* [G load](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#g-load)
+
+<sup>5</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
+
+One can use [Power button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#power-pwr-button-function) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-8.jpg)|
+
+<br>
 
 ## LEDs
 
