@@ -1,8 +1,8 @@
-* [Radio](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radio)
-* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
-* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
-* [Baro](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#baro)
-* [G load](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#g-load)
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro)
+* [G load](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#g-load)
 
 Regardless of the screen page being selected, the **Prime Edition Mark III** does execute the same background tasks all the time.<br>
 It means that, when your primary traffic display is the XCSoar or LK8000 app running on a mobile device connected to the **Prime Mark III** by Wi-Fi or Bluetooth LE - it is safe to switch the **Mark III** into 'Status', 'Baro' or 'G load' screen mode and you will not loose anything this case.
