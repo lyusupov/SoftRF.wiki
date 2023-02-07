@@ -108,7 +108,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII.-Quick-start) to start operating with your delivered **Prime MkIII** board.
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Quick-start) to start operating with your delivered **Prime MkIII** board.
 
 ## Settings
 
