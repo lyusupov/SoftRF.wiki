@@ -12,7 +12,7 @@
 
 5. A page like this should come up:<br>
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/PE2_QS_p1.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)
 
 <br>
 
