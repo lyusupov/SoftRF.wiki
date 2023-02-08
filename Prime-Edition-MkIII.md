@@ -36,11 +36,23 @@ No "bells and whistles" so far.
 
 ## Supreme vs Classic
 
-This is a picture of the T-Beam **Classic** and T-Beam **Supreme**, side by side:
+These are the pictures of a T-Beam **Classic** and T-Beam **Supreme**, side by side.
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Top**
 
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-11.jpg)
+
+<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Bottom**
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-18.jpg)
 
 <br>
 
@@ -128,6 +140,10 @@ SoftRF **Prime Mark III** is an assembly of three major components:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-13.jpg)
 
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-19.jpg)
+
 ## Buttons
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-10.jpg)
@@ -169,6 +185,14 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-12.jpg)
 
 User LED flashes when built-in GNSS module has proper satellites fix.<br>
+
+## Aircrafts database
+
+The **Prime Edition Mark III** is able to use internal flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-17.jpg)
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Aircrafts-database).
 
 ## Battery life
 
