@@ -40,7 +40,7 @@ These are the pictures of a T-Beam **Classic** and T-Beam **Supreme**, side by s
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Top**
+&nbsp;&nbsp;&nbsp;&nbsp;**Front view**
 
 <br>
 
@@ -48,7 +48,7 @@ These are the pictures of a T-Beam **Classic** and T-Beam **Supreme**, side by s
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Bottom**
+&nbsp;&nbsp;&nbsp;&nbsp;**Rear view**
 
 <br>
 
@@ -136,9 +136,13 @@ SoftRF **Prime Mark III** is an assembly of three major components:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
 
-## GNSS
+## GNSS receiver
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-13.jpg)
+
+<br>
+
+One may see the GNSS receiver model on a WebUI page:
 
 <br>
 
@@ -185,6 +189,14 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-12.jpg)
 
 User LED flashes when built-in GNSS module has proper satellites fix.<br>
+
+## Serial port
+
+3.3 Volt logic serial data is available on the dedicated port or the pin header:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-21.jpg)
+
+One can use the WebUI [Settings page](https://github.com/lyusupov/SoftRF/wiki/Settings#nmea-output) to redirect NMEA/GDL90/D1090 output onto the Serial port/pins.
 
 ## Aircrafts database
 
