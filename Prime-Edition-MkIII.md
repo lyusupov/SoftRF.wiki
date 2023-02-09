@@ -36,7 +36,7 @@ No "bells and whistles" so far.
 
 ## Supreme vs Classic
 
-These are the pictures of a T-Beam **Classic** and T-Beam **Supreme**, side by side.
+These are the pictures of a T-Beam [**Classic**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) and T-Beam **Supreme**, side by side.
 
 <br>
 
@@ -56,7 +56,7 @@ These are the pictures of a T-Beam **Classic** and T-Beam **Supreme**, side by s
 
 <br>
 
-Component|Classic|Supreme|
+Component|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|Supreme|
 ---|---|---
 First appearance|2018|2023
 SoC|ESP32|ESP32-S3
