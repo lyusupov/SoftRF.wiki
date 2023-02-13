@@ -1,10 +1,19 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#compatibility-1)
+* [Supreme vs Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#supreme-vs-classic)
+* [Air pressure option](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#settings)
+* [Hardware components](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#hardware-components)
+* [GNSS receiver](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#gnss-receiver)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#buttons)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#screen-pages)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#leds)
+* [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#serial-port)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#aircrafts-database)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 
@@ -58,24 +67,24 @@ These are the pictures of a T-Beam [**Classic**](https://github.com/lyusupov/Sof
 
 Component|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|Supreme|
 ---|---|---
-First appearance|2018|2023
-SoC|ESP32|ESP32-S3
-LF clock source||**32K XTAL**
-Flash memory|4 MB|**8** MB
+First appearance|2018|**2023**
+SoC|ESP32|ESP32-**S3**
+LF clock source||**`32K XTAL`**
+Flash memory|4 MB|**`8 MB`**
 PSRAM|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n
-Bluetooth|4.2 **Classic** and LE|5 LE only
+Bluetooth|4.2 **`Classic`** and LE|5 LE only
 sub-1GHz radio|SX1276 or SX1262|SX1262
-PMU|AXP192|**AXP2101**
+PMU|AXP192|**`AXP2101`**
 Battery|18650 Li-Ion|18650 Li-Ion
-GNSS|Ublox NEO-6 or NEO-8|**Ublox M10** or Quectel L76K
-Display|optional 0.96" OLED|built-in **1.3"** OLED
-USB||**2.0 FS<br>Client/Host**
-Air pressure sensor||**BME280** <sup>2</sup>
-IMU||**QMI8658**
-Magnetometer||**QMC6310**
-RTC||**PCF8563**
-Card||**micro-SD** _(SPI only)_
+GNSS|Ublox NEO-6 or NEO-8|**`Ublox M10`** or Quectel L76K
+Display|optional 0.96" OLED|built-in **`1.3" OLED`**
+USB||**`2.0 FS`**<br>**`Client/Host`**
+Air pressure sensor||**`BME280`** <sup>2</sup>
+IMU||**`QMI8658`**
+Magnetometer||**`QMC6310`**
+RTC||**`PCF8563`**
+Card||**`micro-SD`** _(SPI only)_
 
 <sup>2</sup> - some of the LilyGO&#174; T-Beam product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order.
 
@@ -159,7 +168,9 @@ When unit is **Off**:<br>
 
 When unit is **On**:<br>
 - press and release Power button to scroll onto next OLED information page, or
-- press and keep holding Power button for 2-3 seconds to turn the unit **Off**.
+- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
 ## Screen pages
 
