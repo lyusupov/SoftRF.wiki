@@ -112,7 +112,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174; T-Beam <sup>4</sup><!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
+1|LilyGO&#174;<br>T-Beam "Supreme" <sup>4</sup><!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
 2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
@@ -140,6 +140,10 @@ SoftRF **Prime Mark III** is an assembly of three major components:
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
 
 ## GNSS receiver
+
+The T-Beam Core board is supplied with either:
+* advanced Ublox MAX-M10S GNSS module or
+* budget Quectel L76K GNSS module.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-13.jpg)
 
@@ -224,7 +228,7 @@ Operating time from a full charge depends on your actual battery capacity.
 
 ## Optional equipment
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Prime Mark II**.
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Prime Mark III**.
 
 <p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
 
