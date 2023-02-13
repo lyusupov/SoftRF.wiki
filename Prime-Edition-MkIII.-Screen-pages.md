@@ -28,13 +28,21 @@ It means that, when your primary traffic display is the XCSoar or LK8000 app run
 
 ## Text
 
+In this example, a traffic object _(the first one out of two)_ is at `7 o'clock` _(relative to the current GNSS ground track)_, `0.8 km` out and `262 meters` below of the SoftRF carrier aircraft. The air traffic type is `Glider`:
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+
+One may see this picture when there is no any traffic around:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-22.jpg)
 
 ## Baro
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
 
-**ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
+**ATTENTION**: 
+1. 'Baro' page is not available when the air pressure sensor is missing ;
+2. reported values may deviate from true values at any time.
 
 ## G load
 
