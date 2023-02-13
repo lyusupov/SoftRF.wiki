@@ -59,7 +59,7 @@ These are the pictures of a T-Beam [**Classic**](https://github.com/lyusupov/Sof
 
 <br>
 
-Component|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|Supreme|
+&nbsp;|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|Supreme|
 ---|---|---
 First appearance|2018|**2023**
 SoC|ESP32|ESP32-**S3**
@@ -197,7 +197,13 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-12.jpg)
 
-User LED flashes when built-in GNSS module has proper satellites fix.<br>
+System LED|Power status
+---|---
+ON|Supply power is ON and good
+OFF|Supply power is OFF
+Flashing|Low battery voltage
+
+**User LED** flashes when built-in GNSS module has proper satellites fix.<br>
 
 ## Serial port
 
