@@ -47,19 +47,13 @@ No "bells and whistles" so far.
 
 These are the pictures of a T-Beam [**Classic**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) and T-Beam **Supreme**, side by side.
 
-<br>
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Front view**
-
-<br>
+### Front view
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-11.jpg)
 
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Rear view**
-
-<br>
+### Rear view
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-18.jpg)
 
