@@ -23,7 +23,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam Supreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam S<sup>3</sup>upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ## Compatibility <sup>1</sup>
 
@@ -42,6 +42,8 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
 
 ## Supreme vs Classic
 
@@ -112,7 +114,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam "Supreme" <sup>4</sup><!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
+1|LilyGO&#174;<br>T-Beam S<sup>3</sup>upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
 2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
@@ -133,17 +135,17 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 ## Hardware components
 
 SoftRF **Prime Mark III** is an assembly of three major components:
-* LilyGO&#174; T-Beam Supreme Main board ;
-* LilyGO&#174; T-Beam S3 Core board ;
-* acrylic chassis.
+* LilyGO&#174; T-Beam Supreme V3.x Main board ;
+* LilyGO&#174; T-Beam S3 Core V3.x board ;
+* an acrylic chassis.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-14.jpg)
 
 ## GNSS receiver
 
 The T-Beam Core board is supplied with either:
-* advanced Ublox MAX-M10S GNSS module or
-* budget Quectel L76K GNSS module.
+* the world superior Ublox MAX-M10S GNSS module or
+* a budget Quectel L76K GNSS module.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-13.jpg)
 
@@ -154,6 +156,8 @@ One may see the GNSS receiver model on a WebUI page:
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-19.jpg)
+
+<br>
 
 ## Buttons
 
@@ -169,6 +173,8 @@ When unit is **On**:<br>
 - press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
+
+<br>
 
 ## Screen pages
 
