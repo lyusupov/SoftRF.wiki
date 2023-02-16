@@ -37,15 +37,15 @@ If you have issues with bringing up your new Ai-Thinker ESP-C3-12F product or ju
 
 ## Bill of materials
 
-Part|Qty|Picture|Source
----|---|---|--- 
-Ai-Thinker<br>ESP-C3-12F<br>4 Mbytes|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/esp-c3-12f.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DC5S2EH)
+Part|Picture|Source
+---|---|--- 
+Ai-Thinker<br>ESP-C3-12F<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/esp-c3-12f.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DC5S2EH)
 
 <br>
 
 ## Software installation procedure
 
-1. Connect pins RST and EN with a jumper 
+1. Connect pins RST and EN together with a jumper 
 
 <br>
 
