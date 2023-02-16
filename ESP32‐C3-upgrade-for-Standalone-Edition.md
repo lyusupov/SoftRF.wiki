@@ -63,7 +63,9 @@ Ai-Thinker<br>ESP-C3-12F<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob
 
 2. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-c3)
 
-3. open up the SoftRF WebUI status page to inspect if everything is doing good
+3. remove the jumper then plug the NodeMCU into your Standalone Edition
+
+4. open up the SoftRF WebUI status page to inspect if everything is doing good
 
 <br>
 
