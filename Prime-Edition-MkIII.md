@@ -23,7 +23,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam S<sup>3</sup>upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam S<!--<sup>3</sup>-->upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ## Compatibility <sup>1</sup>
 
@@ -114,7 +114,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam S<sup>3</sup>upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
+1|LilyGO&#174;<br>T-Beam S<!--<sup>3</sup>-->upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
 2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3| Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|Local  
 
@@ -174,9 +174,19 @@ When unit is **On**:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
+### BOOT button function
+
+Button(s)|Function
+---|---
+BOOT|cycle between aircraft info pages in [OLED Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text) screen
+BOOT with RESET|enter into Espressif Service Mode
+BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
+
 <br>
 
 ## Screen pages
+
+Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful as the system diagnostic tool.
 
 There are five different screens available:
 * [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
@@ -233,8 +243,8 @@ Current consumption from 3.7 Volt battery:
 
 T-Beam variant|Ublox M10|Quectel L76K
 ---|---|--- 
-Active mode|<p align="center">TBD</p>|<p align="center">TBD</p>
-Power off|<p align="center">TBD</p>|<p align="center">TBD</p> 
+Active mode|<p align="center">105 mA</p>|<p align="center">120 mA</p>
+Power off|<p align="center">30-40 uA</p>|<p align="center">30-40 uA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
