@@ -1,7 +1,7 @@
-* [Hardware upgrade procedure](https://github.com/lyusupov/SoftRF/wiki#hardware-upgrade-procedure)
-* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/_new#disclaimer)
-* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/_new#bill-of-materials)
-* [Software installation procedure](https://github.com/lyusupov/SoftRF/wiki/_new#software-installation-procedure)
+* [Hardware upgrade procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#hardware-upgrade-procedure)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#bill-of-materials)
+* [Software installation procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#software-installation-procedure)
 
 This upgrade is possible since the new Ai-Thinker **ESP-C3-12F** _(ESP32-C3)_ module is pin-to-pin compatible with the old Ai-Thinker **ESP-12F** _(ESP8266)_ one.
 
