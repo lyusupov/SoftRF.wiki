@@ -1,3 +1,4 @@
+* [Benefits](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#benefits)
 * [Hardware upgrade procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#hardware-upgrade-procedure)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#bill-of-materials)
@@ -8,6 +9,15 @@ This upgrade is possible since the new Ai-Thinker **ESP-C3-12F** _(ESP32-C3)_ mo
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/esp-c3-12f.jpg)
+
+<br>
+
+## Benefits
+
+* better GNSS serial input stability
+* better Wi-Fi stability
+* _(built-in)_ Bluetooth LE data output
+* NMEA TCP data output
 
 <br>
 
