@@ -2,7 +2,7 @@
 Hardware
 ---
 **SoftRF**
-* [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)
+* [Standalone](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)
 * [LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)
 * [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
@@ -10,10 +10,10 @@ Hardware
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
-* [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
 * [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
 * [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
