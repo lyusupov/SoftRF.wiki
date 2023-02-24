@@ -240,7 +240,8 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** device.
+Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** device.<br>
+One may also consider to [**watch this video**](https://www.youtube.com/watch?v=vQITpX5nyfg) on YouTube that was made by a user of the **Badge Edition**.
 
 ## Settings
 
