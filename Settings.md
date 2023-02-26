@@ -21,7 +21,7 @@
 
 ### Region <sup>6</sup>
 
-&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>7</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>
+<!--&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>7</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>-->
 &nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **Legacy**, **OGNTP**, **FANET** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
@@ -34,7 +34,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **IL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Israel, 916.2 MHz band.<br>
 
 <sup>6</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
-<sup>7</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.
+<!--<sup>7</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
 ### Aircraft type
 
@@ -153,7 +153,7 @@ Most likely that you don't need to change anything here. [This page](https://git
 
 <sup>16</sup> - this setting is applicable for SX1276 radio only.
 
-### IGC key <sup>17</sup> ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+### IGC key <sup>17</sup>
 
 A 128-bit hexadecimal key that is in use to encrypt an aircraft position information. This feature is designed to ensure secure data transfer through OGN network toward FAI server while FAI/IGC Category 1 sport event is taking place.
 
@@ -189,7 +189,7 @@ Below is an illustration of default settings for SoftRF firmware [**version 1.0*
 
 # Backup and restore
 
-To **backup** your settings - take a screenshot of the WebUI or [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) settings page.<br>
+To **backup** your settings - take a screenshot of the WebUI or [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) settings page.<br>
 To **restore** your settings - manually set all necessary selectors, buttons and knobs of the WebUI or [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) settings page while using earlier saved screenshot as a reference.
 
  
