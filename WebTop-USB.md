@@ -3,6 +3,7 @@
 
 <br>
 
+* [Limitations](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#limitations)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#quick-start)
@@ -53,6 +54,16 @@ This is how it looks in combination with SoftRF [**ES Edition**](https://github.
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/WebTop-5.jpg)
+
+<br>
+
+## Limitations
+
+There is **no** support for:
+* a USB **hub** device
+* **'Hot Plug'** operation
+
+<br>
 
 ## Disclaimer
 
