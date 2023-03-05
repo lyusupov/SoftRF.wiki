@@ -12,7 +12,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#enclosure)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#two-seater)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#battery-life)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#additional-information-on-ttgo-t5s-board)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ#additional-information-on-ttgo-t5s-board)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 
 <br>
 
@@ -252,19 +252,20 @@ When you are not going to use **SkyView EZ** for a long term - disconnect the ba
 1. [LilyGO&#174; product info](http://www.lilygo.cn/prod_view.aspx?Id=1148)
 2. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T5S-Epaper)
 3. Schematics: [V2.1](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_V2.1.2.pdf) and [V2.8](https://github.com/Xinyuan-LilyGO/T5-Ink-Screen-Series/blob/master/schematic/T5_v2.8_27.pdf)
-4. [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) and [Internet Radio](https://github.com/TioRuben/iArradio)
+4. Videos made by the **SkyView EZ** users: [**YouTube**](https://www.youtube.com/shorts/pw2jdL5q0kg) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+5. [Dual boot](https://github.com/lyusupov/SoftRF/wiki/SkyView.-Dual-boot) and [Internet Radio](https://github.com/TioRuben/iArradio)
 
 <img src="https://files.gitter.im/lyusupov/SoftRF/jfjh/ez-webradio.jpg" height="253" width="400">
 
 <br>
 <br>
 
-5. [Weather Display](https://github.com/G6EJD/ESP32-e-Paper-Weather-Display)
+6. [Weather Display](https://github.com/G6EJD/ESP32-e-Paper-Weather-Display)
 <img src="https://github.com/G6EJD/ESP32-e-Paper-Weather-Display/raw/master/Waveshare_2_7.jpg" height="273" width="400">
 
 <br>
 <br>
 
-6. [CALE.es](https://cale.es/) - e-Paper screen content organizer
+7. [CALE.es](https://cale.es/) - e-Paper screen content organizer
 
 <img src="https://user-images.githubusercontent.com/5849637/76404991-8376c800-6398-11ea-8d49-8a4d4f7b046b.png" height="250" width="400">
