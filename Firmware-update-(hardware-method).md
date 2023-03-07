@@ -15,7 +15,7 @@ This example is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|CH341A USB programmer|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ch341a.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Ar495f)<br>
+1|CH341A USB programmer|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ch341a.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DlLrwJT)<br>
 2|SOP8 Testing Clip|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ch341a-clip.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_A6UIi5)<br>
 
 <br>
