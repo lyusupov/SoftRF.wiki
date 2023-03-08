@@ -36,7 +36,7 @@ In general a lot of Chinese DIY electronics manufacturers are known to behave th
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
 - they may terminate manufacturing of a board just few month after initial production. 
  
-Because of that, author of SoftRF:
+Because of that, author of **SoftRF**:
 - will reject any hardware related claims associated with Ai-Thinker ESP-C3-12F module. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of Ai-Thinker ESP-C3-12F product in the firmware at any time.
 
@@ -55,7 +55,7 @@ Ai-Thinker<br>ESP-C3-12F<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob
 
 ## Software installation procedure
 
-1. Connect pins RST and EN together with a jumper 
+1. Connect pins **RST** and **EN** together with a jumper 
 
 <br>
 
@@ -63,9 +63,9 @@ Ai-Thinker<br>ESP-C3-12F<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob
 
 2. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-c3)
 
-3. remove the jumper then plug the NodeMCU into your Standalone Edition
+3. Remove the jumper then plug the NodeMCU into your [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)
 
-4. open up the SoftRF WebUI status page to inspect if everything is doing good
+4. Open up the **SoftRF** WebUI status page to inspect if everything is doing good
 
 <br>
 
