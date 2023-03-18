@@ -96,6 +96,10 @@ Effective from November 16th of year 2022 ![](https://github.com/lyusupov/SoftRF
 
 * (US) FCC ID : [2ASYE-T-ECHO](https://fccid.io/2ASYE-T-ECHO)
 
+and effective from November 18th of year 2022 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) the product has this certificate as well :
+
+* (EU) CE : [ATTESTATION OF CONFORMITY](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)
+
 ## Operating range
 
 Operating range of any radio device varies greatly of numerous factors, such as:
