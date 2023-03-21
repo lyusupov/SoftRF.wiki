@@ -138,7 +138,10 @@ pi@raspberrypi: $ ls -l SkyView
 
 1. Create **Aircrafts** folder in the same directory with **SkyView** executable ;
 
-2. Download [**fln.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/fln.db) , [**ogn.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/ogn.db) and [**icao.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/icao.db) files from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Aircrafts) ;
+<!--2. Download [**fln.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/fln.db) , [**ogn.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/ogn.db) and [**icao.db**](https://github.com/lyusupov/SoftRF/raw/master/software/data/Aircrafts/icao.db) files from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Aircrafts) ;-->
+2. Download [**fln.db**](http://soaringweather.no-ip.info/ADB/db/fln.db) , [**ogn.db**](http://soaringweather.no-ip.info/ADB/db/ogn.db) and [**icao.db**](http://soaringweather.no-ip.info/ADB/db/icao.db) files from [this location](http://soaringweather.no-ip.info/ADB/db/) ;
+
+**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/db/) and MD5 hash ('checksum').
 
 3. Put these files into the **Aircrafts** folder ;
 
