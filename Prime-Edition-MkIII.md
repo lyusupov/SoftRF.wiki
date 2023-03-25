@@ -28,6 +28,10 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 **Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam S<!--<sup>3</sup>-->upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png)
+
+<br>
+
 ## Compatibility <sup>1</sup>
 
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -119,7 +123,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam S<!--<sup>3</sup>-->upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)|TBD
+1|LilyGO&#174;<br>T-Beam S<!--<sup>3</sup>-->upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|TBD
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
