@@ -11,7 +11,8 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-on-t-beam-board) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) -->
-* [What's new in rev. 10 (and 11) of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11)
+* [What's new in rev. 1.2 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v12) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [What's new in rev. 1.0 and 1.1 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
 
@@ -186,7 +187,16 @@ Operating time from a full charge depends on your actual battery capacity.
 5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
 6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
 
-## T-Beam V10-V11
+## T-Beam V1.2
+
+Effective from April of year 2023 the **LilyGO** manufacturer has started to ship revision V1.2 of the **T-Beam** board. ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
+
+Discontinued AXP192 PMU has been replaced by the new AXP2101 one.<br>
+See schematic file of the T-Beam V1.2 for more details.<br>
+
+**T-Beam V1.2** is supported by SoftRF firmware since [**Release 1.2**](https://github.com/lyusupov/SoftRF/releases/tag/1.2).<br> 
+
+## T-Beam V1.0-V1.1
 
 Effective from August of year 2019 the **LilyGO** manufacturer has started to ship revision V10 (a.k.a. T22_V1.0 20190612) of the **T-Beam** board. <!-- Same as before, it comes with SoftRF firmware 1.0-RC6+ been pre-installed **by default**. --><br>
 Effective from May of year 2020 the **LilyGO** manufacturer has started to ship revision V11 (a.k.a. T22_V1.1 20191212) of the **T-Beam** board.<br>
