@@ -302,5 +302,5 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Additional information on T-Beam Supreme board
 
 1. LilyGO&#174; product info <!--](http://www.lilygo.cn/prod_view.aspx?Id=1265)-->
-2. Schematics: [V3.0](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_TBeam_S3_Core_V3.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+2. Schematics: [V3.0](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_TBeam_S3_Core_V3.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
