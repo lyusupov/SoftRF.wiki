@@ -103,6 +103,7 @@
         * [ForeFlight](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#foreflight)
     * [Integration with airborne (Stratux, PilotAware,...) and groundstation (FlightRadar24, FlightAware,...) ADS-B receivers](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers)
     * [Combined use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Combined-use-of-multiple-SoftRF-units) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+    * Naviter [Oudie connection](https://github.com/ivonovak/SoftRF-Naviter-Oudie) tips
 
 * Archive
     * [Prime Edition](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition)
