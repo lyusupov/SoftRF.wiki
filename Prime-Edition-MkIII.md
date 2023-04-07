@@ -27,7 +27,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark III** is based on third-party's hardware - [**LilyGO&#174; T-Beam S<!--<sup>3</sup>-->upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark III** is based upon a partner's hardware - [**LilyGO&#174; T-Beam S<!--<sup>3</sup>-->upreme**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png)
 
