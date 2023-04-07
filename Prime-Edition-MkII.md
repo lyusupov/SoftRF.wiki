@@ -1,3 +1,14 @@
+**UPDATE**<br>
+
+The SoftRF **Prime MkII** device described on this page  was first introduced in 2018.<br>
+Today, in 2023, there is a new [**Prime MkIII**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) design available which is way more advanced than the the previous one.<br>
+
+[<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII)
+
+Below is a complete description of older SoftRF **Prime MkII** design which is still available on the market.
+
+***
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/7_plus_2.jpg)
 
 * [FAI SGP Final'19 (Spain)](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#fai-sailplane-grand-prix-world-final-2019)
