@@ -217,6 +217,12 @@ When unit is **On**:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
+<br>
+
+To enforce power **Off** for the device at any time - press and keep holding the Power button for **more than 6 seconds**. This event will be handled directly at the T-Beam Supreme hardware level _(AXP2101 PMU silicon)_. 
+
+<br>
+
 ### BOOT button function
 
 Button(s)|Function
