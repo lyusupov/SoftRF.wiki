@@ -305,4 +305,5 @@ Operating time from a full charge depends on your actual battery capacity.
 2. Schematics: [V3.0](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_TBeam_S3_Core_V3.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
 4. Bootloader: [binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) , [source code](https://github.com/lyusupov/tinyuf2/)
+5. Articles: [LinuxGizmos](https://linuxgizmos.com/new-esp32-dev-kit-equipped-with-6-axis-imu-1-3-oled-and-flexible-wireless-connectivity/)
 
