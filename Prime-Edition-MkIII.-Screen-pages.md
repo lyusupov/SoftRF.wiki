@@ -36,6 +36,8 @@ One may see this picture when there is no any traffic around:
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-22.jpg)
 
+All the display units on this screen are metric unless the 'US/CA' [Region setting](https://github.com/lyusupov/SoftRF/wiki/Settings#region-6) is selected. In the latter case all the display units are imperial ones.
+
 ## Baro
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
