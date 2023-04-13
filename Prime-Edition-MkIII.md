@@ -194,6 +194,10 @@ The T-Beam Core board is supplied with either:
 
 <br>
 
+![](https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/fd1d9c2f98cc22f66b2a056fd5de5c4eee391058/assets/image/GPS_EN.jpg)
+
+<br>
+
 One may see the GNSS receiver model on a WebUI page:
 
 <br>
