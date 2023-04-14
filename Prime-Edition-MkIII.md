@@ -292,7 +292,7 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 ## Battery life
 
-Current consumption from 3.7 Volt battery:
+Approximate current consumption from 3.7 Volt battery:
 
 T-Beam variant|Ublox M10|Quectel L76K
 ---|---|--- 
