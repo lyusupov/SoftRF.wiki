@@ -30,7 +30,11 @@ It is indicated at device boot time by the following message:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-16.jpg)
 
-<br>
+#### Description of data shown on this screen:
+1. aircrafts in total
+2. registration number of this aircraft
+3. make and model
+4. competition/tail number 
 
 ## Add your device into OGN DDB
 
