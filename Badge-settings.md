@@ -12,7 +12,7 @@ Procedure of settings change is very similar to that the [Dongle Edition has](ht
 One may use these links to generate appropriate NMEA control sentences:
 * [Base settings](http://soaringweather.no-ip.info/SoftRF/basic.html)
 * [UI](http://soaringweather.no-ip.info/SoftRF/ui.html)
-* [IGC key](http://soaringweather.no-ip.info/SoftRF/security.html))
+* [IGC key](http://soaringweather.no-ip.info/SoftRF/security.html)
 
 ## Advanced settings
 
