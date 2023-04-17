@@ -20,7 +20,7 @@ Factory default baud rate setting for both U-blox M10S and Quectel L76K is **960
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-26.jpg)
 
-4. Download [**U-Center** software](https://www.u-blox.com/en/product/u-center) for U-Blox M10S or [**GNSSToolKit3**](https://github.com/zxcwhale/GnssToolKit3-binaries/releases) for Quectel L76K ;
+4. Download [**U-Center** software](https://www.u-blox.com/en/product/u-center) for U-Blox M10S or [**GnssToolKit3**](https://github.com/zxcwhale/GnssToolKit3-binaries/releases) for Quectel L76K ;
 
 5. Follow the genuine manufacturer software manuals to troubleshoot your issues.
 
@@ -32,6 +32,6 @@ This is an illustration of U-blox **U-Center** session
 
 <br>
 
-and this is the one with **GNSSToolKit3**
+and this is the one with **GnssToolKit3**
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-27.jpg)
