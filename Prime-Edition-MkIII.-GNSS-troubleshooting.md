@@ -1,10 +1,14 @@
-The 'GNSS Access' firmware utility gives an opportunity to establish a communication to the T-Beam Core built-in GNSS module as if it were directly connected to a PC. This approach opens an access to the GNSS module by the genuine software provided by manufacturer for diagnostic and configuration purpose.
+The 'GNSS Access' firmware utility gives an opportunity to establish a communication session to the T-Beam Core's built-in GNSS module as if it were directly connected to a PC. This approach opens an access to the GNSS module by the genuine software provided by manufacturer for diagnostic and configuration purpose.
 
 The 'GNSS Access' firmware:
 1. provides USB VCOM port for a PC ;
 2. provides a proper UART connection to the built-in U-blox or Quectel GNSS module ;
 3. forwards serial data from the GNSS to USB and back ;
 4. keeps UART baud rate setting in sync with USB VCOM baud rate setting.
+
+### Default settings
+
+Factory default baud rate setting for both U-blox M10S and Quectel L76K is **9600** bps.
 
 ### Instructions
 
