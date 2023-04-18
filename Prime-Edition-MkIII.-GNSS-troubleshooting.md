@@ -38,4 +38,4 @@ and this is the one with **GnssToolKit3** <sup>1</sup>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-27.jpg)
 
-<sup>1</sup> - **GnssToolKit3** may not enable DTR signal necessary for the T-Beam to initiate serial data output over USB. Use a known good application (like Putty or u-Center, ...) to open the COM port first , close it, then re-open the same port but use **GnssToolKit3** application at this time.
+<sup>1</sup> - **GnssToolKit3** may not enable DTR signal necessary for the T-Beam to initiate serial data output over USB. Use a known good application (like Putty or u-Center, ...) to open the COM port first , close it, then re-open the same port with **GnssToolKit3** application at this time.
