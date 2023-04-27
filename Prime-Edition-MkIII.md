@@ -305,7 +305,7 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 ## Flight Recorder
 
-Developer's version of the **SoftRF** firmware for **Prime Mark III** contains a new **Flight Recorder** feature. File data format used is the **IGC** one.
+Developer's version of the **SoftRF** firmware for **Prime Mark III** contains a new **Flight Recorder** feature. File data format used is the **IGC** one. Data storage is a micro-SD card.
 
 <br>
 
