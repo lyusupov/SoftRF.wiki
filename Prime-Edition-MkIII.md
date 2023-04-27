@@ -17,6 +17,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#leds)
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#serial-port)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#aircrafts-database)
+* [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#flight-recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#additional-information-on-t-beam-supreme-board) 
@@ -138,6 +139,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3|Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_Dc8jqVL)&nbsp;[2](https://www.aliexpress.com/item/1005002767974484.html)&nbsp;[3](https://www.aliexpress.com/item/1005004257157381.html)
+4|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|Local
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
@@ -163,8 +165,8 @@ one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-4|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
-5|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+5|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+6|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 <br>
 
 ## Quick start
@@ -289,6 +291,8 @@ Flashing|Low battery voltage
 
 One can use the WebUI [Settings page](https://github.com/lyusupov/SoftRF/wiki/Settings#nmea-output) to redirect NMEA/GDL90/D1090 output onto the Serial port/pins.
 
+<br>
+
 ## Aircrafts database
 
 The **Prime Edition Mark III** is able to use internal flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
@@ -296,6 +300,20 @@ The **Prime Edition Mark III** is able to use internal flash memory storage to o
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-17.jpg)
 
 For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Aircrafts-database).
+
+<br>
+
+## Flight Recorder
+
+Developer's version of the **SoftRF** firmware for **Prime Mark III** contains a new **Flight Recorder** feature. File data format used is the **IGC** one.
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg)
+
+If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
+
+<br>
 
 ## Battery life
 
