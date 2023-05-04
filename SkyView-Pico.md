@@ -1,0 +1,105 @@
+
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#quick-start)
+* [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information-on-raspberry-pico-w-and-waveshare-pico-e-paper-27-boards)
+
+## Purpose
+
+**SkyView Pico** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
+
+It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner. It was also reported by builders that it operates with **SkyEcho**, **Stratux** and **PilotAware** as well.
+
+Data input is accepted over:
+* Serial interface
+* Bluetooth **SPP**
+* Bluetooth **LE**
+* USB interface
+
+**SkyView Pico** has a lot of similarities with [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ).
+However, **these features** that available on ESP platform(s) **are NOT included into the Raspberry Pico port** :
+* voice alerts
+* NMEA/GDL90 data input over Wi-Fi
+* SQL aircraft databases
+
+The **SkyView Pico** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
+ 
+This **SkyView**'s variant is based on third-party's hardware:
+- Waveshare **Pico e-Paper 2.7**
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-42.jpg)
+
+- and Raspberry Pi Foundation **Pico W**(H).
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)
+
+Just plug the **Pico W** product into the pin header of the **Waveshare e-Paper** and you are all set:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-43.jpg)
+ 
+## Disclaimer
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production. 
+ 
+Because of that, author of SkyView:
+- will reject any hardware related claims associated with Waveshare Pico e-Paper 2.7. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of Waveshare Pico in the firmware at any time.
+
+For the time being ( May '23 ) there were **no** critical hardware issues reported for current version of the Waveshare Pico board. However things my change over the time...<br>
+If you have issues with bringing up your new Waveshare Pico or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Waveshare Pico e-Paper 2.7&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)<!-- &nbsp;[2](http://s.click.aliexpress.com/e/RD43jx6)&nbsp;[3](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html) -->
+2|Raspberry Pico W|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress](https://www.aliexpress.com/item/1005004909874604.html)
+
+<sup>1</sup> - **2.7-inch 2-color** (black and white) version of the Waveshare Pico **is the only one supported by SkyView's firmware**.
+
+## Quick start
+
+TBD
+
+## Firmware
+
+TBD
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-45.jpg)
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+
+## Buttons
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-44.jpg)
+
+
+**MODE**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Short press and release &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - change view mode<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Long press ( >2 sec. ) and release - soft power off<br>
+
+**UP**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom out<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - previous aircraft info <br>
+
+**DOWN**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
+
+<br>
+
+## Additional information on Raspberry Pico W and Waveshare Pico e-Paper 2.7 boards
+1. [Raspberry Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico-w-and-pico-wh)
+2. [Waveshare product info](https://www.waveshare.com/pico-epaper-2.7.htm)
+
