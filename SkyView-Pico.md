@@ -20,10 +20,12 @@ Data input is accepted over:
 * USB interface
 
 **SkyView Pico** has a lot of similarities with [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ).
-However, **these features** that available on ESP platform(s) **are NOT included into the Raspberry Pico port** :
-* voice alerts
-* NMEA/GDL90 data input over Wi-Fi
-* SQL aircraft databases
+However, **these features** that available on ESP platform(s) are **not included or have limitations** in the Raspberry Pico port :
+* no voice alerts
+* no NMEA/GDL90 data input over Wi-Fi <sup>1</sup>
+* OGN aircrafts database file located in internal storage is limited to 1 Mbyte in size
+
+<sup>1</sup> - unlike ESP32, the Pico W's Wi-Fi can do AP or STA mode, but not both at the same time
 
 The **SkyView Pico** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
  
@@ -61,10 +63,16 @@ If you have issues with bringing up your new Waveshare Pico or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Waveshare Pico e-Paper 2.7&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)<!-- &nbsp;[2](http://s.click.aliexpress.com/e/RD43jx6)&nbsp;[3](https://www.aliexpress.com/store/product/TTGO-T5s-V2-1-ESP32-2-7-EPaper-Plus-Module-for-Alexa-I2S-DAC-MAX98357A-MEMS/2090076_32867880658.html) -->
-2|Raspberry Pico W|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress](https://www.aliexpress.com/item/1005004909874604.html)
+1|Raspberry Pico W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DD36aMv)&nbsp;[2](https://s.click.aliexpress.com/e/_DcY7StF)&nbsp;[3](https://www.aliexpress.com/item/1005004909874604.html)
+2|Waveshare Pico e-Paper 2.7 **V2**&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)
 
-<sup>1</sup> - **2.7-inch 2-color** (black and white) version of the Waveshare Pico **is the only one supported by SkyView's firmware**.
+<sup>2</sup> - **2.7-inch 2-color** (black and white) version of the Waveshare Pico **is the only one supported by SkyView's firmware**.
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+2|Waveshare Pico UPS B|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/pico-ups-b-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dc64nJx)
 
 ## Quick start
 
@@ -101,5 +109,5 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ## Additional information on Raspberry Pico W and Waveshare Pico e-Paper 2.7 boards
 1. [Raspberry Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico-w-and-pico-wh)
-2. [Waveshare product info](https://www.waveshare.com/pico-epaper-2.7.htm)
+2. [Waveshare Pico e-Paper 2.7](https://www.waveshare.com/pico-epaper-2.7.htm)
 
