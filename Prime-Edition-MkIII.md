@@ -209,7 +209,7 @@ One may see the GNSS receiver model on a WebUI page:
 <br>
 
 **ATTENTION !**<br>
-'Time-To-First-Fix' is the best when the 18650 battery is connected. If it is not - be ready for the GNSS subsystem to do 'cold start' every time you supply power to the T-Beam from external source.
+'Time-To-First-Fix' is the best when the 18650 battery is connected. If it is not - be ready for the GNSS subsystem to execute 'Cold Start' every time you supply power to the T-Beam from an external source.
 
 One may try [**this page**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-GNSS-troubleshooting) out **to troubleshoot** the GNSS related issues if any.
 
