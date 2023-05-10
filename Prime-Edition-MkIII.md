@@ -125,7 +125,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam S<!--<sup>3</sup>-->upreme <sup>4</sup><br>V3.0<!-- &nbsp;<sup>2</sup> -->|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress](https://s.click.aliexpress.com/e/_DExCX4d)
+1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress](https://s.click.aliexpress.com/e/_DExCX4d)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
