@@ -63,7 +63,7 @@ If you have issues with bringing up your new Waveshare Pico or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Raspberry Pico W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DD36aMv)&nbsp;[2](https://s.click.aliexpress.com/e/_DcY7StF)&nbsp;[3](https://www.aliexpress.com/item/1005004909874604.html)
+1|Raspberry Pico W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DD36aMv)&nbsp;[2](https://s.click.aliexpress.com/e/_DcY7StF)&nbsp;[3](https://www.aliexpress.com/item/1005004909874604.html)<br>[Other](https://www.raspberrypi.com/products/raspberry-pi-pico/?variant=raspberry-pi-pico-w)
 2|Waveshare Pico e-Paper 2.7 **V2**&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)
 
 <sup>2</sup> - **2.7-inch 2-color** (black and white) version of the Waveshare Pico **is the only one supported by SkyView's firmware**.
