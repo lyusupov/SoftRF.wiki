@@ -90,6 +90,8 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ## Buttons
 
+Buttons assignment depends on the [**Screen rotation**](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#screen-rotation-4) setting.
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-44.jpg)
 
 
