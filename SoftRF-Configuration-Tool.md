@@ -51,7 +51,7 @@ It is recommended to do not allow for the app to access any of private data sour
 
 Install [the application](https://play.google.com/store/apps/details?id=com.dda.softrftool) from Google Play Store. You can use the QR code above to get quick access to the app.
 
-An alternative way to reach the app is to download APK file from any of [public resources](https://www.google.com/search?q=SoftRF+Tool+apk). Open up the downloaded file. This should trigger an installation procedure to start up.
+An alternative way to reach the app is to download APK file from any of [public resources](https://www.google.com/search?q=SoftRF+Tool+apk). Open the downloaded APK file up. This should trigger a start of it's installation procedure.
 
 ## Usage
 
