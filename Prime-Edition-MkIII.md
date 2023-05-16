@@ -337,6 +337,8 @@ When battery charge level is zero - the system will indicate "**LOW BAT**" messa
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-29.jpg)
 
+<br>
+
 ## Optional equipment
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Prime Mark III**.
