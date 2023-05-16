@@ -315,6 +315,10 @@ File data format used is the [**IGC**](http://www.ukiws.uk/GFAC/documents/tech_s
 
 If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
 
+**ATTENTION !**<br>
+One should should format a micro-SD card prior to first use with the SoftRF Flight Recorder feature.<br>
+Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/). Other tools like built-in PC, Mac, Linux ones may or may not work.
+
 <br>
 
 ## Battery life
