@@ -333,7 +333,7 @@ Power off|<p align="center">30-40 uA</p>|<p align="center">30-40 uA</p>
 Operating time from a full charge depends on your actual battery capacity.
 
 When battery charge level is getting low - the [**System LED**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#leds) will start flashing to indicate that charging is necessary.<br>
-When battery charge level is zero - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
+When battery charge level is "zero" - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-29.jpg)
 
