@@ -76,7 +76,7 @@ but a multiple-core variant, such as 2 Model B (or more advanced 3 Model B), is 
 
 #### Variant 1. Basic.
 
-[Dragino LoRa/GPS HAT](https://wiki.dragino.com/index.php?title=Lora/GPS_HAT)
+[Dragino LoRa/GPS HAT](https://wiki1.dragino.com/index.php?title=Lora/GPS_HAT)
 
 <!-- <img src="https://wiki.dragino.com/images/c/c2/Lora_GPS_HAT1.png" height="385" width="385"> -->
 
@@ -96,7 +96,7 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-![](http://wiki.dragino.com/images/thumb/0/07/Hatpin.png/582px-Hatpin.png)
+![](http://wiki1.dragino.com/images/thumb/0/07/Hatpin.png/582px-Hatpin.png)
 
 <br>
 
