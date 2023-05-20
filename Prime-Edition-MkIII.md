@@ -285,7 +285,11 @@ Flashing|Low battery voltage
 
 ## Serial port
 
-3.3 Volt logic serial data is available on the dedicated port or the pin header:
+3.3 Volt logic serial data is available on 
+* a dedicated  port _(1 mm spacing)_ or
+* the pin header _(2.54 mm spacing)_
+
+<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-21.jpg)
 
