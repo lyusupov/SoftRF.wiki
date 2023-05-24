@@ -5,7 +5,7 @@
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information-on-raspberry-pico-w-and-waveshare-pico-e-paper-27-boards)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information)
 
 ## Purpose
 
@@ -109,7 +109,9 @@ Buttons assignment depends on the [**Screen rotation**](https://github.com/lyusu
 
 <br>
 
-## Additional information on Raspberry Pico W and Waveshare Pico e-Paper 2.7 boards
+## Additional information
 1. [Raspberry Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico-w-and-pico-wh)
-2. [Waveshare Pico e-Paper 2.7](https://www.waveshare.com/pico-epaper-2.7.htm)
+2. Waveshare Pico e-Paper 2.7 [**product info**](https://www.waveshare.com/pico-epaper-2.7.htm)
+3. Waveshare Pico e-Paper 2.7 [**wiki**](https://www.waveshare.com/wiki/Pico-ePaper-2.7)  and [**schematic**](https://www.waveshare.com/w/upload/0/08/Pico-ePaper-2.7.pdf)
+4. Banana PI BPI-PicoW-S3 [**schematic**](https://github.com/BPI-STEAM/BPI-PicoW-Doc/blob/main/sch/BPI-PicoW-V0.4.pdf)
 
