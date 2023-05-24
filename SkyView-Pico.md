@@ -1,3 +1,4 @@
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg)
 
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
@@ -40,7 +41,7 @@ This **SkyView**'s variant is based on third-party's hardware:
 
 Just plug the **Pico W** product into the pin header of the **Waveshare e-Paper** and you are all set:
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-43.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-47.jpg)
  
 ## Disclaimer
 
