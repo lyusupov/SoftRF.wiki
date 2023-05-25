@@ -6,13 +6,18 @@
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
+* [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information)
 
 ## Purpose
 
 **SkyView Pico** shows traffic information provided by a **FLARM NMEA** or **Garmin GDL90** data source device.<br>
 
-It is best suited to operate as **a companion device** for [SoftRF](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner.<!-- It was also reported by builders that it operates with **SkyEcho**, **Stratux** and **PilotAware** as well. -->
+It is best suited to operate as **a companion device** for [**SoftRF**](https://github.com/lyusupov/SoftRF) hardware and it helps to visualize nearby traffic in a user friendly manner.<!-- It was also reported by builders that it operates with **SkyEcho**, **Stratux** and **PilotAware** as well. -->
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-48.jpg)
 
 Data input is accepted over:
 * Serial interface
@@ -73,7 +78,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-2|Waveshare Pico UPS B|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/pico-ups-b-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dc64nJx)
+3|Waveshare Pico UPS B|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/pico-ups-b-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dc64nJx)
 
 ## Quick start
 
@@ -107,6 +112,24 @@ Buttons assignment depends on the [**Screen rotation**](https://github.com/lyusu
 **DOWN**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Radar** view - zoom in<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Text** view &nbsp;&nbsp; - next aircraft info <br>
+
+<br>
+
+## Alternative hardware option
+
+One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for genuine **Raspberry Pico W** one.<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/BPI-PicoW-S3.jpg)
+
+**Banana PicoW-S3** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
+It is based on Espressif **ESP32-S3** SoC and has more built-in flash memory _(8 Mbytes)_ to store _(voice alerts)_ WAV sample files and aircraft database files.<br>
+It is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does. 
+
+<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DezohSN)
 
 <br>
 
