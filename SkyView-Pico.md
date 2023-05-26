@@ -26,10 +26,9 @@ Data input is accepted over:
 * USB interface
 
 **SkyView Pico** has a lot of similarities with [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ).
-However, **these features** that available on ESP platform(s) are **not included or have limitations** in the Raspberry Pico port :
-* no voice alerts
+However, there are **certain limitations of the Raspberry Pico W** hardware:
+* spare internal flash memory size is limited to 1 Mbyte - it can store voice alert files or an aircrafts database file but not both at the same time ;
 * no NMEA/GDL90 data input over Wi-Fi <sup>1</sup>
-* OGN aircrafts database file located in internal storage is limited to 1 Mbyte in size
 
 <sup>1</sup> - unlike ESP32, the Pico W's Wi-Fi can do AP or STA mode, but not both at the same time
 
