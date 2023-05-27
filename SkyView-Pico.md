@@ -139,8 +139,8 @@ Approximate current consumption from 3.7 Volt battery:
 
 Board|Raspberry<br>Pico W|Banana<br>BPI-PicoW-S3
 ---|---|--- 
-Active<br>Wi-Fi ON<br>BLE ON|<p align="center">70 mA</p>|<p align="center">TBD</p>
-Active<br>Wi-Fi OFF<br>BLE ON|<p align="center">40 mA</p>|<p align="center">TBD</p> 
+Active<br>Wi-Fi ON<br>BLE ON|<p align="center">70 mA</p>|<p align="center">120 mA</p>
+Active<br>Wi-Fi OFF<br>BLE ON|<p align="center">40 mA</p>|<p align="center">120 mA</p> 
 Sleep|<p align="center">TBD</p>|<p align="center">TBD</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
