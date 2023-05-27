@@ -7,6 +7,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information)
 
 ## Purpose
@@ -129,6 +130,20 @@ It is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DezohSN)
+
+<br>
+
+## Battery life
+
+Approximate current consumption from 3.7 Volt battery:
+
+Board|Raspberry<br>Pico W|Banana<br>BPI-PicoW-S3
+---|---|--- 
+Active<br>Wi-Fi ON<br>BLE ON|<p align="center">70 mA</p>|<p align="center">TBD</p>
+Active<br>Wi-Fi OFF<br>BLE ON|<p align="center">40 mA</p>|<p align="center">TBD</p> 
+Sleep|<p align="center">TBD</p>|<p align="center">TBD</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
