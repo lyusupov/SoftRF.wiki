@@ -358,5 +358,7 @@ When battery charge level is "zero" - the system will indicate "**LOW BAT**" mes
 3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
 4. [LilyGO&#174; PCB&A video](https://video01.alibaba.com/vod-icbu/4f4e1c368ac918af/a5e5d17e3fd1260d/20230311_561e402a11753bcd_400401176153_mp4_264_hd_unlimit_taobao.mp4)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 5. Bootloader: [binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) , [source code](https://github.com/lyusupov/tinyuf2/)
-6. Articles: [LinuxGizmos](https://linuxgizmos.com/new-esp32-dev-kit-equipped-with-6-axis-imu-1-3-oled-and-flexible-wireless-connectivity/)
+6. Articles:
+    * [LinuxGizmos](https://linuxgizmos.com/new-esp32-dev-kit-equipped-with-6-axis-imu-1-3-oled-and-flexible-wireless-connectivity/) 
+    * [ELECTRONICS LAB](https://www.electronics-lab.com/lilygo-softrf-t-beamsupreme/)
 
