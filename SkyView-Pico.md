@@ -122,8 +122,11 @@ One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/BPI-PicoW-S3.jpg)
 
 **Banana PicoW-S3** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
-It is based on Espressif **ESP32-S3** SoC and has more spare built-in flash memory _(approx. 3.5 Mbytes)_ to store both _(voice alerts)_ WAV sample files and aircraft database files.<br>
-It is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does. 
+
+Unlike the Raspberry product, the Banana one -
+* is based on a high performance Espressif **ESP32-S3** SoC ;
+* has more spare built-in flash memory space _(approx. 3.5 Mbytes)_ to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
+* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does. 
 
 <br>
 
