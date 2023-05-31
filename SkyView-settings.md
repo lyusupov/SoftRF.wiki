@@ -1,6 +1,7 @@
 ### Display adapter
 
 &nbsp;&nbsp;&nbsp;&nbsp; **e-Paper TTGO T5S** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - "[SkyView EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)" ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **e-Paper Waveshare Pico V2** - "[SkyView Pico](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)" ; &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **e-Paper Waveshare ESP32** &nbsp; - [this board](https://www.waveshare.com/wiki/E-Paper_ESP32_Driver_Board) ;<br>
 <!-- &nbsp;&nbsp;&nbsp;&nbsp; **OLED**  <sup>1</sup>
 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - ESP32 DevKit with SPI 2.42" OLED display .<br>
@@ -14,7 +15,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth SPP** &nbsp; - 'Classic' Bluetooth wireless connection ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth LE** &nbsp;&nbsp;&nbsp;&nbsp; - Bluetooth LE connection (HM-10 compatible).<br>
 
-<sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90 ;<br>
+<sup>2</sup> - port 10110 for NMEA, port 4000 for GDL90. **WiFi UDP** setting is not applicable for **Raspberry Pico W** ;<br>
 
 ### Protocol
 
@@ -63,7 +64,7 @@ Rotate the screen _(in degrees)_ to match device installation position.
 &nbsp;&nbsp;&nbsp;&nbsp; **180** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **270** <br>
 
-<sup>4</sup> - this option is currently applicable for [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) only.<br>
+<sup>4</sup> - 0, 90, 180 and 270 settings are applicable for [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) only. 0 and 180 are applicable for **SkyView** [**EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) and [**Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)<br>
 
 ### View mode
 
@@ -99,7 +100,7 @@ This option makes sense only when you've inserted **proper** memory card in **Sk
 &nbsp;&nbsp;&nbsp;&nbsp; **GliderNet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **ICAO** <sup>5</sup><br>
 
-<sup>5</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database
+<sup>5</sup> - [OpenSky](https://opensky-network.org/aircraft-database) aircraft database. **ICAO** setting is not applicable for [**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico). 
 
 ### ID preference
 
@@ -109,17 +110,20 @@ If no any records found - hexadecimal ID value will be shown.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **registration** &nbsp;&nbsp;&nbsp;&nbsp; - registration number of this aircraft ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **tail/CN** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - tail / competition number (when available) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **make & model** - make and model of the aircraft (when available) .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **make & model** - make and model of the aircraft (when available) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **class** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - class of the aircraft .<br>
 
 ### Voice
 
 Voice of audio traffic alerts.<br>
-This option makes sense only when you've inserted **proper** memory card in **SkyView**'s micro SD slot.<br> 
+This option makes sense only when you've inserted **proper** memory card in [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)'s micro SD slot or have stored **proper** voice files into internal flash memory of [**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico).<br> 
 
 &nbsp;&nbsp;&nbsp;&nbsp; **off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - no voice traffic alerts ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **voice 1** - Male voice ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **voice 2** - Female voice ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **voice 3** - Female voice (_allegro_) .<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **voice 2** - Female voice ; <sup>6</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **voice 3** - Female voice (_allegro_) . <sup>6</sup><br>
+
+<sup>6</sup> - voice **2** and **3** settings are not applicable for [**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico). 
 
 ### e-Paper 'ghosts' removal
 
