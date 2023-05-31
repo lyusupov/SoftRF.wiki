@@ -7,6 +7,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#wiring)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information)
 
@@ -143,6 +144,16 @@ Number|Part|Qty|Picture|Source
 4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DezohSN)
 
 <br>
+
+## Wiring
+
+### Serial
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-52.jpg)
+
+### Audio
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-51.jpg)
 
 ## Battery life
 
