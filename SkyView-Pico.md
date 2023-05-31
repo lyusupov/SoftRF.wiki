@@ -82,13 +82,21 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Quick-start) to start operating with your delivered **SkyView Pico** device.
+
+<br>
+
+This is an example of a good looking WebUI status page:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-45.jpg)
 
 ## Firmware
 
-TBD
+Firmware binaries for the **Pico** can be downloaded from these locations:
+* [Raspberry Pico W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView)
+* [Banana BPI-PicoW-S3](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SkyView)
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-45.jpg)
+Please, read [**Release Notes**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) to keep track of every new update.
 
 ## Settings
 
