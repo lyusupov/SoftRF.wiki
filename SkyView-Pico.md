@@ -2,11 +2,11 @@
 
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
+* [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#quick-start)
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
-* [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
 * [USB storage](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#usb-storage)
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#wiring)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#battery-life)
@@ -82,6 +82,27 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 3|Waveshare Pico UPS B|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/pico-ups-b-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dc64nJx)
 
+## Alternative hardware option
+
+One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for genuine **Raspberry Pico W** one.<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/BPI-PicoW-S3.jpg)
+
+**Banana PicoW-S3** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
+
+Unlike the Raspberry product, the Banana one -
+* is based on a high performance Espressif **ESP32-S3** SoC ;
+* has more spare built-in flash memory space _(approx. 3.5 Mbytes)_ to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
+* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does. 
+
+<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DezohSN)
+
+<br>
+
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Quick-start) to start operating with your delivered **SkyView Pico** device.
@@ -125,27 +146,6 @@ Buttons assignment depends on the [**Screen rotation**](https://github.com/lyusu
 
 <br>
 
-## Alternative hardware option
-
-One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for genuine **Raspberry Pico W** one.<br>
-
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/BPI-PicoW-S3.jpg)
-
-**Banana PicoW-S3** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
-
-Unlike the Raspberry product, the Banana one -
-* is based on a high performance Espressif **ESP32-S3** SoC ;
-* has more spare built-in flash memory space _(approx. 3.5 Mbytes)_ to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
-* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does. 
-
-<br>
-
-Number|Part|Qty|Picture|Source
----|---|---|---|--- 
-4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DezohSN)
-
-<br>
-
 ## USB storage
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-USB-storage) on how to write an appropriate data into **SkyView Pico**'s internal flash memory space by means of a USB connection.
@@ -154,6 +154,7 @@ This is an example of a good looking database storage:
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-53.jpg" height="452" width="600">
 
+<br>
 <br>
 
 ## Wiring
@@ -177,6 +178,8 @@ A builder is responsible to provide an appropriate circuits for:
 prior to delivery of the signal to a loudspeaker.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-51.jpg)
+
+<br>
 
 ## Battery life
 
