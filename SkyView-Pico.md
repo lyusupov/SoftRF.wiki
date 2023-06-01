@@ -7,6 +7,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#buttons)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
+* [USB storage](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#usb-storage)
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#wiring)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#additional-information)
@@ -145,13 +146,34 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+## USB storage
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-USB-storage) on how to write an appropriate data into **SkyView Pico**'s internal flash memory space by means of a USB connection.
+
+This is an example of a good looking database storage:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-53.jpg" height="452" width="600">
+
+<br>
+
 ## Wiring
 
 ### Serial
 
+Both Raspberry and Banana boards are able to operate with 3.3 Volt digital logic levels only.<br>
+A builder is responsible to supply an appropriate serial data signal to meet this constraint.
+
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-52.jpg)
 
 ### Audio
+
+The audio output signal of both Raspberry (PWM) and Banana (PDM) boards varies from 0 to 3.3 Volt.<br>
+A builder is responsible to provide an appropriate circuits for:
+* DC decoupling
+* attenuation
+* low-pass filtering
+* amplification
+prior to delivery of the signal to a loudspeaker.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-51.jpg)
 
