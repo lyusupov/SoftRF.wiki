@@ -173,6 +173,7 @@ A builder is responsible to provide an appropriate circuits for:
 * attenuation
 * low-pass filtering
 * amplification
+
 prior to delivery of the signal to a loudspeaker.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-51.jpg)
