@@ -351,6 +351,12 @@ When battery charge level is "zero" - the system will indicate "**LOW BAT**" mes
 
 <br>
 
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
+
 ## Additional information on T-Beam Supreme board
 
 1. LilyGO&#174; product info <!--](http://www.lilygo.cn/prod_view.aspx?Id=1265)-->
