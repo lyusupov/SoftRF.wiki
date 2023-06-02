@@ -179,6 +179,12 @@ prior to delivery of the signal to a loudspeaker.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-51.jpg)
 
+### USB Host
+
+This feature is currently applicable for Raspberry Pico W variant only.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-55.jpg)
+
 <br>
 
 ## Battery life
