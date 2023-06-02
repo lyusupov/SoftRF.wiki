@@ -203,6 +203,7 @@ Operating time from a full charge depends on your actual battery capacity.
 4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
 6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
+7. [Naviter Oudie settings](https://github.com/ivonovak/SoftRF-Naviter-Oudie)
 
 ## T-Beam V1.2
 
