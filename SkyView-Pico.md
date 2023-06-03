@@ -115,7 +115,7 @@ This is an example of a good looking WebUI status page:
 
 ## Firmware
 
-Firmware binaries for the **Pico** can be downloaded from these locations:
+Firmware binaries for the **SkyView Pico** can be downloaded from these locations:
 * [Raspberry Pico W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView)
 * [Banana BPI-PicoW-S3](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SkyView)
 
