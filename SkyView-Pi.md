@@ -357,8 +357,12 @@ Settings are explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Sk
 1|2|3|4
 ---|---|---|---
 class|SKYVIEW|adapter|HAT27
+&nbsp; | &nbsp; | |HAT27_V2
+&nbsp; | &nbsp; | |PICO27
+&nbsp; | &nbsp; | |PICO27_V2
  | | | | |
 &nbsp; | &nbsp; |connection|SERIAL
+&nbsp; | &nbsp; | |USB
  | | | | |
 &nbsp; | &nbsp; |baudrate|4800
 &nbsp; | &nbsp; | |9600
@@ -370,6 +374,9 @@ class|SKYVIEW|adapter|HAT27
  | | | | |
 &nbsp; | &nbsp; |protocol|NMEA
 &nbsp; | &nbsp; | |GDL90
+ | | | | |
+&nbsp; | &nbsp; |rotate|0
+&nbsp; | &nbsp; | |180
  | | | | |
 &nbsp; | &nbsp; |orientation|NORTH
 &nbsp; | &nbsp; | |TRACK
@@ -395,6 +402,7 @@ class|SKYVIEW|adapter|HAT27
 &nbsp; | &nbsp; |idpref|REG
 &nbsp; | &nbsp; | |TAIL
 &nbsp; | &nbsp; | |MAM
+&nbsp; | &nbsp; | |CLASS
  | | | | |
 &nbsp; | &nbsp; |voice|OFF
 &nbsp; | &nbsp; | |VOICE1
@@ -409,4 +417,6 @@ class|SKYVIEW|adapter|HAT27
  | | | | |
 &nbsp; | &nbsp; |filter|OFF
 &nbsp; | &nbsp; | |500M
+ | | | | |
+&nbsp; | &nbsp; |team|numeric value
 
