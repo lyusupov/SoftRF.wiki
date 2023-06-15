@@ -28,7 +28,7 @@ Factory default baud rate setting for both U-blox M10S and Quectel L76K is **960
 
 <br>
 
-This is an illustration of a session with U-blox **U-Center**
+This is an illustration of session with U-blox **U-Center**
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-25.jpg)
 
