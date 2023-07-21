@@ -90,6 +90,12 @@ One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for
 
 **Banana PicoW-S3** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
 
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-56.jpg)
+
+<br>
+
 Unlike the Raspberry product, the Banana one -
 * is based on a high performance Espressif **ESP32-S3** SoC ;
 * has more spare built-in flash memory space _(approx. 3.5 Mbytes)_ to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
