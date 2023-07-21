@@ -24,7 +24,7 @@
     * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Badge)
     * [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care)
-    * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)
 <!-- * [Bracelet Edition](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
 * [Prime Edition MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII.-Quick-start) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
@@ -41,7 +41,7 @@
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/v4)
     * [ESP32 adapter](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
     * [ESP32‐C3 upgrade](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* [ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave Concept](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Uni Edition](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
     * [Firmware installation](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-Firmware-maintenance-procedures)
@@ -57,7 +57,7 @@
     * [Settings](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Dongle)
 * [Lego Edition](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
-* [Balkan Edition](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Balkan Edition](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)
 * [Academy Edition](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
 * [UAV Edition](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)
     * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV-BOM)
@@ -103,7 +103,7 @@
         * [Avare](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#avare)
         * [ForeFlight](https://github.com/lyusupov/SoftRF/wiki/Garmin-GDL90-compatibility#foreflight)
     * [Integration with airborne (Stratux, PilotAware,...) and groundstation (FlightRadar24, FlightAware,...) ADS-B receivers](https://github.com/lyusupov/SoftRF/wiki/Integration-with-RTL%E2%80%90SDR-based-ADS%E2%80%90B-receivers)
-    * [Combined use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Combined-use-of-multiple-SoftRF-units) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
+    * [Combined use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Combined-use-of-multiple-SoftRF-units)
     * Naviter [Oudie connection](https://github.com/ivonovak/SoftRF-Naviter-Oudie) tips
 
 * Archive
