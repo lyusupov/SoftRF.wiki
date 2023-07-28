@@ -1,5 +1,6 @@
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg)
 
+* [Display notes](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#display-notes)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
 * [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
@@ -49,7 +50,17 @@ This **SkyView**'s variant is based on third-party's hardware:
 Just plug the **Pico W** product into the pin header of the **Waveshare e-Paper** and you are all set:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-47.jpg)
- 
+
+<br>
+
+## Display notes
+
+**Waveshare Pico e-Paper 2.7** product has two major versions:
+* **V1** uses Dalian's GDEW027W3  2.7" inch display
+* **V2** uses Dalian's GDEY027T91 2.7" inch display
+
+**ATTENTION**: even though both versions are able to operate with the SkyView firmware _( effective from [Release 0.13](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) )_ , be aware that the new **GDEY027T91 display has issues with UV resistance** capabilities. Be ready to facilitate an **anti-UV** film or glass filter when you go to use the display outdoor against direct sunlight.
+
 ## Disclaimer
 
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
@@ -72,7 +83,7 @@ If you have issues with bringing up your new Waveshare Pico or just not happy wi
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Raspberry Pico W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DD36aMv)&nbsp;[2](https://s.click.aliexpress.com/e/_DcY7StF)&nbsp;[3](https://www.aliexpress.com/item/1005004909874604.html)<br>[Other](https://www.raspberrypi.com/products/raspberry-pi-pico/?variant=raspberry-pi-pico-w)
-2|Waveshare Pico e-Paper 2.7 **V2**&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)
+2|Waveshare Pico e-Paper 2.7&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/wspicoepaper27.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DDfMOVj)
 
 <sup>2</sup> - **2.7-inch 2-color** (black and white) version of the Waveshare Pico **is the only one supported by SkyView's firmware**.
 
