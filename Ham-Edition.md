@@ -7,6 +7,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
 ## Compatibility <sup>1</sup>
@@ -39,6 +40,13 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|Samsung 21700 Li-Ion battery|1|![](https://ir.ozone.ru/s3/multimedia-s/wc800/6238871080.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DmpH2z5)&nbsp;[2](https://www.aliexpress.com/item/1005005852959379.html)&nbsp;[3](https://www.aliexpress.com/item/1005005853075057.html)
+
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
 3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
 
 ## Additional information on T-TWR Plus board
