@@ -11,17 +11,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](https://global-uploads.webflow.com/5d56c24810fbfdbe08b488cd/5fce83cb59b87b89c2407997_Protocol.pdf) <!-- (http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf)--> ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** <sup>3</sup>&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAT** <sup>4</sup> &nbsp;&nbsp;&nbsp;&nbsp; - [ADS-B @ 978 MHz](https://en.wikipedia.org/wiki/Automatic_dependent_surveillance_%E2%80%93_broadcast#Universal_Access_Transceiver_(UAT)) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **1090ES** <sup>5</sup> - [ADS-B @ 1090 MHz](https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast#1090_MHz_extended_squitter).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **1090ES** <sup>5</sup> - [ADS-B @ 1090 MHz](https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast#1090_MHz_extended_squitter) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **APRS** <sup>6</sup> &nbsp;&nbsp; - [Automatic Packet Reporting System](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System).<br>
 
 <sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
 <sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;<br>
-<sup>5</sup> - **1090ES** protocol selection is applicable for SDR ([ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)) radio only.
+<sup>5</sup> - **1090ES** protocol selection is applicable for SDR ([ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)) radio only ;<br>
+<sup>6</sup> - **APRS** protocol selection is applicable for SA868 ([Ham Edition](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition)) radio only.
 
-### Region <sup>6</sup>
 
-<!--&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>7</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>-->
+### Region <sup>7</sup>
+
+<!--&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>8</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>-->
 &nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom), 868.2 MHz band. Applicable for: **Legacy**, **OGNTP**, **FANET** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
@@ -33,8 +36,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **KR** &nbsp;&nbsp;&nbsp;&nbsp; - South Korea, 920.9 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **IL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Israel, 916.2 MHz band.<br>
 
-<sup>6</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
-<!--<sup>7</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
+<sup>7</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
+<!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
 ### Aircraft type
 
@@ -67,10 +70,10 @@ Your aircraft type.
 Control for volume level of Standalone Edition's built-in speaker.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>8</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>9</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** <br>
 
-<sup>8</sup> - Low volume level is applicable for ESP32 platform only.
+<sup>9</sup> - Low volume level is applicable for ESP32 platform only.
 
 ### LED ring direction
 
@@ -80,14 +83,14 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable LED ring operation.<br>
 
-### Built-in Bluetooth <sup>9</sup>
+### Built-in Bluetooth <sup>10</sup>
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** - disable built-in Bluetooth operation ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>10</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar and LK8000 software as well).<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>11</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar and LK8000 software as well).<br>
 
-<sup>9</sup> - mode selection is available for SoftRF firmware running on ESP32, ESP32-S3 and ESP32-C3 platforms only. ESP32 can do either Bluetooth SPP or LE ; ESP32-S3 and ESP32-C3 can operate in LE mode only.<br>
-<sup>10</sup> - LE mode may not work properly with iOS devices.
+<sup>10</sup> - mode selection is available for SoftRF firmware running on ESP32, ESP32-S3 and ESP32-C3 platforms only. ESP32 can do either Bluetooth SPP or LE ; ESP32-S3 and ESP32-C3 can operate in LE mode only.<br>
+<sup>11</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
 
@@ -102,42 +105,42 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (UDP dest. port 10110) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **TCP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over Wi-Fi (TCP source port 2000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>11</sup><br>
-&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over built-in USB. <sup>12</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>12</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over built-in USB. <sup>13</sup><br>
 
-<sup>11</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
-<sup>12</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
+<sup>12</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>13</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### GDL90
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Garmin  GDL90 data ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data over UART ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UDP** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over Wi-Fi (UDP dest. port 4000) ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>13</sup><br>
-&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over built-in USB. <sup>14</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>14</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over built-in USB. <sup>15</sup><br>
 
-<sup>13</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
-<sup>14</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
+<sup>14</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>15</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### Dump1090
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Off** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not deliver Dump1090 sentences ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Serial** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over UART ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>15</sup><br>
-&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over built-in USB. <sup>16</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>16</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over built-in USB. <sup>17</sup><br>
 
-<sup>15</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
-<sup>16</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
+<sup>16</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>17</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### Power save
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Disabled** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - do not use any of power saving methods ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **WiFi OFF (10 min.)** - turn SoftRF Wi-Fi AP off in 10 minutes after last client has closed it's connection ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able ; <sup>17</sup><br>
-&nbsp;&nbsp;&nbsp;&nbsp; **No Receive** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable radio receive feature to reduce device power consumption . <sup>18</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **GNSS** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - use GNSS power save method when able ; <sup>18</sup><br>
+&nbsp;&nbsp;&nbsp;&nbsp; **No Receive** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable radio receive feature to reduce device power consumption . <sup>19</sup><br>
 
-<sup>17</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only ;<br>
-<sup>18</sup> - this setting is applicable for [**Bracelet Edition**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) .
+<sup>18</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only ;<br>
+<sup>19</sup> - this setting is applicable for [**Bracelet Edition**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) .
 
 ### Stealth
 
@@ -147,7 +150,7 @@ Enable or disable 'Stealth' mode. Applicable for: **Legacy**, **OGNTP** protocol
 
 Enable or disable a tracking permit for ground stations. Applicable for: **Legacy**, **FANET** protocols.
 
-### Radio CF correction <sup>19</sup>
+### Radio CF correction <sup>20</sup>
 
 This option is for advanced users only. If you are not certain - make sure that this setting is equal to 0.
 
@@ -157,9 +160,9 @@ Represented in kHz. Range: from -30 up to 30.
 
 Most likely that you don't need to change anything here. [This page](https://github.com/lyusupov/SoftRF/wiki/Frequency-deviation) contains measured frequency deviation of different radio modules been used.
 
-<sup>19</sup> - this setting is applicable for SX1276 radio only.
+<sup>20</sup> - this setting is applicable for SX1276 radio only.
 
-### IGC key <sup>20</sup>
+### IGC key <sup>21</sup>
 
 A 128-bit hexadecimal key that is in use to encrypt an aircraft position information. This feature is designed to ensure secure data transfer through OGN network toward FAI server while FAI/IGC Category 1 sport event is taking place.
 
@@ -178,7 +181,7 @@ Access to the hexadecimal key on the ESP32 is provided through WebUI. For other 
 
 **ATTENTION**: Use of **wrong key will make your device ignored** by both air traffic and OGN ground stations. If you are uncertain - leave the key value to stay 00000000000000000000000000000000 _(i.e. no encryption)_ all the time.
 
-<sup>20</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
+<sup>21</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
 
 
 <br>
