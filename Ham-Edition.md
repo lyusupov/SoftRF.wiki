@@ -52,4 +52,5 @@ Number|Part|Qty|Picture|Source
 ## Additional information on T-TWR Plus board
 
 1. [LilyGO&#174; product info](https://www.lilygo.cc/products/t-twr-plus)
-2. [APRS @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)
+2. Schematics: [Rev. 2.0](https://github.com/Xinyuan-LilyGO/T-TWR/blob/master/schematic/T-TWR-Plus_Rev2.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+3. [APRS @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
