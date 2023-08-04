@@ -1,7 +1,7 @@
 ### Mode
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Normal** - Regular operation. GNSS module is in use as a source of positional information ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Bridge** &nbsp; - Raw data RF packets forwarding to and from a Wi-Fi client's application ([Emulator](https://github.com/lyusupov/SoftRF/tree/master/software/app/Emulator)) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Bridge** &nbsp; - Raw data RF packets forwarding to and from a Wi-Fi client's application ( [Emulator](https://github.com/lyusupov/SoftRF/tree/master/software/app/Emulator) ) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAV** &nbsp;&nbsp;&nbsp;&nbsp; - for use with MAVLINK 1.0 compatible autopilot .<br>
 
 ### Protocol <sup>1</sup>
@@ -14,12 +14,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **1090ES** <sup>5</sup> - [ADS-B @ 1090 MHz](https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast#1090_MHz_extended_squitter) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **APRS** <sup>6</sup> &nbsp;&nbsp; - [Automatic Packet Reporting System](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System).<br>
 
-<sup>1</sup> - protocol selection is available for SX1276/SX1262 ([SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition), [Prime MkIII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII), [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)) or CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radios only ;<br>
+<sup>1</sup> - protocol selection is available for SX1276/SX1262 ( [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition), [Prime MkIII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII), [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ) or CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
-<sup>3</sup> - **FANET** protocol is not applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio ;<br>
-<sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ([Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)) radio only ;<br>
-<sup>5</sup> - **1090ES** protocol selection is applicable for SDR ([ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)) radio only ;<br>
-<sup>6</sup> - **APRS** protocol selection is applicable for SA868 ([Ham Edition](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition)) radio only.
+<sup>3</sup> - **FANET** protocol is not applicable for CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radio ;<br>
+<sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radio only ;<br>
+<sup>5</sup> - **1090ES** protocol selection is applicable for SDR ( [ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ) radio only ;<br>
+<sup>6</sup> - **APRS** protocol selection is applicable for SA868 ( [Ham Edition](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) ) radio only.
 
 
 ### Region <sup>7</sup>
@@ -140,7 +140,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **No Receive** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - disable radio receive feature to reduce device power consumption . <sup>19</sup><br>
 
 <sup>18</sup> - this setting is currently applicable for [**Uni Edition**](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) only ;<br>
-<sup>19</sup> - this setting is applicable for [**Bracelet Edition**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) .
+<sup>19</sup> - this setting is applicable for [**Bracelet**](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) and [**Ham**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) Editions only.
 
 ### Stealth
 
