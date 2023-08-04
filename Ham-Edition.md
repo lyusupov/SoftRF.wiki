@@ -20,3 +20,4 @@ TBD
 ## Additional information on T-TWR Plus board
 
 1. [LilyGO&#174; product info](https://www.lilygo.cc/products/t-twr-plus)
+2. [APRS @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)
