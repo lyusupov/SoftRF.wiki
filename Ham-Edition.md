@@ -10,6 +10,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
 ## Compatibility <sup>1</sup>
@@ -44,7 +45,7 @@ If you have issues with bringing up your new T-TWR Plus or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;<sup>1</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<!-- &nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br> -->
+1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<!-- &nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br> -->
 
 
 ### Recommended
@@ -64,6 +65,31 @@ Number|Part|Qty|Picture|Source
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Screen pages
+
+Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful as the system diagnostic tool.
+
+There are four different screens available:
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text) <sup>2</sup>
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>3</sup>
+
+<sup>2</sup> - 'Text' page is not available when the radio data receive function is disabled _( default setting )_ ;<br>
+<sup>3</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
+
+One can use **Power button** to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
+
+<br>
 
 ## Additional information on T-TWR Plus board
 
