@@ -2,11 +2,38 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#compatibility-1)
 * [Midi vs Mini](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#midi-vs-mini)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
+
+<br>
+
+**Midi Edition** is a successor of SoftRF [**Mini Edition**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Midi** is based upon third-party's hardware - [**Heltec Wireless Tracker**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (20+ USD).<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://heltec.org/wp-content/uploads/2023/06/tracker-1.png" width="600" height="600">
+
+
+**Wireless Tracker** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **Wireless Tracker** is an example of cutting edge technology. It contains:
+* Espressif ESP32-S3FN8 SoC ;
+* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* UniCore UC6580 L1 + L5/L2 bands GNSS receiver; it supports GPS, GLONASS, BDS, Galileo, NAVIC, QZSS ;
+* 0.96" 160x80 SPI TFT display
 
 ## Compatibility <sup>1</sup>
 
@@ -44,7 +71,9 @@ Display|built-in 0.96" OLED|built-in **0.96" `TFT`**
 USB||**`2.0 FS`**<br>**`Client/Host`**
 Air pressure sensor|external|external
 
-<br>
+## Use cases
+
+Same that the SoftRF [**Mini Edition**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition#use-cases) has.
 
 ## Disclaimer
 
@@ -90,6 +119,10 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 <br>
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 ## Additional information on Wireless Tracker board
 
