@@ -1,6 +1,8 @@
 ![](https://github.com/lyusupov/SoftRF/assets/5849637/04aac8d5-0128-4154-874e-60641f92d0a1)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#compatibility-1)
+* [Midi vs Mini](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#midi-vs-mini)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
@@ -23,6 +25,42 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Midi vs Mini
+
+Edition|[Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)|Midi|
+---|---|---
+First appearance|2020|**2023**
+SoC|Cypress PSoC 4100S|Espressif ESP32-**S3**
+Flash memory|128 KB|**`8 MB`**
+SRAM|16 KB|**`512 KB`**
+Wi-Fi||`802.11 b/g/n`
+Bluetooth|optional LE|`5 LE`
+sub-1GHz radio|SX1262|SX1262
+PMU||**`AXP2101`**
+Battery|ext. Li-Ion|ext. Li-Ion
+GNSS|GK9501 or AT6558|**`UC6580`**
+Display|built-in 0.96" OLED|built-in **0.96" `TFT`**
+USB||**`2.0 FS`**<br>**`Client/Host`**
+Air pressure sensor|external|external
+
+<br>
+
+## Disclaimer
+
+SoftRF firmware for Midi Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with Heltec Wireless Tracker development kit. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of Heltec Wireless Tracker in the firmware at any time.
+
+For the time being ( August '23 ) there were **no** critical hardware issues reported for current version of the Wireless Tracker kit. However things my change over the time...<br>
+If you have issues with bringing up your new Heltec Wireless Tracker or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
