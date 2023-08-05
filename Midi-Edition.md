@@ -55,6 +55,16 @@ No "bells and whistles" so far.
 
 ## Midi vs Mini
 
+This is a picture of [**Mini**](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition) and **Midi** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-1.jpg)
+
+<br>
+
+One can see that the new Edition is a little bit bigger than the **Mini**, that's why it's name is **Midi**.
+
+<br>
+
 Edition|[Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)|Midi|
 ---|---|---
 First appearance|2020|**2023**
