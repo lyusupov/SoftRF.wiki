@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#compatibility-1)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
@@ -25,6 +26,16 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+## Disclaimer
+
+SoftRF firmware for Ham Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO&#174; T-TWR Plus board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-TWR Plus in the firmware at any time.
+
+For the time being ( August '23 ) there were **no** critical hardware issues reported for current version of the T-TWR Plus board. However things my change over the time...<br>
+If you have issues with bringing up your new T-TWR Plus or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
