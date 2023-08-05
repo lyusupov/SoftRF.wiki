@@ -9,6 +9,7 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
 ## Compatibility <sup>1</sup>
@@ -59,6 +60,10 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 ## Additional information on T-TWR Plus board
 
