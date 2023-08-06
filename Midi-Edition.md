@@ -7,6 +7,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
 
@@ -72,14 +73,14 @@ SoC|Cypress PSoC 4100S|Espressif ESP32-**S3**
 Flash memory|128 KB|**`8 MB`**
 SRAM|16 KB|**`512 KB`**
 Wi-Fi||`802.11 b/g/n`
-Bluetooth|optional LE|`5 LE`
+Bluetooth|external LE (HM-10)|`5 LE`
 sub-1GHz radio|SX1262|SX1262
 PMU||**`AXP2101`**
 Battery|ext. Li-Ion|ext. Li-Ion
 GNSS|GK9501 or AT6558|**`UC6580`**
-Display|built-in 0.96" OLED|built-in **0.96" `TFT`**
+Display|built-in 0.96" OLED|built-in 0.96" `TFT`
 USB||**`2.0 FS`**<br>**`Client/Host`**
-Air pressure sensor|external|external
+Air pressure sensor|external BMP280|external BMP280
 
 ## Use cases
 
@@ -129,6 +130,10 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 <br>
+
+## Quick start
+
+TBD
 
 ## Settings
 
