@@ -10,7 +10,7 @@ Hardware
 <!-- * [Bracelet](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
@@ -22,7 +22,7 @@ Hardware
 
 **SkyView**
 * [EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-<!-- * [Pico](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
+* [Pico](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
 
 **Flight Recorder**
