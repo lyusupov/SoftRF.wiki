@@ -9,8 +9,8 @@
 
 **SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI, such as:
 1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-2) [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-3) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+2) [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
+3) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
 4) [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 5) [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
 6) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
