@@ -11,6 +11,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
 ## Compatibility <sup>1</sup>
@@ -88,6 +89,16 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
 :---:|:---:|:---:
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
+
+<br>
+
+## Enclosure
+
+3D printed screw-less tool-less [**case for LILYGO T-TWR Plus**](https://github.com/OpenRTX/ttwrplus-case).
+
+<br>
+
+![](https://github.com/OpenRTX/ttwrplus-case/assets/49025042/4e689ff5-3ede-4f86-8d1d-9a724dcd738a)
 
 <br>
 
