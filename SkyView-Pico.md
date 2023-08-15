@@ -59,7 +59,7 @@ Just plug the **Pico W** product into the pin header of the **Waveshare e-Paper*
 * **V1** uses Dalian's GDEW027W3  2.7" inch display
 * **V2** uses Dalian's GDEY027T91 2.7" inch display
 
-**ATTENTION**: even though both versions are able to operate with the SkyView firmware _( effective from [Release 0.13](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) )_ , be aware that the new **GDEY027T91 display has issues with UV resistance** capabilities. Be ready to facilitate an **anti-UV** film or glass filter when you go to use the display outdoor against direct sunlight.
+**ATTENTION**: even though both versions are able to operate with the SkyView firmware _( effective from [Release 0.13](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) )_ , be aware that the new **GDEY027T91 display has issues with UV resistance** capabilities. Be ready to facilitate an **anti-UV** film or glass filter when you are going to use this display outdoor against direct sunlight.
 
 ## Disclaimer
 
