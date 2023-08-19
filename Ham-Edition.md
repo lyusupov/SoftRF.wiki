@@ -15,7 +15,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
-**Ham Edition** is a new member in family of SoftRF devices. Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report its position over _Ham Radio_ bands.
+**Ham Edition** is a new member in family of SoftRF devices. Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report own position over _Ham Radio_ bands.
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
@@ -37,6 +37,16 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Tracking over Web
+
+### Glider Tracker
+
+![](https://user-images.githubusercontent.com/5849637/259740758-3892d4b3-800f-4ed4-b380-9d4974dabbee.png)
+
+### Glider Radar
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-5.jpg)
 
 ## Disclaimer
 
