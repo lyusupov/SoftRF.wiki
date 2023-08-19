@@ -4,6 +4,8 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#compatibility-1)
+* [APRS Ground Stations](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-stations)
+* [Tracking over Web](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#tracking-over-web)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
@@ -37,6 +39,16 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## APRS Ground Stations
+
+### PyPacket
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg)
+
+### Ionosphere
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg)
 
 ## Tracking over Web
 
