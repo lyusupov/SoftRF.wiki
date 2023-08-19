@@ -42,11 +42,17 @@ No "bells and whistles" so far.
 
 ## APRS Ground Stations
 
+If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS I-Gate equipment. However, someone may consider to deploy his (her) own APRS ground station.
+
 ### PyPacket
+
+Website: https://github.com/cceremuga/pypacket
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg)
 
 ### Ionosphere
+
+Website: https://github.com/cceremuga/ionosphere
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg)
 
@@ -54,9 +60,13 @@ No "bells and whistles" so far.
 
 ### Glider Tracker
 
+Website: https://glidertracker.org
+
 ![](https://user-images.githubusercontent.com/5849637/259740758-3892d4b3-800f-4ed4-b380-9d4974dabbee.png)
 
 ### Glider Radar
+
+Website: https://www.gliderradar.com
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-5.jpg)
 
