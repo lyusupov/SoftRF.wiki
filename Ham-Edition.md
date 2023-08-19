@@ -10,6 +10,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
