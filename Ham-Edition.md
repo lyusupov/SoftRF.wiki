@@ -42,7 +42,7 @@ No "bells and whistles" so far.
 
 ## APRS Ground Stations
 
-If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS I-Gate equipment. However, someone may consider to deploy his (her) own APRS ground station.
+If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station.
 
 ### PyPacket
 
