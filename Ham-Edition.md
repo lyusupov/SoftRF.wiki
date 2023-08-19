@@ -14,6 +14,14 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
+**Ham Edition** is a new member in family of SoftRF devices. Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report its position over _Ham Radio_ bands.
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+
+**Ham Edition** is based upon a partner's hardware - [**LilyGO&#174; T-TWR Plus**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials) (**T**wo-**W**ay **R**adio) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+
+![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5_96894f99-d87c-4b89-b286-a04413c0c9ba_600x600.jpg)
+
 ## Compatibility <sup>1</sup>
 
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -66,6 +74,34 @@ Number|Part|Qty|Picture|Source
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Buttons
+
+### Power (PWR) button function
+
+When unit is **Off**:<br>
+- press, wait then release Power button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release Power button to scroll onto next OLED information page, or
+- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
+
+<br>
+
+To enforce power **Off** for the device at any time - press and keep holding the Power button for **more than 6 seconds**. This event will be handled directly at the T-TWR Plus hardware level _(AXP2101 PMU silicon)_. 
+
+<br>
+
+### BOOT button function
+
+Button(s)|Function
+---|---
+BOOT with RESET|enter into Espressif Service Mode
+BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
+
+<br>
 
 ## Screen pages
 
