@@ -44,15 +44,24 @@ No "bells and whistles" so far.
 
 If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station.
 
+### APRS-ESP
+
+Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
+Website : &nbsp; https://github.com/erstec/APRS-ESP<br>
+
+![](https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png)
+
 ### PyPacket
 
-Website: https://github.com/cceremuga/pypacket
+Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
+Website : &nbsp; https://github.com/cceremuga/pypacket<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg)
 
 ### Ionosphere
 
-Website: https://github.com/cceremuga/ionosphere
+Features: &nbsp; Receive, decode, log, upload [APRS](http://www.aprs.org/) packets using low cost [RTL-SDR](http://osmocom.org/projects/sdr/wiki/rtl-sdr) devices<br>
+Website : &nbsp; https://github.com/cceremuga/ionosphere
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg)
 
