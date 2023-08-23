@@ -4,7 +4,8 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#compatibility-1)
-* [APRS Ground Stations](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-stations)
+* [Worldwide coverage](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#worldwide-coverage)
+* [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Tracking over Web](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#tracking-over-web)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
@@ -42,13 +43,13 @@ No "bells and whistles" so far.
 
 ## Worldwide coverage
 
-This is an illustration of numerous active APRS stations around the world:
+This is an illustration of numerous active [APRS stations around the world](https://aprs-map.info):
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-6.jpg" width="800">
 
-## APRS Ground Stations
+## APRS Ground Station
 
-If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station.
+If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station for personal and public use.
 
 ### APRS-ESP
 
