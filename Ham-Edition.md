@@ -40,6 +40,12 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+## Worldwide coverage
+
+This is an illustration of numerous active APRS stations around the world:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-6.jpg" width="800">
+
 ## APRS Ground Stations
 
 If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station.
