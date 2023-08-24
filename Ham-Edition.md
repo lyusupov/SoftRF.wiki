@@ -191,6 +191,7 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 1. [LilyGO&#174; product info](https://www.lilygo.cc/products/t-twr-plus)
 2. Schematics: [Rev. 2.0](https://github.com/Xinyuan-LilyGO/T-TWR/blob/master/schematic/T-TWR-Plus_Rev2.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-3. [NiceRF SA868 module product info](https://www.nicerf.com/item/2w-embedded-walkie-talkie-module-sa868)
-4. [SA868 module internal schematic](https://github.com/OpenRTX/sa8x8-fw/files/12232818/SA868-open.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-5. [APRS @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/T-TWR)
+4. [NiceRF SA868 module product info](https://www.nicerf.com/item/2w-embedded-walkie-talkie-module-sa868)
+5. [SA868 module internal schematic](https://github.com/OpenRTX/sa8x8-fw/files/12232818/SA868-open.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+6. [APRS @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
