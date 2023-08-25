@@ -6,6 +6,7 @@
 * [Use case](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#use-case)
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#compatibility-1)
 * [Operating frequencies](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#operating-frequencies)
+* [Legitimate use](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#legitimate-use)
 * [Worldwide coverage](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#worldwide-coverage)
 * [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Tracking over Web](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#tracking-over-web)
@@ -109,6 +110,12 @@ Website: https://glidertracker.org
 Website: https://www.gliderradar.com
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-5.jpg)
+
+### APRS Map
+
+Website: https://aprs-map.info
+
+![](https://user-images.githubusercontent.com/5849637/262591068-8b5dd933-5ed4-4784-b9ed-9a9bee918113.png)
 
 ## Disclaimer
 
