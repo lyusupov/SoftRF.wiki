@@ -14,6 +14,7 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
@@ -138,6 +139,10 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
+
+## Quick start
+
+TBD
 
 ## Settings
 
