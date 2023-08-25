@@ -33,7 +33,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 ## Use case
 
 Primary purpose of this SoftRF **Ham Edition** is to operate as an **APRS Beacon** in hands of aircraft pilots who are also qualified as **Licensed Ham Radio Operators**.<br>
-The time interval of position reports varies from 60 to 80 seconds. Be aware that, unlike other SoftRF Editions, the **Ham** one is not designed for collision avoidance. It is best suited for:
+The time interval of position reports varies from 60 to 80 seconds. Be aware that, unlike other [SoftRF Editions](https://github.com/lyusupov/SoftRF#models), the **Ham** one is not designed for collision avoidance. It is best suited for:
 * monitoring of your flight progress by Ground Support Team ;
 * **S**earch **a**nd **R**escue operations.
 
