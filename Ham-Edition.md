@@ -171,7 +171,7 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 <br>
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|<!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)-->
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-7.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-8.jpg)|<!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)-->
 :---:|:---:|:---:
 <!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||-->
 
