@@ -31,7 +31,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 ## Use case
 
-Primary purpose of this SoftRF **Ham Edition** is to operate as an **APRS Beacon** in hands of aircraft pilots who also qualified as **Licensed Ham Radio Operators**.
+Primary purpose of this SoftRF **Ham Edition** is to operate as an **APRS Beacon** in hands of aircraft pilots who are also qualified as **Licensed Ham Radio Operators**.
 
 <br>
 
