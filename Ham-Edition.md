@@ -79,7 +79,7 @@ If you are going to operate your **Ham Edition** in an area of good APRS signal 
 ### APRS-ESP
 
 Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
-Websites: &nbsp; https://github.com/erstec/APRS-ESP , https://github.com/nakhonthai/ESP32IGate<br>
+Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://github.com/nakhonthai/ESP32IGate )<br>
 
 ![](https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png)
 
