@@ -61,6 +61,10 @@ US|144.39|445.925
 China|144.64|
 South Korea|144.62|
 
+## Legitimate use
+
+To operate a radio transmitting device on the frequencies listed above it is typically necessary to hold current and valid **Amateur Radio Operator License** issued by your local government or non-government authority.
+
 ## Worldwide coverage
 
 This is an illustration of numerous active [APRS stations around the world](https://aprs-map.info):
