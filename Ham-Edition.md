@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#compatibility-1)
+* [Operating frequencies](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#operating-frequencies)
 * [Worldwide coverage](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#worldwide-coverage)
 * [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Tracking over Web](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#tracking-over-web)
@@ -40,6 +41,17 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Operating frequencies
+
+Region|VHF (MHz)|UHF (MHz)
+---|---|---
+Europe|144.8|432.5
+Australia|145.175|439.1
+New Zealand|144.575|432.575
+US|144.39|445.925
+China|144.64|
+South Korea|144.62|
 
 ## Worldwide coverage
 
