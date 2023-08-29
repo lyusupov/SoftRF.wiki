@@ -17,8 +17,10 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#antenna)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#leds)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
@@ -160,6 +162,19 @@ TBD
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
+## Antenna
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-11.jpg)
+
+<br>
+
+Band|SWR
+---|:---:
+**VHF**|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-13.jpg)
+**UHF**|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-12.jpg)
+
+<br>
+
 ## Buttons
 
 ### Power (PWR) button function
@@ -212,6 +227,28 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 <!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||-->
 
 <br>
+
+## LEDs
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-10.jpg)
+
+Power LED|Status
+---|---
+ON|Supply power is ON and good
+OFF|Supply power is OFF
+Flashing|Low battery voltage
+
+**GNSS LED** flashes when the device has proper satellites fix.<br>
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-9.jpg)
+
+Radio LED|Status
+---|---
+Green|Receive is active
+Red|Transmit is active
+OFF|Radio is inactive
 
 ## Enclosure
 
