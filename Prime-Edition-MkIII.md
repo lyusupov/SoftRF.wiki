@@ -165,8 +165,9 @@ one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-5|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
-6|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+5|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DksASpH)
+6|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+7|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 <br>
 
 ## Quick start
@@ -294,6 +295,18 @@ Flashing|Low battery voltage
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-21.jpg)
 
 One can use the WebUI [Settings page](https://github.com/lyusupov/SoftRF/wiki/Settings#nmea-output) to redirect NMEA/GDL90/D1090 output onto the Serial port/pins.
+
+Parts from ['optional' BoM list](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional) can be used to build the following adapters:
+
+### Bluetooth SPP adapter
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-30.jpg)
+
+<br>
+
+### RS232 adapter
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-31.jpg)
 
 <br>
 
