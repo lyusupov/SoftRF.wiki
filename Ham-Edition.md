@@ -137,8 +137,7 @@ If you have issues with bringing up your new T-TWR Plus or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<!-- &nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br> -->
-
+1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>-->
 
 ### Recommended
 
