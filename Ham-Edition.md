@@ -34,8 +34,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 ## Use case
 
-Primary purpose of this SoftRF **Ham Edition** is to operate as an **APRS Beacon** in hands of aircraft pilots who are also qualified as **Licensed Ham Radio Operators**.<br>
-The time interval of position reports varies from 60 to 80 seconds. Be aware that, unlike other [SoftRF Editions](https://github.com/lyusupov/SoftRF#models), the **Ham** one is not designed for collision avoidance. It is best suited for:
+Primary purpose of this SoftRF **Ham Edition** is to operate as an **APRS Beacon** in hands of aircraft pilots who are also qualified as **Licensed Amateur Radio Operators**.<br>
+The time interval of position reports varies from 60 to 80 seconds _(the band fair use policy requirement)_. Be aware that, unlike other [SoftRF Editions](https://github.com/lyusupov/SoftRF#models), the **Ham** one is not designed for collision avoidance. It is best suited for:
 * monitoring of your flight progress by Ground Support Team ;
 * **S**earch **a**nd **R**escue operations.
 
@@ -147,11 +147,11 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-### Optional
+<!--### Optional
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
+3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)-->
 
 ## Quick start
 
@@ -198,7 +198,7 @@ To enforce power **Off** for the device at any time - press and keep holding the
 Button(s)|Function
 ---|---
 BOOT with RESET|enter into Espressif Service Mode
-BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
+BOOT short after RESET|enter into [bootloader](https://github.com/adafruit/tinyuf2/tree/master/ports/espressif) mode
 
 <br>
 
