@@ -79,6 +79,10 @@ This is an illustration of numerous active [APRS stations around the world](http
 
 If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station for personal and public use.
 
+For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly recommended to:
+* use **aprs.glidernet.org** APRS-IS server instead of a default one ;
+* register your **Ham Edition** Device ID in the [**OGN DDB**](http://wiki.glidernet.org/ddb) at least one day prior to the first use.
+
 ### APRS-ESP
 
 Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
