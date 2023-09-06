@@ -18,6 +18,7 @@
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#serial-port)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#aircrafts-database)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#flight-recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#additional-information-on-t-beam-supreme-board) 
@@ -335,6 +336,16 @@ If the feature testing will go smooth - it may become a part of a future [**Rele
 **ATTENTION !**<br>
 One should format a micro-SD card prior to first use with the SoftRF **Flight Recorder** feature.<br>
 Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/). Other tools like built-in PC, Mac, Linux ones may or may not work.
+
+<br>
+
+## Enclosure
+
+STL files of 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
+
+<br>
+
+![](https://media.printables.com/media/prints/565428/images/4528116_5654e232-f9f8-4934-897a-14975e26a758/thumbs/inside/1600x1200/png/t-beam_supreme_meshtastic_honeycomb.webp)
 
 <br>
 
