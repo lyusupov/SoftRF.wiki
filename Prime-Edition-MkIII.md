@@ -341,7 +341,7 @@ Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/)
 
 ## Enclosure
 
-STL files of 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
+3MF files of 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
 
 <br>
 
