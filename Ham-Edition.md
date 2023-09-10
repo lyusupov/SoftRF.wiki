@@ -24,7 +24,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
-**Ham Edition** is a new member in family of SoftRF devices. Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report own position over _Ham Radio_ bands.
+**Ham Edition** is a new member in family of [SoftRF devices](https://github.com/lyusupov/SoftRF#models). Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report own position over _Ham Radio_ bands.
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
