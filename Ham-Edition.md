@@ -86,21 +86,21 @@ For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly re
 Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
 Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://github.com/nakhonthai/ESP32IGate )<br>
 
-![](https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png)
+<img src="https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png" width="800">
 
 ### PyPacket
 
 Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
 Website : &nbsp; https://github.com/cceremuga/pypacket<br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg" width="800">
 
 ### Ionosphere
 
 Features: &nbsp; Receive, decode, log, upload [APRS](http://www.aprs.org/) packets using low cost [RTL-SDR](http://osmocom.org/projects/sdr/wiki/rtl-sdr) devices<br>
 Website : &nbsp; https://github.com/cceremuga/ionosphere
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg" width="800">
 
 <br>
 
@@ -118,7 +118,7 @@ Website: https://glidertracker.org
 
 Website: https://www.gliderradar.com
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-5.jpg)
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-5.jpg" width="800">
 
 ### APRS Map
 
@@ -143,9 +143,9 @@ If you have issues with bringing up your new T-TWR Plus or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>-->
+1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>-->
 
-<sup>2</sup> - **"Standard"** version of **T-TWR Plus device is the only supported at this time.<br>
+<sup>2</sup> - **"Standard"** version of **T-TWR Plus** device is the only supported at this time. This version contains SA868 radio module with NiceRF factory default firmware.<br>
 
 ### Recommended
 
@@ -263,7 +263,7 @@ OFF|Radio is inactive
 
 <br>
 
-![](https://github.com/OpenRTX/ttwrplus-case/assets/49025042/4e689ff5-3ede-4f86-8d1d-9a724dcd738a)
+<img src="https://github.com/OpenRTX/ttwrplus-case/assets/49025042/4e689ff5-3ede-4f86-8d1d-9a724dcd738a" width="800">
 
 <br>
 
