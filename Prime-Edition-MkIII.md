@@ -198,7 +198,7 @@ The T-Beam Core board is supplied with either:
 
 <br>
 
-![](https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5574d3acb611c04adfbc57e613400dca64d3648b/assets/image/GPS_EN.jpg)
+<img src="https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5574d3acb611c04adfbc57e613400dca64d3648b/assets/image/GPS_EN.jpg" width="800">
 
 <br>
 
@@ -329,7 +329,7 @@ File data format used is the [**IGC**](http://www.ukiws.uk/GFAC/documents/tech_s
 
 <br>
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg)
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg" width="800">
 
 If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
 
@@ -345,7 +345,7 @@ Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/)
 
 <br>
 
-![](https://media.printables.com/media/prints/565428/images/4528116_5654e232-f9f8-4934-897a-14975e26a758/thumbs/inside/1600x1200/png/t-beam_supreme_meshtastic_honeycomb.webp)
+<img src="https://media.printables.com/media/prints/565428/images/4528116_5654e232-f9f8-4934-897a-14975e26a758/thumbs/inside/1600x1200/png/t-beam_supreme_meshtastic_honeycomb.webp" width="800">
 
 <br>
 
