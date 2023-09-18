@@ -201,9 +201,8 @@ Operating time from a full charge depends on your actual battery capacity.
 2. Schematics: [V07](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V0.7.pdf)&nbsp;,&nbsp;[V10](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.0.pdf)&nbsp;,&nbsp;[V11](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/LilyGo_TBeam_V1.1.pdf)&nbsp;,&nbsp;[V12](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_TBeam_V1.2.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 3. [TTGO's GitHub](https://github.com/LilyGO/TTGO-T-Beam)
 4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
-5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong  
-6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess
-7. [Naviter Oudie settings](https://github.com/ivonovak/SoftRF-Naviter-Oudie/wiki)
+5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong<!-- 6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess -->
+6. [Naviter Oudie settings](https://github.com/ivonovak/SoftRF-Naviter-Oudie/wiki)
 
 ## T-Beam V1.2
 
