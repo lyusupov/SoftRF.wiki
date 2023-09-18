@@ -57,11 +57,12 @@ Number|Part|Qty|Picture|Source
 # Errata
 
 ## Revision 1.2
-<br>
+
 No known errors.
 
 ## Revision 1.1
-This module revision has no connection between RFM95W's RESET pad and MCU.<br>
+
+[This module revision](https://oshpark.com/shared_projects/NxDuMzwo) has no connection between RFM95W's RESET pad and MCU.<br>
 <br>
 Although there were no any issues detected in operation with current SoftRF firmware, in theory this may
 cause unwanted behaviour when SoftRF user switches RF protocol from any FSK-based (Legacy, PAW, OGN) onto LoRa-based (FANET) or backward.<br>
