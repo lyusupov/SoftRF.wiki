@@ -113,7 +113,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|TTGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V11 with SX12**62**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress 1](https://s.click.aliexpress.com/e/_dTnxWSv)&nbsp;[2](https://www.aliexpress.com/item/4001286458852.html)&nbsp;[3](https://s.click.aliexpress.com/e/_dZiTdal)&nbsp;[4](https://www.aliexpress.com/item/4001287221970.html)<br><br>V11 with SX12**76**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br><!-- V11: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://www.aliexpress.com/item/32875743018.html)<br><br> -->V07 (SX12**76** only):<br>[AliExpress](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
+1|TTGO T-Beam <sup>1</sup>&nbsp;<sup>2</sup>|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/TTGO_TBeam_1.jpg" height="300" width="300">|V12 with SX12**62**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress 1](https://s.click.aliexpress.com/e/_dTnxWSv)&nbsp;[2](https://www.aliexpress.com/item/4001286458852.html)&nbsp;[3](https://s.click.aliexpress.com/e/_dZiTdal)&nbsp;[4](https://www.aliexpress.com/item/4001287221970.html)<br><br>V12 with SX12**76**: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)<br>[AliExpress 1](http://s.click.aliexpress.com/e/clSbLKmc)&nbsp;[2](https://www.aliexpress.com/store/product/TTGO-T-Beam-ESP32-Wi-Fi-Bluetooth-ESP-32-gps-NEO/2090076_32875743018.html)<!-- https://www.aliexpress.com/item/-/32873069780.html -->&nbsp;[3](http://s.click.aliexpress.com/e/cdQXzJuG)<!--https://www.aliexpress.com/item/-/32873105485.html-->&nbsp;[4](https://www.aliexpress.com/item/-/32908720374.html)<!-- &nbsp;[4](https://www.aliexpress.com/item/-/32889583204.html)-->&nbsp;[5](http://s.click.aliexpress.com/e/gFsSXKg)<!--https://www.aliexpress.com/store/product/TTGO-T-Beam-868-915-ESP32-Wi-Fi-Bluetooth/1983387_32895091799.html --><br>[Banggood](https://www.banggood.com/custlink/vvvGPtjyrJ)<br>[Ebay](https://www.ebay.com/itm/TTGO-T-Beam-ESP32-Wireless-Bluetooth-WiFi-Module-ESP-32-GPS-NEO-6M-SMA-LORA-32-/153024103073)<br>[Amazon US](https://www.amazon.com/T-Beam-wireless-Bluetooth-Module-Battery/dp/B07DGF3S22)<br>[Amazon CA](https://www.amazon.ca/dp/B07DGF3S22)<br>[Alibaba](https://www.alibaba.com/product-detail/TTGO-T-Beam-ESP32-LORA-32_60761266366.html?spm=a2747.manage.list.89.58e971d2Rm1zbW)<br><br><!-- V11: ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://www.aliexpress.com/item/32875743018.html)<br><br> -->V07 (SX12**76** only):<br>[AliExpress](http://s.click.aliexpress.com/e/EKQW70xe)<br> 
 2|Antenna <br>868 MHz <sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)  
 3|Samsung 18650 Li-Ion battery|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/samsung-18650.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_Dc8jqVL)&nbsp;[2](https://www.aliexpress.com/item/1005002767974484.html)&nbsp;[3](https://www.aliexpress.com/item/1005004257157381.html)
 
@@ -148,7 +148,7 @@ STL files of 3D printable enclosure are available. For details, please, read [th
 
 Current consumption from 3.7 Volt battery:
 
-T-Beam variant|V02-V07|V08-V11
+T-Beam variant|V02-V07|V08-V12
 ---|---|--- 
 Active mode|<p align="center">280-300 mA</p>|<p align="center">160-180 mA</p>
 Sleep|<p align="center">N/A</p>|<p align="center">0.6-0.9 mA</p> 
@@ -232,7 +232,7 @@ Revision V11 (a.k.a. T22_V1.1 20191212) of T-Beam board is available in two vari
 
 <sup>2</sup> - SX12**62** is the most recent sub-1GHz radio IC from Semtech Corp. 
 
-Both of radio modules are supported by current revision [1.0-RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) of **SoftRF** firmware for ESP32 platform.
+Both of radio modules are supported since revision [1.0-RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) of **SoftRF** firmware for ESP32 platform.
 
 The board's PCB layout has been changed. RF antenna connector is now off-center:<br>
 
@@ -272,4 +272,4 @@ When unit is **On**:<br>
 - press and keep holding power button for 3-5 seconds to put the unit in **Sleep mode**, or
 - press and keep holding the button for 6+ seconds to put the unit in complete **Power Off** state.
 
-<sup>3</sup> - valid for V08-V11 T-Beam hardware with [SoftRF RC8](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc8) and [RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) firmware revisions only
+<sup>3</sup> - valid for V08-V12 T-Beam hardware with SoftRF firmware revision [RC7](https://github.com/lyusupov/SoftRF/releases/tag/1.0-rc7) or a more recent one
