@@ -453,7 +453,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
     * YouTube: [1](https://www.youtube.com/watch?v=1Gyg51ySmrI)
 5. Videos made by the **Badge** users: [**1**](https://www.youtube.com/watch?v=vQITpX5nyfg) , [2](https://www.youtube.com/watch?v=vmusobZuuo0) , [3](https://www.youtube.com/watch?v=6yr7QQw5JGM) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 6. [Hackster.io article](https://www.hackster.io/news/lilygo-s-t-echo-is-a-tiny-battery-powered-epaper-display-with-lora-bluetooth-nfc-and-gps-radios-5b6e1ad5fb5e)
-7. Photo made by the **Badge** user:
+7. Photo taken by the **Badge** user:
 
 <img src="https://m.media-amazon.com/images/I/71Vk+S0dkkL.jpg" width="800">
 
