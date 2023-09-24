@@ -4,7 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#compatibility-3)
-* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#certificates) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#certificates)
 * [Operating range](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#operating-range)
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#antenna)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#screen-pages)
@@ -25,8 +25,8 @@
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#aircrafts-database)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#battery-life)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#display-care)
-* [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional-equipment) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
@@ -64,7 +64,7 @@ The **T-Echo** is an example of cutting edge technology. It contains:
 * _optional_ TDK InvenSense MPU-9250 Inertial Measurement Unit <sup>2</sup>
 
 <sup>1</sup> - some of the LilyGO&#174; T-Echo product variants may not have the pressure sensor. If you need it - make sure that the option is selected in your order ;<br>
-<sup>2</sup> - InvenSense MPU-9250 is a part of [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>
+<sup>2</sup> - InvenSense MPU-9250 is a part of [**Expansion module**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-48.jpg)
@@ -92,11 +92,11 @@ No "bells and whistles" so far.
 
 ## Certificates
 
-Effective from November 16th of year 2022 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) the **LilyGO T-Echo** has the following certificate of compliance :
+Effective from November 16th of year 2022 the **LilyGO T-Echo** has the following certificate of compliance :
 
 * (US) FCC ID : [2ASYE-T-ECHO](https://fccid.io/2ASYE-T-ECHO)
 
-and effective from November 18th of year 2022 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) the product has this certificate as well :
+and effective from November 18th of year 2022 the product has this certificate as well :
 
 * (EU) CE : [ATTESTATION OF CONFORMITY](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)
 
@@ -176,7 +176,7 @@ The values from (optional) Bosch air pressure sensor are in use for:
 Is it a lot? Probably, not much...<br>
 However, the sensor option costs only a fraction of the **T-Echo** full price. It is up to you to decide - does this option has a worth for you or it does not.
 
-One can also add BMP280 air pressure sensor into the **T-Echo** device by means of this new [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+One can also add BMP280 air pressure sensor into the **T-Echo** device by means of this new [**Expansion module**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <sup>7</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
@@ -227,7 +227,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|T-Echo ABS shell:&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>White, Black, Brown, Gray|1|![](https://user-images.githubusercontent.com/5849637/149492017-2e44c8ef-4e5a-4792-9c5b-416dabea61e1.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_A9F5O5)
+1|T-Echo ABS shell:<br>White, Black, Brown, Gray|1|![](https://user-images.githubusercontent.com/5849637/149492017-2e44c8ef-4e5a-4792-9c5b-416dabea61e1.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_A9F5O5)
 2|868 MHz SMA dipole antenna&nbsp;<sup>11</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 3|Antenna <br>868 MHz <sup>11</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
 4|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
@@ -283,7 +283,7 @@ These are two of the enclosure variants, side by side:
 <br>
 
 Effective from February of year 2022, the LilyGO company has started to ship T-Echo product with molded ABS plastic enclosure.<br>
-Effective from June, this enclosure type can be [ordered separately](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) as well. ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+Effective from June, this enclosure type can be [ordered separately](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional) as well.
 
 There are four choices of color available: cream white, black, brown, gray.
 
@@ -437,7 +437,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 
 ## Optional equipment
 
-**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
 
 <img src="https://user-images.githubusercontent.com/5849637/172063987-6241aa4b-cb31-4df0-961c-80d815bdd052.jpg" width="500"><br>
 
