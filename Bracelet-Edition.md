@@ -82,7 +82,7 @@ By default, the **Bracelet** is configured to operate over **FANET** radio proto
 
 When other air traffic with the same radio protocol been enabled will fly around - the pilot will be able to see you and avoid.
 
-You may consider to use it in conjunction with SoftRF [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg).
+You may consider to use it in conjunction with SoftRF [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
 
 <br>
 
@@ -204,7 +204,7 @@ T-Impulse 'stock' 250 mAh battery is confirmed to operate over 9 hours in 'activ
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-4.jpg)
 
 ## Optional equipment
-1. [**SoftRF Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is a companion device for the **Bracelet**.
+1. [**SoftRF Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a companion device for the **Bracelet**.
 
 <br>
 
