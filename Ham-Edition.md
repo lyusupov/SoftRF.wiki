@@ -88,6 +88,7 @@ Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://githu
 
 <img src="https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png" width="800">
 
+<!--
 ### PyPacket
 
 Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
@@ -101,6 +102,14 @@ Features: &nbsp; Receive, decode, log, upload [APRS](http://www.aprs.org/) packe
 Website : &nbsp; https://github.com/cceremuga/ionosphere
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg" width="800">
+-->
+
+### Dire Wolf
+
+Features: &nbsp; **Dire Wolf** is a software AX.25 packet modem/TNC/RTL-SDR and APRS encoder/decoder.<br>
+Website : &nbsp; https://github.com/wb2osz/direwolf
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-14.jpg" width="800">
 
 <br>
 
