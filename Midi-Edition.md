@@ -9,6 +9,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
 
 <br>
@@ -138,6 +139,14 @@ TBD
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Enclosure
+
+![](https://img.thingiverse.com/cdn-cgi/image/fit=contain,quality=90,width=863,height=486/https://cdn.thingiverse.com/assets/a1/a0/0c/95/f5/large_display_1819658d-3c37-4aec-9d00-5215a14f1ab9.jpg)
+
+<br>
+
+STL files of this enclosure are [available on Thingiverse](https://github.com/lyusupov/SoftRF/tree/master/case/Mini).
 
 ## Additional information on Wireless Tracker board
 
