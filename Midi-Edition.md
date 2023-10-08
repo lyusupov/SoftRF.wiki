@@ -146,7 +146,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 <br>
 
-STL files of this enclosure are [available on Thingiverse](https://github.com/lyusupov/SoftRF/tree/master/case/Mini).
+STL files of this enclosure are [available on Thingiverse](https://www.thingiverse.com/thing:6249907).
 
 ## Additional information on Wireless Tracker board
 
