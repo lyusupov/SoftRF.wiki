@@ -109,7 +109,7 @@ If you have issues with bringing up your new Heltec Wireless Tracker or just not
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Heltec<br>Wireless Tracker&nbsp;<sup>2</sup>|1|![](https://heltec.org/wp-content/uploads/2023/06/tracker-3.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkKXOFn)&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>
+1|Heltec<br>Wireless Tracker&nbsp;<sup>2</sup>|1|![](https://heltec.org/wp-content/uploads/2023/06/tracker-3.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkKXOFn)&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>[Amazon](https://www.amazon.com/MakerFocus-Integrate-Bluetooth-Development-Intelligent/dp/B0CG1GG1LQ)
 
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
