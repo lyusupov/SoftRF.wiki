@@ -57,9 +57,16 @@ No "bells and whistles" so far.
 
 ## Certificates
 
-The **Olimex LoRa-STM32WL-DevKit** has few **CE** and **RoHS** signs on the product PCB and it's LoRa module.
+The **Olimex LoRa-STM32WL-DevKit**  has the following certificates :
+
+* [EU Declaration of Conformity](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/resources/EU-DOC-LoRa-STM32WL-DevKit.pdf)
+* [UKCA Declaration of Conformity](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/resources/UKCA-DOC-LoRa-STM32WL-DevKit.pdf)
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-2.jpg)
+
+These approvals are typically applicable for:
+- land use and
+- with genuine factory firmware.
 
 For more information, please, contact to Olimex sales or customer service.
 
