@@ -39,6 +39,17 @@
 <sup>7</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
 <!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
+**ATTENTION**: the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
+
+Region|VHF (MHz)|UHF (MHz)
+---|---|---
+Europe|144.8|432.5
+Australia|145.175|439.1
+New Zealand|144.575|432.575
+US|144.39|445.925
+China|144.64|
+South Korea|144.62|
+
 ### Aircraft type
 
 Your aircraft type.
