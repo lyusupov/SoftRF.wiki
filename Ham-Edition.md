@@ -81,6 +81,14 @@ If you are going to operate your **Ham Edition** in an area of good APRS signal 
 
 For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly recommended to use **aprs.glidernet.org** APRS-IS server instead of a default one.
 
+### ESP32IGate
+
+Features: &nbsp; APRS Internet Gateway + TNC<br>
+Website : &nbsp; https://github.com/nakhonthai/ESP32IGate<br>
+
+<img src="https://user-images.githubusercontent.com/16043758/274637466-7f3ba816-83eb-4132-9c85-b86dd4c164c8.jpg" width="800">
+
+<!--
 ### APRS-ESP
 
 Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
@@ -88,7 +96,6 @@ Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://githu
 
 <img src="https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png" width="800">
 
-<!--
 ### PyPacket
 
 Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
