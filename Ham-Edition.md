@@ -138,7 +138,7 @@ Website: https://www.gliderradar.com
 
 ### APRS Map
 
-Website: https://aprs-map.info
+Website: https://aprs-map.info , https://aprsdirect.de
 
 ![](https://user-images.githubusercontent.com/5849637/262591068-8b5dd933-5ed4-4784-b9ed-9a9bee918113.png)
 
