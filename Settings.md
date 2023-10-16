@@ -41,7 +41,7 @@
 
 **ATTENTION:**
 
-1) **FANET** protocol frequencies and bandwidth
+1) **FANET** protocol frequency and bandwidth
 
 Region|MHz|BW (KHz)
 ---|---|---
