@@ -39,7 +39,16 @@
 <sup>7</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
 <!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
-**ATTENTION**: the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
+**ATTENTION:**
+
+1) **FANET** protocol frequencies and bandwidth
+
+Region|MHz|BW (KHz)
+---|---|---
+Europe , Russia, India|868.2|250
+US/CA, Australia , South Korea , Israel|920.8|500
+
+2) the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
 
 Region|VHF (MHz)|UHF (MHz)
 ---|---|---
