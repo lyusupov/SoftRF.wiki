@@ -71,7 +71,7 @@ To operate a radio transmitting device on the frequencies listed above it is typ
 
 ## Worldwide coverage
 
-This is an illustration of numerous active [APRS stations around the world](https://aprs-map.info):
+This is an illustration of numerous active [APRS stations around the world](https://aprsdirect.de):
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-6.jpg" width="800">
 
