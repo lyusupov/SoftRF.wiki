@@ -21,6 +21,7 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#leds)
+* [Sensor](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#sensor)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
@@ -171,11 +172,12 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-<!--### Optional
+### Optional
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-3|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)-->
+3|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+<!--4|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)-->
 
 ## Quick start
 
@@ -184,6 +186,10 @@ TBD
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+Few advanced settings _(beyond WebUI minimum)_ can be applied with **settings.json** file stored in the FAT filesystem of **Ham Edition's** emulated USB Mass Storage:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-17.jpg" width="800">
 
 ## Antenna
 
@@ -272,6 +278,25 @@ Radio LED|Status
 Green|Receive is active
 Red|Transmit is active
 OFF|Radio is inactive
+
+## Sensor
+
+One can solder an external [I<sup>2</sup>C air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional) as follows:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-16.jpg" width="500"><br>
+
+
+The sensor is to be detected at boot time:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-15.jpg)
+
+<br>
+
+One more OLED screen page is available when the sensor is active:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
+
+<br>
 
 ## Enclosure
 
