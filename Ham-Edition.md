@@ -319,4 +319,4 @@ One more OLED screen page is available when the sensor is active:
 4. [SA868 module internal schematic](https://github.com/OpenRTX/sa8x8-fw/files/12232818/SA868-open.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 5. [**APRS** @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 6. one more T-TWR Plus [**APRS** video on Facebook](https://www.facebook.com/groups/aprsth/posts/6370012186367283/)
-7. [**OpenRTX** for T-TWR Plus](https://openrtx.org/#/hardware/ttwrplus)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+7. [**OpenRTX** for T-TWR Plus](https://openrtx.org/#/hardware/ttwrplus)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;[Twitter](https://twitter.com/OpenRtx/status/1704954487184453848)&nbsp;,&nbsp;[nightly build](https://files.openrtx.org/nightly/)
