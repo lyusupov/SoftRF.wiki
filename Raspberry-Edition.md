@@ -84,7 +84,7 @@ but a multiple-core variant, such as 2 Model B (or more advanced 3 Model B), is 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|Dragino LoRa/GPS HAT&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Dragino_HAT.jpg)|[AliExpress 1](http://s.click.aliexpress.com/e/clVjdbOo)&nbsp;[2](https://www.aliexpress.com/item/-/32891200256.html)&nbsp;[3](http://s.click.aliexpress.com/e/cXxRctSC)&nbsp;[4](http://s.click.aliexpress.com/e/gZK6Emk)
+1|Dragino LoRa/GPS HAT&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/Dragino_HAT.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_Dk4Xq4T)&nbsp;[2](https://www.aliexpress.com/item/-/32891200256.html)&nbsp;[3](http://s.click.aliexpress.com/e/cXxRctSC)&nbsp;[4](http://s.click.aliexpress.com/e/gZK6Emk)
 2|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
