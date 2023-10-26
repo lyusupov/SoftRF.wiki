@@ -76,7 +76,6 @@ SRAM|16 KB|**`512 KB`**
 Wi-Fi||`802.11 b/g/n`
 Bluetooth|external LE (HM-10)|`5 LE`
 sub-1GHz radio|SX1262|SX1262
-PMU||**`AXP2101`**
 Battery|ext. Li-Ion|ext. Li-Ion
 GNSS|GK9501 or AT6558|**`UC6580`**
 Display|built-in 0.96" OLED|built-in 0.96" `TFT`
