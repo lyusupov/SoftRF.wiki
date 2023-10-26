@@ -9,6 +9,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#buttons)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#enclosure)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
 
@@ -138,6 +139,21 @@ TBD
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Buttons
+
+### BOOT button function
+
+When unit is **Off**:<br>
+- press and release mode button to turn the unit **On**.
+
+When unit is **On**:<br>
+
+Button(s)|Function
+---|---
+BOOT|press and keep holding mode button for 2-3 seconds to turn the unit **Off**
+BOOT with RESET|enter into Espressif Service Mode
+BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyuf2/tree/master/ports/espressif) mode
 
 ## Enclosure
 
