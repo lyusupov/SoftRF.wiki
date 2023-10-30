@@ -11,6 +11,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#buttons)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#enclosure)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#battery-life)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
 
 <br>
@@ -162,6 +163,17 @@ BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyu
 <br>
 
 STL files of this enclosure are [available on Thingiverse](https://www.thingiverse.com/thing:6249907).
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">180 mA</p>
+Sleep|<p align="center">TBD</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 ## Additional information on Wireless Tracker board
 
