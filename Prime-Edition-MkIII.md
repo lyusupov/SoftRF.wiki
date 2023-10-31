@@ -126,7 +126,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
+1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
