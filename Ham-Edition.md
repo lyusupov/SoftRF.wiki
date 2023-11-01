@@ -20,6 +20,7 @@
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#antenna)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#screen-pages)
+* [GNSS receiver](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#gnss-receiver)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#leds)
 * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#sensor)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
@@ -255,6 +256,21 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 :---:|:---:|:---:
 <!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||-->
 
+<br>
+
+## GNSS receiver
+
+The LilyGO&#174; T-TWR Plus board comes with Quectel L76K GNSS module.
+
+<img src="https://www.4gltemall.com/media/catalog/product/cache/1/image/650x650/9df78eab33525d08d6e5fb8d27136e95/q/u/quectel_l76k.jpg" width="400">
+
+<br>
+
+One may try [**this page**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-GNSS-troubleshooting) out **to troubleshoot** the GNSS related issues if any.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-26.jpg" width="400">
+
+<br>
 <br>
 
 ## LEDs
