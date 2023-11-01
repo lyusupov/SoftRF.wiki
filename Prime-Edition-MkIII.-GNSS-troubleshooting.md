@@ -46,7 +46,7 @@ Model|GNSS|bps
 
 GNSS|Application
 ---|--- 
-U-blox M10S|[**U-Center** software](https://www.u-blox.com/en/product/u-center)
+U-blox M10S|[**U-Center**](https://www.u-blox.com/en/product/u-center)
 Quectel L76K|[**GnssToolKit3**](https://github.com/zxcwhale/GnssToolKit3-binaries/releases)
 UniCore UC6580|[**UPrecise**](https://en.unicorecomm.com/download?id=4#tab)
 
