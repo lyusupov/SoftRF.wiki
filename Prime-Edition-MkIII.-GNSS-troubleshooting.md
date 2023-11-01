@@ -39,7 +39,16 @@ Model|GNSS|bps
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-4.jpg" width="600">
 
-5. Download [**U-Center** software](https://www.u-blox.com/en/product/u-center) for U-Blox M10S, [**GnssToolKit3**](https://github.com/zxcwhale/GnssToolKit3-binaries/releases) for Quectel L76K or **UPrecise** for  UniCore UC6580;
+<br>
+<br>
+
+5. Download an appropriate application software ;
+
+GNSS|Application
+---|--- 
+U-blox M10S|[**U-Center** software](https://www.u-blox.com/en/product/u-center)
+Quectel L76K|[**GnssToolKit3**](https://github.com/zxcwhale/GnssToolKit3-binaries/releases)
+UniCore UC6580|[**UPrecise**](https://en.unicorecomm.com/download?id=4#tab)
 
 6. Follow the genuine manufacturer software manuals to troubleshoot your issues.
 
