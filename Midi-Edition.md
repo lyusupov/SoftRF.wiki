@@ -10,6 +10,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#buttons)
+* [GNSS receiver](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#gnss-receiver)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#battery-life)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
@@ -155,6 +156,22 @@ Button(s)|Function
 BOOT|press and keep holding mode button for 2-3 seconds to turn the unit **Off**
 BOOT with RESET|enter into Espressif Service Mode
 BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyuf2/tree/master/ports/espressif) mode
+
+<br>
+
+## GNSS receiver
+
+The Heltec Wireless Tracker board is supplied with built-in GNSS module based on UniCore UC6580 chip.
+
+![](https://en.unicorecomm.com/assets/upload/image/UC65802.png)
+
+<br>
+
+One may try [**this page**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-GNSS-troubleshooting) out **to troubleshoot** the GNSS related issues if any.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-4.jpg" width="400">
+
+<br>
 
 ## Enclosure
 
