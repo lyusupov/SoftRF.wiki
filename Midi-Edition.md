@@ -168,6 +168,14 @@ The Heltec Wireless Tracker board is supplied with built-in GNSS module based on
 
 <br>
 
+A user may see the GNSS receiver model on a WebUI page:
+
+<br>
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/midi-5.jpg)
+
+<br>
+
 One may try [**this page**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-GNSS-troubleshooting) out **to troubleshoot** the GNSS related issues if any.
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-4.jpg" width="400">
