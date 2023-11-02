@@ -83,10 +83,10 @@ If you are going to operate your **Ham Edition** in an area of good APRS signal 
 
 For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly recommended to use **aprs.glidernet.org** APRS-IS server instead of a default one.
 
-### ESP32IGate
+### ESP32APRS
 
 Features: &nbsp; APRS Internet Gateway + TNC<br>
-Website : &nbsp; https://github.com/nakhonthai/ESP32IGate<br>
+Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
 
 <img src="https://user-images.githubusercontent.com/16043758/274637466-7f3ba816-83eb-4132-9c85-b86dd4c164c8.jpg" width="800">
 
