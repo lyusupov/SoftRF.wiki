@@ -281,9 +281,15 @@ Power LED|Status
 ---|---
 ON|Supply power is ON and good
 OFF|Supply power is OFF
-Flashing|Low battery voltage
+Flashing|Low battery voltage <sup>3</sup>
 
 **GNSS LED** flashes when the device has proper satellites fix.<br>
+
+<sup>3</sup> - when battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-29.jpg)
+
+<br>
 
 <br>
 
