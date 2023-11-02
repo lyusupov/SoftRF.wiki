@@ -13,6 +13,7 @@
 * [GNSS receiver](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#gnss-receiver)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#battery-life)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#additional-information-on-wireless-tracker-board) 
 
 <br>
@@ -191,6 +192,20 @@ Active|<p align="center">180 mA</p>
 Sleep|<p align="center">TBD</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+## Optional equipment
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Midi Edition**.
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
 
 ## Additional information on Wireless Tracker board
 
