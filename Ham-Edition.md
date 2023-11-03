@@ -85,10 +85,10 @@ For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly re
 
 ### ESP32APRS
 
-Features: &nbsp; APRS Internet Gateway + TNC<br>
+Features: &nbsp; APRS Internet Gateway + Digipeater + TNC<br>
 Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
 
-<img src="https://user-images.githubusercontent.com/16043758/274637466-7f3ba816-83eb-4132-9c85-b86dd4c164c8.jpg" width="800">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
 
 <!--
 ### APRS-ESP
@@ -131,6 +131,12 @@ For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly re
 Website: https://glidertracker.org
 
 ![](https://user-images.githubusercontent.com/5849637/259740758-3892d4b3-800f-4ed4-b380-9d4974dabbee.png)
+
+### Spot the gliders
+
+Website: https://live.glidernet.org
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-18.jpg" width="800">
 
 ### Glider Radar
 
