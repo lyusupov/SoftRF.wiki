@@ -332,7 +332,7 @@ One more OLED screen page is available when the sensor is active:
 
 <br>
 
-<img src="https://github.com/OpenRTX/ttwrplus-case/assets/49025042/4e689ff5-3ede-4f86-8d1d-9a724dcd738a" width="800">
+<img src="https://static.wixstatic.com/media/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.jpg/v1/fill/w_412,h_999,al_c,q_90/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.webp" width="300">
 
 <br>
 
