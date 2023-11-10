@@ -207,7 +207,7 @@ Few advanced settings _(beyond WebUI minimum)_ can be applied with **settings.js
 Band|SWR
 ---|:---:
 **VHF**|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-13.jpg)
-**UHF**|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-12.jpg)
+**UHF**|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-12.jpg" width="477">
 
 <br>
 
