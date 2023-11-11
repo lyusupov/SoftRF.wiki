@@ -10,12 +10,14 @@ Hardware
 <!-- * [Bracelet](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) -->
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Ham](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
+* [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 * [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
-* [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)
 * [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
 * [Raspberry](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition)
 * [Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)
@@ -30,7 +32,7 @@ Hardware
 
 **Adapters**
 * [WebTop Serial](https://github.com/lyusupov/SoftRF/wiki/WebTop-Serial-adapter)
-* [WebTop USB](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [WebTop USB](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB)
 * [USB to Bluetooth](https://github.com/lyusupov/SoftRF/wiki/USB-to-Bluetooth-adapter)
 
 Software
