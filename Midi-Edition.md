@@ -218,6 +218,7 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Additional information on Wireless Tracker board
 
 1. [Heltec product info](https://heltec.org/project/wireless-tracker/)
-2. Schematics: [V0.3](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker0.3/HTIT-Tracker_V0.3.pdf)&nbsp; , &nbsp;[V0.5](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker0.5/HTIT-Tracker_V0.5.pdf)&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2. [Video](https://www.amazon.com/live/video/094d6ae3792f4dee88daf29bf398fd4a)
+3. Schematics: [V0.3](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker0.3/HTIT-Tracker_V0.3.pdf)&nbsp; , &nbsp;[V0.5](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker0.5/HTIT-Tracker_V0.5.pdf)&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
