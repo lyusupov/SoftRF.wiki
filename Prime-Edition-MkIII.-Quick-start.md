@@ -2,7 +2,7 @@
 
     <sup>1</sup> - this operation is typically not required when the **T-Beam Supreme** board comes with factory pre-installed SoftRF firmware.
 
-2. Move your **Prime MkIII** into an area of good GPS/GLONASS reception, turn on and leave nearby.
+2. Move your **Prime MkIII** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
 
 3. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
 **SSID**: SoftRF-XXXXXX<br>
