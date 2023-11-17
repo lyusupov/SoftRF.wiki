@@ -17,8 +17,8 @@
 
 6. A page like this should come up:<br>
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)
-
+<!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)-->
+![](https://user-images.githubusercontent.com/5849637/251829612-c4c496bd-fa39-463d-82d1-158d142c4be7.png)
 <br>
 
 7. Open up **Settings** menu. Select **Region** value to be appropriate for your local area APRS carrier frequency. Press **Save and restart** button.
