@@ -23,7 +23,7 @@
 
 7. Open up **Settings** menu. Select **Region** value to be appropriate for your local area APRS carrier frequency. Press **Save and restart** button.
 
-8. Make sure that your **Ham** is located in the vicinity of an APRS Ground Station. [**This map**](https://aprs-map.info/) may help to find one.
+8. Make sure that your **Ham** is located in the vicinity of an APRS repeater or iGate station. [**This map**](https://aprs-map.info/) may help to find one.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-6.jpg" width="800">
 
