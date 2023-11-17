@@ -5,6 +5,12 @@ If it is not - use this illustration to install it by yourself. Put ESP32-S3 int
 
 <br>
 
+A properly installed bootloader is configured to show this picture on the OLED screen:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-1.jpg" width="400">
+
+<br>
+
 2. Download firmware binaries into your **Ham Edition**. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-s3).
 
 3. Move your **Ham** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
