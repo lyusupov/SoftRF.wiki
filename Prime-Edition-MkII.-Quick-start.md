@@ -70,7 +70,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 <br>
 
-10. Push **Monitor** button and see if your tablet/phone is receiving NMEA data from your **Prime Edition Mark II**:
+11. Push **Monitor** button and see if your tablet/phone is receiving NMEA data from your **Prime Edition Mark II**:
 
 <br>
 <br>
@@ -81,7 +81,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 
 
-11. Return all the way back to **XCSoar** main screen:
+12. Return all the way back to **XCSoar** main screen:
 
 <br>
 <br>
@@ -92,7 +92,7 @@ Re-connect to SoftRF AP.<br>
 <br>
 
 
-12. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around - you should see it on this screen:
+13. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(**OGN Tracker** or another **Prime MkII**)</sup> is around - you should see it on this screen:
 
 
 <br>
@@ -102,5 +102,3 @@ Re-connect to SoftRF AP.<br>
 
 <br>
 <br>
-
-    
