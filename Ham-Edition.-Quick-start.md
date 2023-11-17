@@ -1,5 +1,5 @@
 1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to LilyGO T-TWR Plus** is pre-installed on your board.<br>
-&nbsp;If it is not - use this illustration to install it by yourself. Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#boot-button-function) before flashing .<br>
+If it is not - use this illustration to install it by yourself. Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#boot-button-function) before flashing.<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-20.jpg)
 
