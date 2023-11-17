@@ -137,7 +137,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition.-Quick-start) to start operating with your delivered **Midi Edition** board.
 
 ## Settings
 
