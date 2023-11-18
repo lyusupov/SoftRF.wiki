@@ -1,7 +1,7 @@
 1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to Heltec Wireless Tracker** is pre-installed on your board.<br>
 If it is not - use this illustration to install it by yourself. Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#boot-button-function) before flashing.<br>
 
-![](https://user-images.githubusercontent.com/5849637/283881231-057e7f5b-8926-48ab-8cad-7a5750d9e6fe.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/midi-6.jpg)
 
 <br>
 
