@@ -190,6 +190,12 @@ Number|Part|Qty|Picture|Source
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition.-Quick-start) to start operating with your delivered **Ham Edition** board.
 
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-21.jpg" width="600">
+
+<br>
+
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
