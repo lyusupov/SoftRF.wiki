@@ -28,6 +28,14 @@ A properly installed bootloader is configured to show this picture on the OLED s
 <br>
 
 7. Open up **Settings** menu. Select **Region** value to be appropriate for your local area APRS carrier frequency. Press **Save and restart** button.
+Use an auxiliary radio to monitor APRS transmit sessions on that frequency.
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-21.jpg" width="800">
+
+<br>
+<br>
 
 8. Make sure that your **Ham** is located in the vicinity of an APRS repeater or iGate station. [**This map**](https://aprs-map.info/) may help to find one.
 
