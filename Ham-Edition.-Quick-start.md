@@ -27,7 +27,7 @@ A properly installed bootloader is configured to show this picture on the OLED s
 ![](https://user-images.githubusercontent.com/5849637/251829612-c4c496bd-fa39-463d-82d1-158d142c4be7.png)
 <br>
 
-7. Open up **Settings** menu. Select **Region** value to be appropriate for your local area APRS carrier frequency. Press **Save and restart** button.
+7. Open up **Settings** menu. Select **Region** value to be appropriate for your local area APRS carrier frequency. Press **Save and restart** button.<br>
 Use an auxiliary radio to monitor APRS transmit sessions on that frequency.
 
 <br>
