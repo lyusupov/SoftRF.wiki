@@ -245,6 +245,20 @@ BOOT short after RESET|enter into [bootloader](https://github.com/adafruit/tinyu
 
 <br>
 
+### PTT button function
+
+Developer's version of the [**SoftRF**](https://github.com/lyusupov/SoftRF) firmware for **Ham Edition** contains basic support for the **Push-To-Talk** feature.<br>
+It gives a chance to make an emergency NFM voice transmit and receive session on a single user-defined 2m/70cm band frequency. Even though this likely has little or no use for a certified pilot operating a separate air-band radio - it can make sense for other airspace users, such as para- and hang-glider pilots, who may not be allowed to operate over air bands.<br>
+
+<img src="https://github.com/lyusupov/SoftRF/assets/5849637/097e94f0-128d-4ff4-91ea-7ea32b0e9a47" width="500">
+
+<br>
+<br>
+
+If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
+
+<br>
+
 ## Screen pages
 
 Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful as the system diagnostic tool.
