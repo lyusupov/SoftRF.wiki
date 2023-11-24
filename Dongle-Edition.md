@@ -327,6 +327,7 @@ If you are going to supply power to the board from a source other than certified
 4. [Outdoor GNSS TTFF test video](https://drive.google.com/open?id=10u-KHQOnb3_quHc_Drc9wpnufucqOCK8)
 5. [AcSiP S7xG resources](https://github.com/lyusupov/POST_S76G/wiki/AcSiP-S7xG-resources)
 6. [CNXSoft article](https://www.cnx-software.com/2021/08/02/ttgo-t-motion-usb-adapter-lora-gps/)
+7. [Video on Youtube](https://www.youtube.com/watch?v=9efupBOXRuA)
 
 ## T-Motion of year 2021
 
