@@ -38,12 +38,12 @@ Hardware
 Software
 ---
 **Firmware**
-* [Releases](https://github.com/lyusupov/SoftRF/releases)
+* [Releases](https://github.com/lyusupov/SoftRF/releases)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Settings)
 * [Source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source)
 
 **Tools**
-* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 **Protocols**
 * Radio
