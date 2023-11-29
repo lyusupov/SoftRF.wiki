@@ -256,8 +256,8 @@ It gives a chance to make an emergency NFM voice transmit and receive session on
 <br>
 
 Built-in microphone is not the only audio source. To playback a pre-recorded weather/traffic/other advisory voice message _(**WAV** file)_ from a micro-SD card into air - press and hold **BOOT** button, then press the **PTT** one. 
-The file with name **message.wav** has to be stored in **Audio** folder of the card. Recommended file format is: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 11025 Hz. Playback of other formats may or may not work.
-Playback time should not exceed 30 seconds.
+This audio file name is **message.wav** and it has to be stored in **Audio** folder of the card. Recommended file format is: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 11025 Hz. Playback of other formats may or may not work.
+The file playback time should not exceed 30 seconds.
 
 If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
 
