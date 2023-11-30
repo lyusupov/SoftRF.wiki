@@ -259,6 +259,8 @@ Built-in microphone is not the only audio source. To playback a pre-recorded wea
 This audio file name is **message.wav** and it has to be stored in **Audio** folder of the card. Recommended file format is: RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 11025 Hz. Playback of other formats may or may not work.
 The file playback time should not exceed 30 seconds.
 
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/microSD.jpg)
+
 If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
 
 <br>
