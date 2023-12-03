@@ -87,6 +87,7 @@ For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly re
 
 Features: &nbsp; APRS Internet Gateway + Digipeater + TNC<br>
 Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
+Youtube : &nbsp; [video 1](https://www.youtube.com/watch?v=juLlDPiNakw) , [2](https://www.youtube.com/watch?v=e9tvUChsF4U)
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
 
