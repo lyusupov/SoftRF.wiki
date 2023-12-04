@@ -262,7 +262,7 @@ The file playback time should not exceed 30 seconds.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/microSD.jpg)
 
-If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
+If the **PTT** feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
 
 <br>
 
