@@ -12,7 +12,7 @@ It is indicated at device boot time by the following message:<br>
 
 1. Power on the **Prime Mk3** and wait until completion of the boot sequence. Connect the device to a PC with USB cable ;
 
-2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 2.6 Mbyte storage with default FAT filesystem settings. Recommended volume name is **DATA** ;
+2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 2.6 Mbytes storage with default FAT filesystem settings. Recommended volume name is **DATA** ;
 
 3. Create 'Aircrafts' folder on the disk ;
 
