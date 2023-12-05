@@ -46,8 +46,8 @@
 
 Region|MHz|BW (KHz)
 ---|---|---
-Europe , Russia, India|868.2|250
-US/CA, Australia , South Korea , Israel|920.8|500
+Europe , Russia , India|868.2|250
+US/CA , Australia , South Korea , Israel|920.8|500
 
 2) the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
 
@@ -59,6 +59,8 @@ New Zealand|144.575|432.575
 US|144.39|445.925
 China|144.64|
 South Korea|144.62|
+
+&nbsp;&nbsp;&nbsp;&nbsp; VHF band is the SoftRF firmware default setting for T-TWR Plus **V2.0**. UHF band can be assigned through [**settings.json**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings) file only.
 
 ### Aircraft type
 
