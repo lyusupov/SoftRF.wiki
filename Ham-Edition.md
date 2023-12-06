@@ -87,7 +87,7 @@ For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly re
 
 Features: &nbsp; APRS Internet Gateway + Digipeater + TNC<br>
 Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
-YouTube : &nbsp; [video 1](https://www.youtube.com/watch?v=juLlDPiNakw)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [2](https://www.youtube.com/watch?v=e9tvUChsF4U) , [3](https://www.youtube.com/shorts/TkRwaOvyXA8) , [4](https://www.youtube.com/shorts/Ue8LRRpVCSE)<br>
+YouTube: &nbsp; [video 1](https://www.youtube.com/watch?v=juLlDPiNakw)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [2](https://www.youtube.com/watch?v=e9tvUChsF4U) , [3](https://www.youtube.com/shorts/TkRwaOvyXA8) , [4](https://www.youtube.com/shorts/Ue8LRRpVCSE)<br>
 TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/video/7297265199311015174)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
