@@ -360,6 +360,11 @@ One more OLED screen page is available when the sensor is active:
 
 <br>
 
+<img width="633" src="https://github.com/lyusupov/SoftRF/assets/5849637/f6b3a59d-56d9-4c40-b8b8-4978c75dadec">
+
+<br>
+<br>
+
 <img src="https://static.wixstatic.com/media/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.jpg/v1/fill/w_412,h_999,al_c,q_90/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.webp" width="300">
 
 <br>
