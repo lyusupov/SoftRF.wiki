@@ -356,7 +356,7 @@ One more OLED screen page is available when the sensor is active:
 
 ## Enclosure
 
-3D printed screw-less tool-less [**case for LILYGO T-TWR Plus**](https://github.com/OpenRTX/ttwrplus-case).
+3D printed screw-less tool-less [**case for LILYGO T-TWR Plus**](https://github.com/OpenRTX/ttwrplus-case).&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
