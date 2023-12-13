@@ -169,7 +169,7 @@ If you have issues with bringing up your new T-TWR Plus or just not happy with t
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/t-twr-plus)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>-->
+1|LilyGO&#174;<br>T-TWR Plus<br>V2.0&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_6_600x600.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/t-twr-plus)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>--><br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-T-TWR-Plus-ESP32-S3_1600812995773.html)
 
 <sup>2</sup> - **"Standard"** version of **T-TWR Plus** device is the only supported at this time. This version contains SA868 radio module with NiceRF factory default firmware.<br>
 
