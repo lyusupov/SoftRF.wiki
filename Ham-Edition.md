@@ -360,7 +360,7 @@ One more OLED screen page is available when the sensor is active:
 
 <br>
 
-<img width="633" src="https://github.com/lyusupov/SoftRF/assets/5849637/f6b3a59d-56d9-4c40-b8b8-4978c75dadec">
+<img width="633" src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-24.jpg">
 
 <br>
 <br>
