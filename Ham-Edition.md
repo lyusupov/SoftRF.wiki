@@ -92,6 +92,15 @@ TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/vide
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
 
+<br>
+<br>
+
+One can use a full size antenna with **Ground Station** to achieve the best range:
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-25.jpg" width="800">
+
 <!--
 ### APRS-ESP
 
@@ -114,6 +123,9 @@ Website : &nbsp; https://github.com/cceremuga/ionosphere
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg" width="800">
 -->
+
+<br>
+<br>
 
 ### Dire Wolf
 
@@ -186,6 +198,7 @@ Number|Part|Qty|Picture|Source
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 3|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+4|Diamond  A144-S5 Antenna|1|![](https://m.media-amazon.com/images/I/2115dEBtrpL._AC_.jpg)|[Amazon](https://www.amazon.com/Diamond-Antenna-Original-A144S5-Station/dp/B01GW6MRCY)<br>
 <!--4|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)-->
 
 ## Quick start
