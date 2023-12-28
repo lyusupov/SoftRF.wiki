@@ -378,7 +378,20 @@ One more OLED screen page is available when the sensor is active:
 <br>
 <br>
 
-<img src="https://static.wixstatic.com/media/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.jpg/v1/fill/w_412,h_999,al_c,q_90/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.webp" width="300">
+<!--<img src="https://static.wixstatic.com/media/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.jpg/v1/fill/w_412,h_999,al_c,q_90/c9c394_8aeb5a786dcb40d1b58c441a330eb4a4~mv2.webp" width="300">-->
+![](https://vr2xkp.org/wp-content/uploads/2023/12/t-twr_cover_thumb.jpg)
+
+<br>
+
+![](https://vr2xkp.org/wp-content/uploads/2023/12/t-case_thumb.jpg)
+
+<br>
+
+![](https://vr2xkp.org/wp-content/uploads/2023/12/t-case_l_thumb.jpg)
+
+<br>
+
+![](https://vr2xkp.org/wp-content/uploads/2023/12/t-case_r_thumb.jpg)
 
 <br>
 
