@@ -8,7 +8,6 @@
 * [Operating frequencies](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#operating-frequencies)
 * [Legitimate use](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#legitimate-use)
 * [Worldwide coverage](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#worldwide-coverage)
-* [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Tracking over Web](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#tracking-over-web)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
@@ -24,6 +23,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#leds)
 * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#sensor)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
+* [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
 
 **Ham Edition** is a new member in family of [SoftRF devices](https://github.com/lyusupov/SoftRF#models). Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report own position over _Ham Radio_ bands.
@@ -76,65 +76,6 @@ To operate a radio transmitting device on the frequencies listed above it is typ
 This is an illustration of numerous active [APRS stations around the world](https://aprsdirect.de):
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-6.jpg" width="800">
-
-## APRS Ground Station
-
-If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station for personal and public use.
-
-For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly recommended to use **aprs.glidernet.org** APRS-IS server instead of a default one.
-
-### ESP32APRS
-
-Features: &nbsp; APRS Internet Gateway + Digipeater + TNC<br>
-Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
-YouTube: &nbsp; [video 1](https://www.youtube.com/watch?v=juLlDPiNakw)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [2](https://www.youtube.com/watch?v=e9tvUChsF4U) , [3](https://www.youtube.com/shorts/TkRwaOvyXA8) , [4](https://www.youtube.com/shorts/Ue8LRRpVCSE)<br>
-TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/video/7297265199311015174)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
-
-<br>
-<br>
-
-One can use a full size antenna with **Ground Station** to achieve the best range:
-
-<br>
-
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-25.jpg" width="800">
-
-<!--
-### APRS-ESP
-
-Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
-Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://github.com/nakhonthai/ESP32IGate )<br>
-
-<img src="https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png" width="800">
-
-### PyPacket
-
-Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
-Website : &nbsp; https://github.com/cceremuga/pypacket<br>
-
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg" width="800">
-
-### Ionosphere
-
-Features: &nbsp; Receive, decode, log, upload [APRS](http://www.aprs.org/) packets using low cost [RTL-SDR](http://osmocom.org/projects/sdr/wiki/rtl-sdr) devices<br>
-Website : &nbsp; https://github.com/cceremuga/ionosphere
-
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg" width="800">
--->
-
-<br>
-<br>
-
-### Dire Wolf
-
-Features: &nbsp; **Dire Wolf** is a software AX.25 packet modem/TNC/RTL-SDR and APRS encoder/decoder.<br>
-Website : &nbsp; https://github.com/wb2osz/direwolf
-
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-14.jpg" width="800">
-
-<br>
 
 ## Tracking over Web
 
@@ -393,6 +334,66 @@ One more OLED screen page is available when the sensor is active:
 
 ![](https://vr2xkp.org/wp-content/uploads/2023/12/t-case_r_thumb.jpg)
 
+<br>
+
+## APRS Ground Station
+
+If you are going to operate your **Ham Edition** in an area of good APRS signal coverage - there is typically no need to setup a new APRS iGate equipment. However, someone may consider to deploy his (her) own APRS ground station for personal and public use.
+
+For best results with [**GliderNet**](http://wiki.glidernet.org) it is highly recommended to use **aprs.glidernet.org** APRS-IS server instead of a default one.
+
+### ESP32APRS
+
+Features: &nbsp; APRS Internet Gateway + Digipeater + TNC<br>
+Website : &nbsp; https://github.com/nakhonthai/ESP32APRS_T-TWR<br>
+YouTube: &nbsp; [video 1](https://www.youtube.com/watch?v=juLlDPiNakw)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [2](https://www.youtube.com/watch?v=e9tvUChsF4U) , [3](https://www.youtube.com/shorts/TkRwaOvyXA8) , [4](https://www.youtube.com/shorts/Ue8LRRpVCSE)<br>
+TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/video/7297265199311015174)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-19.jpg" width="800">
+
+<br>
+<br>
+
+One can use a full size antenna with **Ground Station** to achieve the best range:
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-25.jpg" width="800">
+
+<!--
+### APRS-ESP
+
+Features: &nbsp; AFSK1200 tracker , Digipeater , Internet Gateway , TNC<br>
+Website : &nbsp; https://github.com/erstec/APRS-ESP ( successor of https://github.com/nakhonthai/ESP32IGate )<br>
+
+<img src="https://user-images.githubusercontent.com/5849637/258585768-71c95a60-dc17-4e6e-a88b-036e8aba7c1a.png" width="800">
+
+### PyPacket
+
+Features: &nbsp; APRS Rx iGate framework for RTL-SDR devices<br>
+Website : &nbsp; https://github.com/cceremuga/pypacket<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-4.jpg" width="800">
+
+### Ionosphere
+
+Features: &nbsp; Receive, decode, log, upload [APRS](http://www.aprs.org/) packets using low cost [RTL-SDR](http://osmocom.org/projects/sdr/wiki/rtl-sdr) devices<br>
+Website : &nbsp; https://github.com/cceremuga/ionosphere
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-3.jpg" width="800">
+-->
+
+<br>
+<br>
+
+### Dire Wolf
+
+Features: &nbsp; **Dire Wolf** is a software AX.25 packet modem/TNC/RTL-SDR and APRS encoder/decoder.<br>
+Website : &nbsp; https://github.com/wb2osz/direwolf
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-14.jpg" width="800">
+
+<br>
 <br>
 
 ## Additional information on T-TWR Plus board
