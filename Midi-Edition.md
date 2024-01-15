@@ -197,8 +197,8 @@ Current consumption from 3.7 Volt battery:
 
 Mode|Average current
 ---|--- 
-Active|<p align="center">180 mA</p>
-Sleep|<p align="center">TBD</p> 
+Active|<p align="center">130 mA</p>
+Sleep|<p align="center">20 uA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
