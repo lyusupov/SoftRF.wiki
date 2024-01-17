@@ -146,18 +146,18 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ## Buttons
 
-### BOOT button function
+### USER button function
 
 When unit is **Off**:<br>
-- press and release mode button to turn the unit **On**.
+- press and release USER button to turn the unit **On**.
 
 When unit is **On**:<br>
 
 Button(s)|Function
 ---|---
-BOOT|press and keep holding mode button for 2-3 seconds to turn the unit **Off**
-BOOT with RESET|enter into Espressif Service Mode
-BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyuf2/tree/master/ports/espressif) mode
+USER|press and keep holding USER button for 2-3 seconds to turn the unit **Off**<br><br><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-7.jpg" width="300">
+USER with RESET|enter into Espressif Service Mode
+USER short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyuf2/tree/master/ports/espressif) mode
 
 <br>
 
@@ -201,6 +201,11 @@ Active|<p align="center">130 mA</p>
 Sleep|<p align="center">20 uA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+When battery charge level is getting low - the white LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on TFT display for a few seconds then will turn power off completely.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-8.jpg" width="400">
 
 ## Optional equipment
 
