@@ -195,10 +195,10 @@ STL files of this enclosure are [available on Thingiverse](https://www.thingiver
 
 Current consumption from 3.7 Volt battery:
 
-Mode|Average current
+Mode|Average current (mA)
 ---|--- 
-Active|<p align="center">130 mA</p>
-Sleep|<p align="center">20 uA</p> 
+Active|<p align="center">130</p>
+Sleep|<p align="center">0.02</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
