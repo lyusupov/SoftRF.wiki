@@ -346,7 +346,7 @@ There are few options for the enclosure to choose from:
 
 1) **Making a Case for the Lilygo T-Beam SUPREME V3.0** [video on YouTube](https://www.youtube.com/watch?v=-4vdjDpvhfU)
 
-[!<img src="https://img.youtube.com/vi/-4vdjDpvhfU/maxresdefault.jpg" width="800">](https://www.youtube.com/watch?v=-4vdjDpvhfU)
+[<img src="https://img.youtube.com/vi/-4vdjDpvhfU/maxresdefault.jpg" width="800">](https://www.youtube.com/watch?v=-4vdjDpvhfU)
 
 <br>
 
