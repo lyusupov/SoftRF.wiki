@@ -342,7 +342,15 @@ Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/)
 
 ## Enclosure
 
-3MF files of 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
+There are few options for the enclosure to choose from:
+
+1) **Making a Case for the Lilygo T-Beam SUPREME V3.0** [video on YouTube](https://www.youtube.com/watch?v=-4vdjDpvhfU)
+
+[!<img src="https://img.youtube.com/vi/-4vdjDpvhfU/maxresdefault.jpg" width="800">](https://www.youtube.com/watch?v=-4vdjDpvhfU)
+
+<br>
+
+2) 3MF files of another 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
 
 <br>
 
