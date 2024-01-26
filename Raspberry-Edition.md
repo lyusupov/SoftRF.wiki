@@ -154,9 +154,9 @@ EFB software: **XCSoar**.
 
 <br>
 
-![Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg)|![](https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|![](https://cdn.thingiverse.com/renders/71/c6/05/9b/14/54f4783c21e07434c882043f9a76712f_display_large.jpg)|![](https://cdn.thingiverse.com/renders/df/fc/76/31/2e/d0479b9027b6b1461ff650228ba772a4_display_large.jpg)|![](https://cdn.thingiverse.com/renders/5a/ac/00/cc/a4/fb396e67d624f9e8ae82c42b14c29ade_display_large.jpg)
 :---:|:---:|:---:|:---:
-[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/be/b4/1b/2b/96/flask-mount-4.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/58/18/43/94/1e/flask-mount-2.jpg)|[Full picture](https://thingiverse-production-new.s3.amazonaws.com/assets/d1/23/3e/dc/4c/pitot-static-joint-2.jpg)
+[Full picture](https://github.com/lyusupov/SoftRF/raw/master/documents/images/instrument-panel-1.jpg)|[Full picture](https://cdn.thingiverse.com/renders/71/c6/05/9b/14/54f4783c21e07434c882043f9a76712f_display_large.jpg)|[Full picture](https://cdn.thingiverse.com/renders/df/fc/76/31/2e/d0479b9027b6b1461ff650228ba772a4_display_large.jpg)|[Full picture](https://cdn.thingiverse.com/renders/5a/ac/00/cc/a4/fb396e67d624f9e8ae82c42b14c29ade_display_large.jpg)
 
 <br>
 <br>
