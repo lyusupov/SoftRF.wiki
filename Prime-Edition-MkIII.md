@@ -18,7 +18,7 @@
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#serial-port)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#aircrafts-database)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#flight-recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#enclosure)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#enclosure)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#additional-information-on-t-beam-supreme-board) 
