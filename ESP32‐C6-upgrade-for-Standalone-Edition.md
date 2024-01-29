@@ -1,8 +1,8 @@
-* [Benefits](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#benefits)
-* [Hardware upgrade procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#hardware-upgrade-procedure)
-* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#disclaimer)
-* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#bill-of-materials)
-* [Software installation procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition#software-installation-procedure)
+* [Benefits](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition#benefits)
+* [Hardware upgrade procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition#hardware-upgrade-procedure)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition#bill-of-materials)
+* [Software installation procedure](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition#software-installation-procedure)
 
 This upgrade is possible since the new Wireless-Tag **WT0132C6-S5** _(ESP32-C6)_ module is pin-to-pin compatible with the old Ai-Thinker **ESP-12F** _(ESP8266)_ one.
 
