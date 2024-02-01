@@ -49,7 +49,7 @@ If you have issues with bringing up your new Wireless-Tag WT0132C6-S5 product or
 
 Part|Picture|Source
 ---|---|--- 
-Wireless-Tag<br>WT0132C6-S5<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/WT0132C6-S5.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DdhysDP)&nbsp;[2](https://s.click.aliexpress.com/e/_DB0ycYV)
+Wireless-Tag<br>WT0132C6-S5<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/WT0132C6-S5.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DdhysDP)&nbsp;[2](https://s.click.aliexpress.com/e/_DB0ycYV)&nbsp;[3](https://s.click.aliexpress.com/e/_DepD85J)
 
 <br>
 
