@@ -70,3 +70,10 @@ Wireless-Tag<br>WT0132C6-S5<br>4 Mbytes|![](https://github.com/lyusupov/SoftRF/b
 <br>
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Standalone-ESP32C6-2.jpg)
+
+<br>
+<br>
+
+## Additional information
+
+1. [Wireless-Tag WT0132C6-S5 product info](https://www.wireless-tag.com/product-item-53.html)
