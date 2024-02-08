@@ -400,7 +400,7 @@ Website : &nbsp; https://github.com/wb2osz/direwolf
 
 1. LilyGO&#174; product
     * [info](https://www.lilygo.cc/products/t-twr-plus)
-    * [video](https://video.aliexpress-media.com/play/u/ae_sg_item/2692476676/p/1/e/6/t/10301/1100172589030.mp4)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+    * video [Rev. 2.0](https://video.aliexpress-media.com/play/u/ae_sg_item/2692476676/p/1/e/6/t/10301/1100172589030.mp4)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;[Rev. 2.1](https://twitter.com/lilygo9/status/1752865846727446786)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [GitHub](https://github.com/Xinyuan-LilyGO/T-TWR)
 2. Schematics: [Rev. 2.0](https://github.com/Xinyuan-LilyGO/T-TWR/blob/master/schematic/T-TWR-Plus_Rev2.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;&nbsp;[Rev. 2.1](https://github.com/Xinyuan-LilyGO/T-TWR/blob/master/schematic/T-TWR-Plus_Rev2.1.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 3. [NiceRF SA868 module product info](https://www.nicerf.com/item/2w-embedded-walkie-talkie-module-sa868)
