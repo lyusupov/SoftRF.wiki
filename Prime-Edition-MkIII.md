@@ -324,7 +324,7 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 ## Flight Recorder
 
-[**Release 1.4**](https://github.com/lyusupov/SoftRF/releases/tag/1.4) version of the [**SoftRF**](https://github.com/lyusupov/SoftRF) firmware for **Prime Mark III** contains a new **Flight Recorder** feature.<br>
+[**Release 1.4**](https://github.com/lyusupov/SoftRF/releases/tag/1.4) version of the [**SoftRF**](https://github.com/lyusupov/SoftRF) firmware for **Prime Mark III** contains a new **Flight Recorder** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) feature.<br>
 
 <br>
 
@@ -333,7 +333,9 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 <br>
 <br>
 
-For details, please, read the [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Flight-Recorder) page.
+For details, please, read the [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) page.
+
+<br>
 
 ## Enclosure
 
