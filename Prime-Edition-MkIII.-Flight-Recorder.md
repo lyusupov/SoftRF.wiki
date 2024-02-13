@@ -35,7 +35,7 @@ Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/)
 
 The **FlightRecorder.ini** file contains certain settings for the IGC logger feature.<br>
 If this file does not exist on the micro-SD card yet - the **Prime Mark III** device will try to create **FlightRecorder.ini** file with default settings in there.<br>
-Use a text editor on a Windows/Linux/MacOS computer to alter the logger settings before it's first actual use.
+Use a text editor on a Windows/Linux/MacOS computer to alter the logger settings prior to it's first actual use.
 
 <br>
 
