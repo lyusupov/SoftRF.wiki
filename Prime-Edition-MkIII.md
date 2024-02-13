@@ -324,21 +324,16 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 ## Flight Recorder
 
-Developer's version of the [**SoftRF**](https://github.com/lyusupov/SoftRF) firmware for **Prime Mark III** contains a new **Flight Recorder** feature.<br>
-File data format used is the [**IGC**](http://www.ukiws.uk/GFAC/documents/tech_spec_gnss.pdf) one. Data storage device is a **micro-SD** card.<br>
-[Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
+[**Release 1.4**](https://github.com/lyusupov/SoftRF/releases/tag/1.4) version of the [**SoftRF**](https://github.com/lyusupov/SoftRF) firmware for **Prime Mark III** contains a new **Flight Recorder** feature.<br>
 
 <br>
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg" width="800">
 
-If the feature testing will go smooth - it may become a part of a future [**Release**](https://github.com/lyusupov/SoftRF/releases).
-
-**ATTENTION !**<br>
-One should format a micro-SD card prior to first use with the SoftRF **Flight Recorder** feature.<br>
-Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/). Other tools like built-in PC, Mac, Linux ones may or may not work.
-
 <br>
+<br>
+
+For details, please, read the [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Flight-Recorder) page.
 
 ## Enclosure
 
