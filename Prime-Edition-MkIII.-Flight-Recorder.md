@@ -13,7 +13,7 @@ This feature is designed to give a simple and affordable way to record a flight:
 
 <sup>1</sup> - few **A** , **B** , **G** , **H** and **I** record types are the only supported out of full [IGC FR technical specifications](https://xp-soaring.github.io/igc_file_format/igc_fr_specification_with_al8_2023-2-1_0.pdf).
 
-Below is an illustration of how the recorded file is shown in most commonly used [**SeeYou**](https://www.naviter.com/products/seeyou/) flight analysis software:
+Below is an illustration of how the recorded file is shown in most commonly used [**SeeYou**](https://www.naviter.com/products/seeyou/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) flight analysis software:
 <br>
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/iLogger-SeeYou.JPG">
@@ -29,7 +29,7 @@ Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/)
 
 <br>
 
-[Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
+[**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
 
 <br>
 
