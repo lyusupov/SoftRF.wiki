@@ -35,7 +35,13 @@ The data from air pressure and/or IMU sensors gets displayed on the [Baro](https
 
 <br>
 
-There is an option to connect an external RS-232C _(3.3V signal levels)_ device to UART _(P0.06 and P0.08)_ pins of the **T-Echo** MCU.
+There is an option to connect an external RS-232C _(3.3V signal levels)_ device to UART pins of the **T-Echo** MCU.
+
+Function|Pin
+---|---
+TxD|P0.06
+RxD|P0.08
+
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-50.jpg)
 
