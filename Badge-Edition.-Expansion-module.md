@@ -35,15 +35,22 @@ The data from air pressure and/or IMU sensors gets displayed on the [Baro](https
 
 <br>
 
-There is an option to connect an external RS-232C _(3.3V signal levels)_ device to UART pins of the **T-Echo** MCU.
+There is an option to connect an external RS-232C device to UART pins of the **T-Echo** MCU.
 
 Function|Pin
 ---|---
-TxD|P0.06
-RxD|P0.08
+**Tx**D|P0.06
+**Rx**D|P0.08
 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-50.jpg)
+
+<br>
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 38400 bps, 8N1<br>
+
+<br>
 
 Use the [**SoftRF Configuration Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) then to alter direction of data output.
 
