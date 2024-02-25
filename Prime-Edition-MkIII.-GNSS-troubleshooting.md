@@ -1,4 +1,4 @@
-The 'GNSS Access' firmware utility gives an opportunity to establish a communication session to a built-in GNSS module as if it were directly connected to a PC. This approach opens an access to the GNSS module by the genuine software provided by manufacturer for diagnostic and configuration purpose.
+The 'GNSS Access' firmware utility gives an opportunity to establish a communication session to a built-in GNSS module as if it was directly connected to a PC. This approach opens an access to the GNSS module by the genuine software provided by manufacturer for diagnostic and configuration purpose.
 
 There following [**SoftRF Editions**](https://github.com/lyusupov/SoftRF#models) are supported by the 'GNSS Access' firmware:
 - [**Prime Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII)
