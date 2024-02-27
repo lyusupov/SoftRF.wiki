@@ -25,6 +25,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#enclosure)
 * [APRS Ground Station](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#aprs-ground-station)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#additional-information-on-t-twr-plus-board) 
+* [What's new in rev. 2.1 of TTGO T-TWR Plus](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#t-twr-plus-v21) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Ham Edition** is a new member in family of [SoftRF devices](https://github.com/lyusupov/SoftRF#models). Unlike the other ones, **Ham** uses traditional [**APRS technology**](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) to report own position over _Ham Radio_ bands.
 
@@ -408,3 +409,16 @@ Website : &nbsp; https://github.com/wb2osz/direwolf
 5. [**APRS** @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 6. one more T-TWR Plus [**APRS** video on Facebook](https://www.facebook.com/groups/aprsth/posts/6370012186367283/)
 7. [**OpenRTX** for T-TWR Plus](https://openrtx.org/#/hardware/ttwrplus)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;[Twitter](https://twitter.com/OpenRtx/status/1704954487184453848)&nbsp;,&nbsp;[nightly build](https://files.openrtx.org/nightly/)
+
+<br>
+
+## T-TWR Plus V2.1
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-29.jpg)
+
+<br>
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-28.jpg)
+
+
