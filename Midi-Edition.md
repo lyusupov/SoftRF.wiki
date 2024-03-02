@@ -165,7 +165,8 @@ USER short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyu
 
 The Heltec Wireless Tracker board is supplied with built-in GNSS module based on UniCore UC6580 chip.
 
-![](https://en.unicorecomm.com/assets/upload/image/UC65802.png)
+<!-- ![](https://en.unicorecomm.com/assets/upload/image/UC65802.png) -->
+<img src="https://en.unicore.com/uploads/image/20231116/16/gps-chips.webp">
 
 <br>
 
