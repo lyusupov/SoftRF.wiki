@@ -390,7 +390,7 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 ## Additional information on T-Beam Supreme board
 
 1. [LilyGO&#174; product info](https://www.lilygo.cc/products/softrf-t-beamsupreme)
-2. Schematics: [V3.0](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_TBeam_S3_Core_V3.0.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2. Schematics: [V3.0](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/LilyGo_T-BeamS3Supreme.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
 4. [LilyGO&#174; PCB&A video](https://video01.alibaba.com/vod-icbu/4f4e1c368ac918af/a5e5d17e3fd1260d/20230311_561e402a11753bcd_400401176153_mp4_264_hd_unlimit_taobao.mp4)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 5. Bootloader: [binary](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) , [source code](https://github.com/lyusupov/tinyuf2/)
