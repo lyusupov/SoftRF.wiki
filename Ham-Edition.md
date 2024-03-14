@@ -355,6 +355,16 @@ TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/vide
 <br>
 <br>
 
+### Arctic Tracker on ESP32
+
+Features: &nbsp; APRS Tracker , Digipeater and igate<br>
+Website : &nbsp; https://github.com/Hamlabs/ArcticTracker-ESP32<br>
+
+<img src="http://hamlabs.no/wp-content/uploads/sites/4/2023/01/Screenshot_20230110_223416.png" width="800">
+
+<br>
+<br>
+
 One can use a full size antenna with **Ground Station** to achieve the best range:
 
 <br>
