@@ -341,7 +341,7 @@ For details, please, read the [**Flight Recorder**](https://github.com/lyusupov/
 
 There are few options for the enclosure to choose from:
 
-1) **Making a Case for the Lilygo T-Beam SUPREME V3.0** [video on YouTube](https://www.youtube.com/watch?v=-4vdjDpvhfU)
+1) **Making a Case for the Lilygo T-Beam SUPREME V3.0** [video on YouTube](https://www.youtube.com/watch?v=-4vdjDpvhfU). The design [files on Thingiverse](https://www.thingiverse.com/thing:6490662).
 
 [<img src="https://img.youtube.com/vi/-4vdjDpvhfU/maxresdefault.jpg" width="800">](https://www.youtube.com/watch?v=-4vdjDpvhfU)
 
