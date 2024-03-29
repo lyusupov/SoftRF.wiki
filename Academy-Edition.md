@@ -118,6 +118,16 @@ Number|Part|Qty|Picture|Source
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<br>
+
+**Arduino Uno R4 WiFi** gives access to settings menu by means of WebUI:
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Academy-4.jpg" width="800">
+
+<br>
 <br>
 
 ## Power supply
