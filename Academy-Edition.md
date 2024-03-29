@@ -9,7 +9,7 @@
 * [Power supply](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#power-supply)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#optional-equipment)
-* [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 
 **Academy Edition** is a variant of SoftRF technology which is recommended for use by aviation education facilities, such as Flight Academy or Akaflieg.
 
@@ -21,6 +21,21 @@ This SoftRF model is based upon an award-winning and world famous **Arduino** (Z
 - ATSAMD21G18, 32-Bit ARM Cortex M0+ MCU @ 48 Mhz
 - 256 KB FLASH, 32 KB SRAM
 - 3.3V operating voltage
+- Arduino standard 68x53mm form factor
+
+<br>
+
+**2024 UPDATE** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) <br>
+
+Effective from Spring of year 2024, the SoftRF technology supports the most recent  **Arduino Uno R4 WiFi** product:
+
+<img src="https://store.arduino.cc/cdn/shop/products/ABX00087_01.iso_1000x750.jpg" width="800">
+
+**Arduino Uno R4 WiFi** tech specs:<br>
+- Renesas RA4M1, 32-Bit ARM Cortex-M4F MCU @ 48 Mhz
+- 256 KB FLASH, 32 KB SRAM, 8 KB EEPROM
+- built-in Wi-Fi / Bluetooth modem
+- 5V operating voltage
 - Arduino standard 68x53mm form factor
 
 <br>
@@ -154,4 +169,5 @@ Use this pins mapping to connect the sensor and/or OLED display to the **Academy
 1. [Dragino Lora/GPS Shield wiki](https://wiki.dragino.com/index.php?title=Lora/GPS_Shield)
 2. [Dragino Lora/GPS Shield schematic](https://github.com/dragino/Lora/raw/master/Lora%20GPS%20Shield/mother%20board/v1.3/Lora%20GPS%20Shield%20v1.3.sch.pdf) and [GitHub page](https://github.com/dragino/Lora/tree/master/Lora%20GPS%20Shield)
 3. [Arduino m0 schematic](https://www.arduino.cc/en/uploads/Main/arduino-M0-schematic.pdf)
-4. [Dragino LoRa Shield range test video](https://www.youtube.com/watch?v=adhWIo-7gr4), made by Andreas Spiess ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+4. [Arduino Uno R4 WiFi schematic](https://docs.arduino.cc/resources/schematics/ABX00087-schematics.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+5. [Dragino LoRa Shield range test video](https://www.youtube.com/watch?v=adhWIo-7gr4), made by Andreas Spiess ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
