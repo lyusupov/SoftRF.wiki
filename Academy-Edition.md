@@ -109,9 +109,13 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-1. plug the Dragino board on top of your Arduino Zero; connect antenna to the LoRa sub-module ;
+1. plug the Dragino board on top of your Arduino product; connect antenna to the LoRa sub-module ;
 2. use an USB cable to connect the Arduino to a PC ;
-3. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#samd21) to upload **SoftRF** sketch into your Arduino board
+3. follow instructions below to upload **SoftRF** sketch into your Arduino board:
+    * [Arduino m0 or Zero](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#samd21)
+    * [Arduino Uno R4 WiFi](https://github.com/lyusupov/SoftRF/edit/master/software/firmware/source#ra4m1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<br>
 
 ## Settings
 
