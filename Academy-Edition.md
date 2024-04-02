@@ -8,6 +8,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#settings)
 * [Power supply](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#power-supply)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#enclosure)
+* [I2C connections](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#i2c-connections)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition#additional-information) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 
@@ -103,7 +104,8 @@ Number|Part|Qty|Picture|Source
 1|GNSS antenna|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/gnss-antenna.jpg)|[AliExpress](http://s.click.aliexpress.com/e/cmHDmNTK)
 2|TTGO 0.96" I<sup>2</sup>C OLED display|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/oled-096.jpg)|[AliExpress](https://www.aliexpress.com/item/32922106384.html)
 3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
-4|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+4|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DksASpH)
+5|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
 
 <br>
 
@@ -161,7 +163,7 @@ One may consider to use these links to purchase or 3D print an appropriate enclo
 3) [AliExpress](https://www.aliexpress.com/wholesale?SearchText=arduino+enclosure)
 4) [Thingiverse](https://www.thingiverse.com/search?q=arduino+enclosure)
 
-## Optional equipment
+## I2C connections
 
 Below is an illustration of how to solder Bosch BMP280 air pressure sensor direct onto the  0.96" I<sup>2</sup>C OLED display:
 
@@ -172,6 +174,26 @@ Use this pins mapping to connect the sensor and/or OLED display to the **Academy
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-3.jpg)
 
 <br>
+
+**Arduino Uno R4 WiFi** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) board uses [**Qwiic connector**](https://docs.arduino.cc/tutorials/uno-r4-wifi/qwiic/) to supply power and provide communication with I2C air pressure sensor.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-7.png" width="600"><br>
+
+<br>
+
+The sensor is wired together with an adapter cable:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-5.jpg)
+
+<br>
+
+One can use the WebUI to make sure that the sensor is connected properly:
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Academy-6.jpg" width="800"><br>
+
+<br>
+
+## Optional equipment
 
 **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
