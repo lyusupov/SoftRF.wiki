@@ -118,7 +118,7 @@ Number|Part|Qty|Picture|Source
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<sup>3</sup> - **SoftRF** firmware is designed to work with version **V1.0** of the Heltec Wireless Tracker. Other versions may or may not work.<br>
+<sup>3</sup> - **SoftRF** firmware is designed to work with versions **V1.0** and **V1.1** of the Heltec Wireless Tracker. Other versions may or may not work.<br>
 <br>
 
 ### Recommended
