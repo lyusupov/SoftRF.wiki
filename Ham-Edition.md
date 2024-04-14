@@ -161,6 +161,33 @@ Few advanced settings _(beyond WebUI minimum)_ can be applied with **settings.js
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-17.jpg" width="800">
 
+<br>
+<br>
+
+**Ham Edition** specific JSON keywords are listed in this table:
+
+1|2|3|4
+---|---|---|---
+class|SOFTRF|sa868|VHF
+&nbsp; | &nbsp; | |UHF
+ | | | |
+&nbsp; | &nbsp; |fromcall|string value
+ | | | |
+&nbsp; | &nbsp; |tocall|string value
+ | | | |
+&nbsp; | &nbsp; |path|string value
+ | | | |
+&nbsp; | &nbsp; |dfreq|integer value
+ | | | |
+&nbsp; | &nbsp; |vfreq|integer value
+ | | | |
+&nbsp; | &nbsp; |sql|integer value
+ | | | |
+&nbsp; | &nbsp; |r22wa|false
+&nbsp; | &nbsp; | |true
+
+<br>
+
 ## Antenna
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-11.jpg)
