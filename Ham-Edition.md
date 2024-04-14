@@ -177,11 +177,11 @@ class|SOFTRF|sa868|VHF
  | | | |
 &nbsp; | &nbsp; |path|string value
  | | | |
-&nbsp; | &nbsp; |dfreq|integer value
+&nbsp; | &nbsp; |dfreq|decimal integer value in Hz
  | | | |
-&nbsp; | &nbsp; |vfreq|integer value
+&nbsp; | &nbsp; |vfreq|decimal integer value in Hz
  | | | |
-&nbsp; | &nbsp; |sql|integer value
+&nbsp; | &nbsp; |sql|integer value in range 0-8
  | | | |
 &nbsp; | &nbsp; |r22wa|false
 &nbsp; | &nbsp; | |true
