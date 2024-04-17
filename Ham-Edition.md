@@ -451,6 +451,8 @@ Website : &nbsp; https://github.com/wb2osz/direwolf
 
 ## T-TWR Plus V2.1
 
+All major improvements of T-TWR Plus V2.1 product over it's previous version are listed on [the LilyGO Github page](https://github.com/Xinyuan-LilyGO/T-TWR#there-are-the-following-differences-between-rev21-and-rev20).
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-29.jpg)
 
 <br>
