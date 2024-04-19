@@ -27,18 +27,22 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
     * 256KB Flash **with ECC**
     * 64KB RAM
     * Semtech **SX1262** sub-1 GHz Long Range Low Power RF Transceiver
-* Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor ;
+* Bosch **BME280** I<sup>2</sup>C Humidity and Pressure Sensor <sup>1</sup> ;
 * micro-USB data port ;
 * on-board debug probe which implements the CMSIS-DAP interface ;
 * AA 3V Lithium battery connector ;
 * IIS2MDCTR 3-axis magnetometer ;
 * UEXT connector for external sensors
 
+<sup>1</sup> - **2024 UPDATE** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) Bosch BME280 sensor is no longer available on the recent revision of LoRa-STM32WL-DevKit.<br>
+
+<br>
+
 The Olimex UEXT GPS module _(based on **U-blox 7** chipset)_ is [sold separately](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#required):
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-5.jpg)
 
-## Compatibility <sup>1</sup>
+## Compatibility <sup>2</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
 Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
@@ -50,7 +54,7 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 <!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
 
-<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+<sup>2</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
@@ -87,10 +91,10 @@ If you have issues with bringing up your new Olimex LoRa-STM32WL-DevKit or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LoRa-STM32WL-DevKit&nbsp;<sup>2</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-1.jpg)|[Olimex](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/)<br>[Mouser](https://eu.mouser.com/ProductDetail/Olimex-Ltd/LoRa-STM32WL-DevKit?qs=TCDPyi3sCW2DF%252BZxsX2dXg%3D%3D)
+1|LoRa-STM32WL-DevKit&nbsp;<sup>3</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-1.jpg)|[Olimex](https://www.olimex.com/Products/IoT/LoRa/LoRa-STM32WL-DevKit/)<br>[Mouser](https://eu.mouser.com/ProductDetail/Olimex-Ltd/LoRa-STM32WL-DevKit?qs=TCDPyi3sCW2DF%252BZxsX2dXg%3D%3D)
 2|GPS MODULE<br>based on U-BLOX 7|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-5.jpg)|[Olimex](https://www.olimex.com/Products/Modules/GPS/MOD-GPS/)
 
-<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** .<br>
 <br>
 
@@ -101,9 +105,9 @@ Number|Part|Qty|Picture|Source
 1|UEXT PORT SPLITTER|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-3.jpg)|[Olimex](https://www.olimex.com/Products/Modules/Interface/UEXTx5/open-source-hardware)
 2|UEXT 10-PIN CABLE|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-4.jpg)|[Olimex](https://www.olimex.com/Products/Components/Cables/CABLE-IDC10-15cm/)
 3|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
-4|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+4|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
 
-<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
 <br>
 
@@ -111,11 +115,11 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+1|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
 2|OLED Display<br>module for UEXT|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-6.jpg)|[Olimex](https://www.olimex.com/Products/Modules/LCD/MOD-OLED-128x64/open-source-hardware)
 3|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
 
-<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
 
 <br>
