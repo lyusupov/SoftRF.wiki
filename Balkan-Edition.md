@@ -34,7 +34,7 @@ The **LoRa-STM32WL-DevKit** is an example of cutting edge technology. It contain
 * IIS2MDCTR 3-axis magnetometer ;
 * UEXT connector for external sensors
 
-<sup>1</sup> - **2024 UPDATE** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) Bosch BME280 sensor is no longer available on the recent revision of LoRa-STM32WL-DevKit.<br>
+<sup>1</sup> - **2024 UPDATE** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) Bosch BME280 sensor is no longer available in the recent revision of LoRa-STM32WL-DevKit.<br>
 
 <br>
 
