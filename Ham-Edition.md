@@ -170,7 +170,13 @@ Follow these steps to get access to the advanced settings for the first time:
 
 2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 7.8 Mbytes storage with default FAT filesystem settings. Recommended volume name is **DATA** ;
 
-3. Create **settings.json** file in root folder of the disk and edit the file similar to that shown on the picture above;
+3. Create **settings.json** file in root folder of the disk and edit the file similar to that shown on the picture above ;
+
+4. Make safe disconnect of the **DATA** disk from the PC ;
+
+5. Execute complete power off & power on cycle to apply these new settings for the **Ham** device.
+
+<br>
 
 **Ham Edition** specific JSON keywords are listed in this table:
 
