@@ -164,6 +164,14 @@ Few advanced settings _(beyond WebUI minimum)_ can be applied with **settings.js
 <br>
 <br>
 
+Follow these steps to get access to the advanced settings for the first time:
+
+1. Power on the **Ham Edition** and wait until completion of the boot sequence. Connect the device to a PC with USB cable ;
+
+2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 7.8 Mbytes storage with default FAT filesystem settings. Recommended volume name is **DATA** ;
+
+3. Create **settings.json** file in root folder of the disk and edit the file similar to that shown on the picture above;
+
 **Ham Edition** specific JSON keywords are listed in this table:
 
 1|2|3|4
