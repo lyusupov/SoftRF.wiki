@@ -126,7 +126,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
+1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress 1](https://s.click.aliexpress.com/e/_DExCX4d)&nbsp;[2](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[3](https://aliexpress.ru/item/1005005418286231.html)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
@@ -166,7 +166,7 @@ one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-5|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dl4lTqJ)<!--https://s.click.aliexpress.com/e/_DksASpH-->
+5|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DksASpH)
 6|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
 7|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 <br>
