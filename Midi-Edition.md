@@ -217,8 +217,8 @@ HTIT-Tracker|BMP280
 ---|--- 
 GND|<p align="center">GND</p>
 Vext|<p align="center">VCC</p>
-6|<p align="center">SDA</p> 
-7|<p align="center">SCL</p> 
+GPIO 6|<p align="center">SDA</p> 
+GPIO 7|<p align="center">SCL</p> 
 
 **ATTENTION**: reported pressure altitude value may deviate from true value at any time.
 
