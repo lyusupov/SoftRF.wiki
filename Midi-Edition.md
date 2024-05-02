@@ -205,7 +205,7 @@ Sleep|<p align="center">0.02</p>
 Operating time from a full charge depends on your actual battery capacity.
 
 When battery charge level is getting low - the white LED will start flashing to indicate that charging is necessary.<br>
-When battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on TFT display for a few seconds then will turn power off completely.
+When battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on TFT display for a few seconds then the device will enter into low power (`deep sleep`) mode.
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-8.jpg" width="400">
 
