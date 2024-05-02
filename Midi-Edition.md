@@ -220,6 +220,8 @@ Vext|<p align="center">VCC</p>
 6|<p align="center">SDA</p> 
 7|<p align="center">SCL</p> 
 
+**ATTENTION**: reported pressure altitude value may deviate from true value at any time.
+
 <br>
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Midi Edition**.
