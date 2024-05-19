@@ -6,12 +6,13 @@
 
 ### Protocol <sup>1</sup>
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** <sup>2</sup> - [Air V6](https://pastebin.com/YK2f8bfm) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Legacy** <sup>2</sup> - [Air V6](https://pastebin.com/YK2f8bfm) (2015/18) or [V7](https://pastebin.com/YB1ppAbt) (2024) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg);<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **OGNTP** &nbsp; - [OGN Tracking Protocol](http://wiki.glidernet.org/ogn-tracking-protocol) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **P3I** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [PilotAware](https://global-uploads.webflow.com/5d56c24810fbfdbe08b488cd/5fce83cb59b87b89c2407997_Protocol.pdf) <!-- (http://www.pilotaware.com/wp-content/uploads/2017/03/Protocol.pdf)--> ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **FANET** <sup>3</sup>&nbsp; - [Skytraxx](https://raw.githubusercontent.com/3s1d/fanet-stm32/master/Src/fanet/radio/protocol.txt) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAT** <sup>4</sup> &nbsp;&nbsp;&nbsp;&nbsp; - [ADS-B @ 978 MHz](https://en.wikipedia.org/wiki/Automatic_dependent_surveillance_%E2%80%93_broadcast#Universal_Access_Transceiver_(UAT)) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **1090ES** <sup>5</sup> - [ADS-B @ 1090 MHz](https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast#1090_MHz_extended_squitter) ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **ADS-L** &nbsp;&nbsp;&nbsp; - [EASA ADS-L SRD-860 M-Band Issue 1](https://www.easa.europa.eu/en/downloads/137503/en) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg);<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **APRS** <sup>6</sup> &nbsp;&nbsp; - [Automatic Packet Reporting System](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **PRoL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [APRS via LoRa](https://www.lora-aprs.info/) @ 433.775 MHz.<br>
 
