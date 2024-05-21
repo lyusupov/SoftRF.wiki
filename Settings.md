@@ -196,7 +196,7 @@ Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/fil
 
 This feature is available since [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
 It is applicable for certain hardware platforms only:
-- ESP32 and ESP32-S3
+- ESP32, ESP32-S3, ESP32-C3 and ESP32-C6
 - nRF52840
 - CC1352R and CC1312R
 - RP2040
