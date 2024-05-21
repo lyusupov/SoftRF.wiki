@@ -196,11 +196,12 @@ Read [**IGC secure flight data trackers**](https://www.fai.org/sites/default/fil
 
 This feature is available since [**Release 1.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.1).<br>
 It is applicable for certain hardware platforms only:
-- ESP32, ESP32-S3, ESP32-C3 and ESP32-C6
-- nRF52840
-- CC1352R and CC1312R
-- RP2040
-- STM32WLE5
+* ESP32, ESP32-S3, ESP32-C3 and ESP32-C6
+* nRF52840
+* CC1352R and CC1312R
+* RP2040
+* STM32WLE5
+* RA4M1
 
 Access to the hexadecimal key on the ESP32 is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
 
