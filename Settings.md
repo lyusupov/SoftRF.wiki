@@ -114,7 +114,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **SPP** - operate the Bluetooth in Serial Port Profile mode ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **LE** &nbsp;<sup>11</sup> - operate the Bluetooth in Low Energy "Serial port emulation" mode (compatible with HM-10 module, and with XCSoar and LK8000 software as well).<br>
 
-<sup>10</sup> - mode selection is available for SoftRF firmware running on ESP32, ESP32-S3 and ESP32-C3 platforms only. ESP32 can do either Bluetooth SPP or LE ; ESP32-S3 and ESP32-C3 can operate in LE mode only.<br>
+<sup>10</sup> - mode selection is available for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and ESP32-C6 platforms only. ESP32 can do either Bluetooth SPP or LE ; ESP32-S3, ESP32-C3 and ESP32-C6 can operate in LE mode only.<br>
 <sup>11</sup> - LE mode may not work properly with iOS devices.
 
 ### NMEA sentences
@@ -133,7 +133,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver selected NMEA sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>12</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver selected NMEA sentences over built-in USB. <sup>13</sup><br>
 
-<sup>12</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>12</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3, ESP32-C6 and nRF52 platforms only ;<br>
 <sup>13</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### GDL90
@@ -144,7 +144,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Garmin  GDL90 data over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>14</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Garmin GDL90 data packets over built-in USB. <sup>15</sup><br>
 
-<sup>14</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>14</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3, ESP32-C6 and nRF52 platforms only ;<br>
 <sup>15</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### Dump1090
@@ -154,7 +154,7 @@ Applicable for Standalone Edition only.
 &nbsp;&nbsp;&nbsp;&nbsp; **Bluetooth** - deliver Dump1090 sentences over [**built-in**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-9) Bluetooth ; <sup>16</sup><br>
 &nbsp;&nbsp;&nbsp;&nbsp; **USB** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - deliver Dump1090 sentences over built-in USB. <sup>17</sup><br>
 
-<sup>16</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3 and nRF52 platforms only ;<br>
+<sup>16</sup> - Bluetooth output selection is applicable for SoftRF firmware running on ESP32, ESP32-S3, ESP32-C3, ESP32-C6 and nRF52 platforms only ;<br>
 <sup>17</sup> - USB output selection is applicable for SoftRF firmware running on STM32L0, nRF52, SAMD21, LPC4320, RP2040 and ESP32-S3 platforms only.
 
 ### Power save
