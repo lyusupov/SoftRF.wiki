@@ -203,7 +203,7 @@ It is applicable for certain hardware platforms only:
 * STM32WLE5
 * RA4M1
 
-Access to the hexadecimal key on the ESP32 is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
+Access to the hexadecimal key on the ESP32-XX is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
 
 **ATTENTION**: Use of **wrong key will make your device ignored** by both air traffic and OGN ground stations. If you are uncertain - leave the key value to stay 00000000000000000000000000000000 _(i.e. no encryption)_ all the time.
 
