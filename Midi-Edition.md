@@ -221,7 +221,8 @@ Vext|<p align="center">VCC</p>
 GPIO 6|<p align="center">SDA</p> 
 GPIO 7|<p align="center">SCL</p> 
 
-**ATTENTION**: reported pressure altitude value may deviate from true value at any time.
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
 
 <br>
 
