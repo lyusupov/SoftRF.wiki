@@ -42,14 +42,18 @@ All the display units on this screen are metric unless the 'US/CA' [Region setti
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
 
-**ATTENTION**: 
-1. 'Baro' page is not available when the air pressure sensor is missing ;
-2. reported values may deviate from true values at any time.
+> [!NOTE]  
+> 'Baro' page is not available when the air pressure sensor is missing.
+
+> [!WARNING]  
+> Reported values may deviate from true values at any time.
 
 ## G load
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-8.jpg)
 
-**ATTENTION**:
-1. 'G load' page is not available when the IMU sensor is missing ;
-2. **uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
+> [!NOTE]  
+> 'G load' page is not available when the IMU sensor is missing.
+
+> [!WARNING]  
+> **Uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
