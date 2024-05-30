@@ -24,29 +24,37 @@ It means that, when your primary traffic display is the XCSoar or LK8000 app run
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)
 
-**ATTENTION**: 'Radar' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
-
 This illustration shows **one traffic** object located about **1 km left** and it is **higher** than the **Badge** carrier aircraft.
 
 Present GNSS **CoG** is **33** degrees relative to North.
 
 **Full scale** of the radar screen is currently set to **4 km**. Thus, the 'radar' coverage area is 2km left, 2 km right, 2 km ahead and 2 km behind - all relative to your SoftRF device location. 
 
-**ATTENTION**: 'Radar' screen may depict less traffic objects than reported by '_Aircrafts in sight_' value when the ['**Traffic filter**'](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#traffic-filter) setting is active.
+> [!IMPORTANT]  
+> 'Radar' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
+
+> [!NOTE]
+> 'Radar' screen may depict less traffic objects than reported by '_Aircrafts in sight_' value when the ['**Traffic filter**'](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings#traffic-filter) setting is active.
 
 ## Text
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)
 
-**ATTENTION**: 'Text' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
+> [!IMPORTANT]  
+> 'Text' screen needs for the **Badge** to get a positive 3D GNSS fix first. When the fix is not available - '**NO FIX**' message will appear on the display.
 
-At least one air traffic object has to be located within operating range of the device. In the case if there is no any traffic nearby - '**NO TRAFFIC**' message will appear on the display.
+> [!NOTE]  
+> At least one air traffic object has to be located within operating range of the device. In the case if there is no any traffic nearby - '**NO TRAFFIC**' message will appear on the display.
 
 ## Baro
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-16.jpg)
 
-**ATTENTION**: 'Baro' page is not available when the air pressure sensor is missing.
+> [!NOTE]  
+> 'Baro' page is not available when the air pressure sensor is missing.
+
+> [!WARNING]  
+> Reported values may deviate from true values at any time.
 
 ## UTC Clock
 
@@ -56,16 +64,18 @@ The **Badge** uses internal RTC component to operate the clock. The clock is pow
 
 Every time you power on the **Badge** - the device will try to sync the clock up with precise GNSS satellites time. So, if you see that the UTC time on the screen is not available or invalid - move your **Badge** into an area of good GPS/GLONASS reception, then wait for a first fix.
 
-Small 'battery' icon in the right upper corner indicates battery charge level.
+> [!TIP]
+> Small 'battery' icon in the right upper corner indicates battery charge level.
 
-When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.
+> [!TIP]
+> When the **Badge** has positive Bluetooth LE connection with a wireless client - the Bluetooth icon will show up near the battery one.
 
 ## G load
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-52.jpg)
 
-**ATTENTION**:
-1. 'G load' page is not available when the IMU sensor is missing ;
-2. **uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
+> [!NOTE]  
+> 'G load' page is not available when the IMU sensor is missing.
 
-
+> [!WARNING]  
+> **Uncalibrated** reading is displayed - it may deviate from true 'G load' value at any time.
