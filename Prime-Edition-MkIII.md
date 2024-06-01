@@ -127,13 +127,12 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress 1](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[2](https://aliexpress.ru/item/1005005418286231.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
+1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress 1](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[2](https://aliexpress.ru/item/1005005418286231.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-<!-- <sup>2</sup> - avoid purchasing of **T-Beam** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-s3) by yourself<br> -->
-<br>
+<sup>5</sup> - avoid purchasing of the **T-Beam Supreme** with pre-installed '_Meshtastic_' unless you want to [install the **SoftRF** firmware](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-s3) by yourself.<br>
 
 ### Recommended
 
@@ -212,8 +211,8 @@ One may see the GNSS receiver model on a WebUI page:
 
 <br>
 
-**ATTENTION !**<br>
-'Time-To-First-Fix' is the best when the 18650 battery is connected. If it is not - be ready for the GNSS subsystem to execute 'Cold Start' every time you supply power to the T-Beam from an external source.
+> [!TIP]
+> 'Time-To-First-Fix' is the best when the 18650 battery is connected. If it is not - be ready for the GNSS subsystem to execute 'Cold Start' every time you supply power to the T-Beam from an external source.
 
 One may try [**this page**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-GNSS-troubleshooting) out **to troubleshoot** the GNSS related issues if any.
 
@@ -258,10 +257,10 @@ There are five different screens available:
 * [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
-* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>5</sup>
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>6</sup>
 * [G load](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#g-load)
 
-<sup>5</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
+<sup>6</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
 
 One can use [Power button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#power-pwr-button-function) to switch between these screens.
 
