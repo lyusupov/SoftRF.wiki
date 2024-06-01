@@ -53,6 +53,8 @@ Install [the application](https://play.google.com/store/apps/details?id=com.dda.
 
 An alternative way to reach the app is to download APK file from any of [public resources](https://www.google.com/search?q=SoftRF+Tool+apk). Open the downloaded APK file up. This should trigger a start of it's installation procedure.
 
+A copy of the APK file is [shared over **Google Drive**](https://drive.google.com/file/d/1udNOCTPzG0553NeroncG5srnUD-p-kxr/view?usp=sharing) as well.
+
 ## Usage
 
 1. Turn your SoftRF device on and wait until full completion of it's boot sequence ;
