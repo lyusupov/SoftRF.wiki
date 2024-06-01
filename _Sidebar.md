@@ -47,7 +47,7 @@ Software
 
 **Protocols**
 * Radio
-    * AIR V6
+    * AIR V6 and V7&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
     * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility)
     * [P3I](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility)
     * [FANET](https://github.com/lyusupov/SoftRF/wiki/FANET-compatibility)
