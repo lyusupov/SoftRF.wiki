@@ -13,7 +13,7 @@ Below is a complete description of older SoftRF **Prime MkII** design which is s
 
 * [FAI SGP Final'19 (Spain)](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#fai-sailplane-grand-prix-world-final-2019)
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#compatibility-1)
-* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#certificates) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#certificates)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#quick-start)
@@ -89,7 +89,7 @@ In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tre
 
 ## Certificates
 
-Effective from July 26th of year 2022 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) the **TTGO T-Beam V1.1** has the following certificate of compliance :
+Effective from July 26th of year 2022 the **TTGO T-Beam V1.1** has the following certificate of compliance :
 
 * (US) FCC ID : [2ASYE-T-BEAM](https://fccid.io/2ASYE-T-BEAM)
 
