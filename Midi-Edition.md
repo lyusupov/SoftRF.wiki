@@ -1,4 +1,4 @@
-![](https://github.com/lyusupov/SoftRF/assets/5849637/04aac8d5-0128-4154-874e-60641f92d0a1)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-9.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#compatibility-1)
 * [Midi vs Mini](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#midi-vs-mini)
