@@ -54,7 +54,7 @@ One can download IGC files from micro-SD card of the **Prime 3** device by using
 ## SD card service life
 
 The **Flight Recorder** feature writes IGC B and G-records on the SD card every 2-5 seconds _(the log interval specified in **FlightRecorder.ini** file)_.<br>
-It order to guarantee compliance with the IGC competition 120 seconds maximum gap value - every write session uses a zero buffering principle to make sure that no records will be lost if the device experiences an unexpected reset action.<br>
+In order to guarantee compliance with the IGC competition 120 seconds maximum gap value - every write session uses a zero buffering principle to make sure that no records will be lost if the device experiences an unexpected reset action.<br>
 This approach applies substantial wear on the SD card internal flash memory structure.
 
 > [!WARNING]
