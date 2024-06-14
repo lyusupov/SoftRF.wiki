@@ -25,7 +25,7 @@ Below is an illustration of how the recorded file is shown in most commonly used
 
 <br>
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > [**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
 
 <br>
@@ -48,3 +48,16 @@ One can download IGC files from micro-SD card of the **Prime 3** device by using
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg" width="800">
 
+<br>
+<br>
+
+## SD card service life
+
+The **Flight Recorder** feature writes IGC B and G-records on the SD card every 2-5 seconds _(the log interval specified in **FlightRecorder.ini** file)_.<br>
+It order to guarantee compliance with the IGC competition 120 seconds maximum gap value - every write session uses a zero buffering principle to make sure that no records will be lost if the device experiences an unexpected reset action.<br>
+This approach applies substantial wear on the SD card internal flash memory structure.
+
+> [!WARNING]
+> To maintain reliable operation of the SD card as the IGC log data storage, please:
+> 1) do not delete old IGC files from the card - let a new file to occupy never used space ;
+> 2) replace the card with a new one every 100-200 of the logged (flight) hours.
