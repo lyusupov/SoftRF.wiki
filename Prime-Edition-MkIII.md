@@ -306,6 +306,10 @@ Parts from ['optional' BoM list](https://github.com/lyusupov/SoftRF/wiki/Prime-E
 
 <br>
 
+Use the [**HC-05 Wiki**](https://wiki.iteadstudio.com/Serial_Port_Bluetooth_Module_(Master/Slave)_:_HC-05) page to configure the Bluetooth module prior to it's first use.
+
+<br>
+
 ### RS232 adapter
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-31.jpg)
