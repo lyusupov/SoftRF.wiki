@@ -459,7 +459,7 @@ Website : &nbsp; https://github.com/wb2osz/direwolf
 4. [SA868 module internal schematic](https://github.com/OpenRTX/sa8x8-fw/files/12232818/SA868-open.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 5. [**APRS** @ 144.8 MHz transmit and receive video](https://drive.google.com/file/d/18a2PpIE4KQ6lYPcmPZgXnCYFSRYEqKz-/view)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 6. one more T-TWR Plus [**APRS** video on Facebook](https://www.facebook.com/groups/aprsth/posts/6370012186367283/)
-7. **HAMTech** Radio reviews of the T-TWR Plus on YouTube: [**1**](https://www.youtube.com/watch?v=nyZr14YXjko) , [**2**](https://www.youtube.com/watch?v=1_rv_bs_KZ4)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+7. **HAMTech** Radio reviews of the T-TWR Plus on YouTube: [**1**](https://www.youtube.com/watch?v=1_rv_bs_KZ4) , [**2**](https://www.youtube.com/watch?v=nyZr14YXjko)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 8. [**OpenRTX** for T-TWR Plus](https://openrtx.org/#/hardware/ttwrplus)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)&nbsp;[Twitter](https://twitter.com/OpenRtx/status/1704954487184453848)&nbsp;,&nbsp;[nightly build](https://files.openrtx.org/nightly/)
 
 <br>
