@@ -242,8 +242,8 @@ There is an option to connect an external RS-232C device to UART pins of the Hel
 
 Function|Pin
 ---|---
-**Tx**D|43
-**Rx**D|44
+**Tx**D|GPIO 43
+**Rx**D|GPIO 44
 
 **Signal levels**: 3.3 Volt<br>
 **Transfer settings**: 38400 bps, 8N1<br>
