@@ -7,6 +7,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#buttons)
@@ -138,6 +139,15 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+7|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+8|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+
+<br>
+
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition.-Quick-start) to start operating with your delivered **Midi Edition** board.
@@ -225,6 +235,40 @@ GPIO 7|<p align="center">SCL</p>
 > Reported pressure altitude value may deviate from true value at any time.
 
 <br>
+
+### Serial port
+
+There is an option to connect an external RS-232C device to UART pins of the Heltec Wireless Tracker MCU.
+
+Function|Pin
+---|---
+**Tx**D|43
+**Rx**D|44
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 38400 bps, 8N1<br>
+
+You can use the WebUI [Settings page](https://github.com/lyusupov/SoftRF/wiki/Settings#nmea-output) to redirect NMEA/GDL90/D1090 output onto the Serial port/pins.
+
+When wired RS232 connection to some legacy NMEA or GDL90 equipment is necessary - one may consider to use this type of adapters.<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/max3232.jpg" height="260" width="300">
+
+<br>
+<br>
+
+Heltec Wireless Tracker is a Bluetooth **LE only** device. To maintain compatibility with:
+* old Android _(4.2 or less)_ smartphones/tablets
+* [Naviter Oudie](https://github.com/ivonovak/SoftRF-Naviter-Oudie)
+
+one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
+
+<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">
+
+<br>
+<br>
+
+### SkyView
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Midi Edition**.
 
