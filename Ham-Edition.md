@@ -33,6 +33,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 **Ham Edition** is based upon a partner's hardware - [**LilyGO&#174; T-TWR Plus**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials) (**T**wo-**W**ay **R**adio) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
+<img src="https://www.lilygo.cc/cdn/shop/files/H709-T-TWRREV2_5.jpg" width="600">
+
 ![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5_96894f99-d87c-4b89-b286-a04413c0c9ba_600x600.jpg)
 
 ## Use case
