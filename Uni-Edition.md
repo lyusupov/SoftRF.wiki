@@ -148,6 +148,9 @@ Output||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/docu
 Procedure of settings change is [similar to that the **Dongle** has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
+> [!IMPORTANT]  
+> **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
 ## Hardware dependencies
 
 Firmware variant | USB to Serial adapter | GNSS module | Pressure sensor | OLED display | Wi-Fi or BT or BLE adapter
