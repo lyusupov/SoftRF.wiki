@@ -17,19 +17,19 @@ Word **Eco** in the name of this SoftRF Edition stands for
 
 \- whatever you like more.
 
-It is based on a small module that aims for a money saving at purchase time any applying less harm on the ecology when the device will be disposed at the end of it's life.
+It is based on a small module that aims for a money saving at purchase time and applying less harm on the ecology when the device will be disposed at the end of it's life cycle.
 
 **ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
  [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Prime Mk III](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.<br>
-**Eco Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if the LilyGO T-Lora C6 module works appropriately for his or her needs.<br>
+**Eco Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if the LilyGO&#174; T-Lora C6 module works appropriately for his or her needs.<br>
 <br>
-The **Eco** is based upon third-party's hardware - [**LilyGO T-Lora C6**](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#required) module, which is available for direct purchase from manufacturer at more or less reasonable price (18+ USD).<br>
+The **Eco** is based upon third-party's hardware - [**LilyGO&#174; T-Lora C6**](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#required) module, which is available for direct purchase from manufacturer at more or less reasonable price (18+ USD).<br>
 <img src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H725_08.jpg" width="600" height="600">
 
-The **LilyGO T-Lora C6** module is an example of cutting edge technology. It contains:
+The **LilyGO&#174; T-Lora C6** module is an example of cutting edge technology. It contains:
 * Espressif ESP32-C6 SoC ;
 * Semtech SX1262 Long Range Low Power RF Transceiver
-
+* Type-C USB power and data port
 
 ## Compatibility <sup>1</sup>
 
@@ -49,4 +49,51 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Disclaimer
+
+Source code of SoftRF firmware for Eco Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO&#174; T-Lora C6 module. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Lora C6 in the firmware at any time.
+
+For the time being ( Jul '24 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Lora C6 module. However things my change over the time...<br>
+If you have issues with bringing up your new T-Lora C6 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LilyGO&#174;<br>T-Lora C6&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/lilygo-lotac6.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DCDqueL)<!--&nbsp;[2](https://www.aliexpress.com/item/3256805572571108.html)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)--><br>[LilyGO Store](https://www.lilygo.cc/products/t-lora-c6)
+2|Quectel L80<br>GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-7.jpg" height="264" width="380">|[AliExpress](https://www.aliexpress.com/item/1005005714697574.html)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+3|SMA female to MHF3 adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/mhf3.jpg)|[AliExpress](https://www.aliexpress.com/item/1005006116783829.html)<br>
+4|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+5|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+6|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+7|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
 
