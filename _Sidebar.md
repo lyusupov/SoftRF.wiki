@@ -13,6 +13,7 @@ Hardware
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
+* [Duo](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#duo-concept) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 * [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
