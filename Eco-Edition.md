@@ -10,6 +10,8 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#buttons)
 
+* [**Duo Concept**](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#duo-concept) ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/hot_icon.jpg)
+
 <br>
 
 Word **Eco** in the name of this SoftRF Edition stands for
@@ -29,7 +31,7 @@ The **Eco** is based upon third-party's hardware - [**LilyGO&#174; T-Lora C6**](
 
 The **LilyGO&#174; T-Lora C6** module is an example of cutting edge technology. It contains:
 * Espressif ESP32-C6 SoC ;
-* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* Semtech SX1262 Long Range Low Power sub-1GHz RF Transceiver ;
 * Type-C USB power and data port
 
 <br>
@@ -159,11 +161,17 @@ USER with RESET|enter into Espressif Service Mode
 
 The **Duo** is a successor of SoftRF [**Octave Concept**](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept).
 
+It uses 2 instances of [**Eco Edition**](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition) to either:
+- operate 2 radio protocols at the same time or
+- use one out of two sub-1GHz radio paths to transmit only and the second one - to receive only.
+
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-6.jpg)
 
 <br>
 
-One can use the SoftRF WebUI to select
+Unlike the [**Octave**](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept) , the **Duo** has built-n Wi-Fi and Bluetooth LE components in each core.
+
+One can use the Duo's WebUI to select
 * an appropriate radio protocol and 
 * NMEA data output over built-in Bluetooth LE port
 
