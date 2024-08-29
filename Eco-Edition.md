@@ -112,8 +112,8 @@ LilyGO&#174; T-Lora C6|Quectel L80
 ---|---
 GND|<p align="center">GND</p>
 3V3|<p align="center">VCC</p>
-IO 16|<p align="center">RXD1</p>
-IO 17|<p align="center">TXD1</p>
+TXD|<p align="center">RXD1</p>
+RXD|<p align="center">TXD1</p>
 IO 19|<p align="center">1PPS</p>
 3V3|<p align="center">V_BCKP</p>
 
