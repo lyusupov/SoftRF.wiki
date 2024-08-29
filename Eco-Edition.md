@@ -1,13 +1,14 @@
 <img src="https://www.lilygo.cc/cdn/shop/files/LILYGO-LORA_2.jpg" width="600" height="600">
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#compatibility-1)
-* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#recommended)
-* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#quick-start)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#optional)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#wiring)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#buttons)
 
 <br>
 
@@ -151,6 +152,36 @@ Button(s)|Function
 ---|---
 USER|press and keep holding USER button for 2-3 seconds to turn the unit **Off**
 USER with RESET|enter into Espressif Service Mode
-USER short after RESET|enter into [bootloader](https://github.com/lyusupov/tinyuf2/tree/master/ports/espressif) mode
 
 <br>
+
+# Duo Concept
+
+The **Duo** is a successor of SoftRF [**Octave Concept**](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept).
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-6.jpg)
+
+<br>
+
+One can use the SoftRF WebUI to select
+* an appropriate radio protocol and 
+* NMEA data output over built-in Bluetooth LE port
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-2.jpg)
+
+<br>
+
+Then the **Duo** will appear in the XCSoar device selection menu
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-3.jpg)
+
+<br>
+
+The picture below indicates that two proper NMEA flows are accepted by XCSoar as valid data sources
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-4.jpg)
+
+The radar screen is able to show air traffic that comes over two different radio protocols
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-5.jpg)
+
