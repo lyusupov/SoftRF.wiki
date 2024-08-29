@@ -83,6 +83,11 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
+There is an option to lift the black plastic cover of the LilyGO&#174; T-Lora C6 up,
+then substitute the built-in sub-1GHz antenna with an external one.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/t3c6-3.jpg)
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 3|SMA female to MHF3 adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/mhf3.jpg)|[AliExpress](https://www.aliexpress.com/item/1005006116783829.html)<br>
