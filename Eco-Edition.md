@@ -198,3 +198,17 @@ The radar screen is able to show air traffic that comes over two different radio
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-5.jpg)
 
+## Epilogue
+
+We remind to everyone that the **Duo** is a concept which purpose is to meet our own goals.<br>
+
+No doubts that there are only a few individuals in the world that have a wish and sufficient skills level to build the device by themselves. We are pretty much sure that supplied materials, such as:
+* idea
+* picture
+* [SoftRF source code](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SoftRF/src/platform/iomap/LilyGO_T3C6.h)
+
+&nbsp;are sufficient for an experienced user to reproduce the design.
+
+For the rest of the world we recommend to use multiple SoftRF [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) devices to achieve the multi-protocol operation.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Octave-5.jpg)
