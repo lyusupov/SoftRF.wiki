@@ -148,17 +148,17 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ## Buttons
 
-### USER button function
+### BOOT button function
 
 When unit is **Off**:<br>
-- press and release USER button to turn the unit **On**.
+- press and release BOOT button to turn the unit **On**.
 
 When unit is **On**:<br>
 
 Button(s)|Function
 ---|---
-USER|press and keep holding USER button for 2-3 seconds to turn the unit **Off**
-USER with RESET|enter into Espressif Service Mode
+BOOT|press and keep holding BOOT button for 2-3 seconds to turn the unit **Off**
+BOOT with RESET|enter into Espressif Service Mode
 
 <br>
 
