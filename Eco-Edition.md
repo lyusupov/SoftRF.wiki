@@ -30,8 +30,15 @@ The **Eco** is based upon third-party's hardware - [**LilyGO&#174; T-Lora C6**](
 <img src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H725_08.jpg" width="600" height="600">
 
 The **LilyGO&#174; T-Lora C6** module is an example of cutting edge technology. It contains:
-* Espressif ESP32-C6 SoC ;
-* Semtech SX1262 Long Range Low Power sub-1GHz RF Transceiver ;
+* Espressif ESP32-C6-MINI-1 module
+    * High performance 32-bit [RISC-V](https://en.wikipedia.org/wiki/RISC-V) CPU, up to 160 MHz,[[13]](https://en.wikipedia.org/wiki/ESP32#cite_note-13) implementing RV32IMAC
+    * Low power 32-bit RISC-V CPU, up to 20 MHz, implementing RV32IMAC
+    * 512 KiB SRAM and 320 KiB ROM
+    * 4 MB FLASH memory
+    * [IEEE 802.11ax](https://en.wikipedia.org/wiki/IEEE_802.11ax) (Wi-Fi 6) on 2.4 GHz, supporting 20 MHz bandwidth in 11ax mode, 20 or 40 MHz bandwidth in 11b/g/n mode
+    * [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4) ([Thread](https://en.wikipedia.org/wiki/Thread_(network_protocol)) + [Zigbee](https://en.wikipedia.org/wiki/Zigbee))
+    * Bluetooth 5.3 (LE)
+* Semtech SX1262 Long Range Low Power sub-1GHz RF Transceiver
 * Type-C USB power and data port
 
 <br>
