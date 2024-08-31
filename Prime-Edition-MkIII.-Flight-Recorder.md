@@ -9,6 +9,11 @@ This feature is designed to give a simple and affordable way to record a flight:
 
 <sup>1</sup> - few **A** , **B** , **G** , **H** and **I** record types are the only supported out of full [IGC FR technical specifications](https://xp-soaring.github.io/igc_file_format/igc_fr_specification_with_al8_2023-2-1_0.pdf).
 
+> [!IMPORTANT]
+> [**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
+
+<br>
+
 Below is an illustration of how the recorded file is shown in most commonly used [**SeeYou**](https://www.naviter.com/products/seeyou/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) flight analysis software:
 <br>
 
@@ -17,7 +22,7 @@ Below is an illustration of how the recorded file is shown in most commonly used
 <br>
 <br>
 
-> [!TIP]  
+> [!TIP]
 > One should format a micro-SD card prior to first use with the SoftRF **Flight Recorder** feature.<br>
 > Use the [**official SD formatter**](https://www.sdcard.org/downloads/formatter/). Other tools like built-in PC, Mac, Linux ones may or may not work.
 
@@ -25,8 +30,9 @@ Below is an illustration of how the recorded file is shown in most commonly used
 
 <br>
 
-> [!IMPORTANT]
-> [**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option) _(built-in or a one connected to I<sup>2</sup>C bus pins header)_ is required for this function.
+> [!WARNING]
+> Hot-plug of the micro-SD card is not supported at this time!<br>
+> Always [turn the **Prime Mark III** device OFF](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#power-pwr-button-function) prior to insertion or ejection of the card.
 
 <br>
 
