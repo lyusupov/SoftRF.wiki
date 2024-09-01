@@ -314,6 +314,9 @@ This result was achieved by utilizing the **Tamiya** white surface primer design
 When unit is **Off**:<br>
 - press and release mode button to turn the unit **On**.
 
+> [!IMPORTANT]
+> The button press may not wake the **Badge** device up from sleep if the main battery is deeply discharged. It is recommended to charge it up for at least one hour by a USB charger, then retry.
+
 When unit is **On**:<br>
 - press and release mode button to cycle between display view modes, or
 - press and release mode button 2 times to toggle display backlight On/Off, or
