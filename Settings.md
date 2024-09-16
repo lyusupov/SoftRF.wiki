@@ -92,7 +92,7 @@ Your aircraft type.
 
 ### Volume
 
-Control for volume level of [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)'s built-in speaker.
+Control for volume level of [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)'s built-in speaker.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>9</sup><br>
@@ -102,7 +102,7 @@ Control for volume level of [Standalone Edition](https://github.com/lyusupov/Sof
 
 ### LED ring direction
 
-Applicable for [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) only.
+Applicable for [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) only.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - your aircraft's course over the ground is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
