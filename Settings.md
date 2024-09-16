@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; **APRS** <sup>6</sup> &nbsp;&nbsp; - [Automatic Packet Reporting System](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System) ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **PRoL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [APRS via LoRa](https://www.lora-aprs.info/) @ 433.775 MHz.<br>
 
-<sup>1</sup> - protocol selection is available for SX1276/SX1262 ( [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition), [Prime MkIII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII), [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ) or CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radios only ;<br>
+<sup>1</sup> - protocol selection is available for SX1276/SX1262 ( [SoftRF LoRa](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module), [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition), [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition), [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition), [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition), [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition), [Prime MkIII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII), [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition), [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition) ) or CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radios only ;<br>
 <sup>2</sup> - **Legacy** is the only protocol available for nRF905 radio. It is active by default in this case ;<br>
 <sup>3</sup> - **FANET** protocol is not applicable for CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radio ;<br>
 <sup>4</sup> - **UAT** protocol selection is applicable for CC1352 ( [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition) ) radio only ;<br>
@@ -92,7 +92,7 @@ Your aircraft type.
 
 ### Volume
 
-Control for volume level of Standalone Edition's built-in speaker.
+Control for volume level of [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)'s built-in speaker.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>9</sup><br>
@@ -102,7 +102,7 @@ Control for volume level of Standalone Edition's built-in speaker.
 
 ### LED ring direction
 
-Applicable for Standalone Edition only.
+Applicable for [Standalone Edition](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) only.
 
 &nbsp;&nbsp;&nbsp;&nbsp; **CoG Up** &nbsp;&nbsp; - your aircraft's course over the ground is up ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **North Up** - GNSS North is up ;<br>
