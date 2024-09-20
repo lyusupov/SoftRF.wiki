@@ -182,7 +182,7 @@ It uses 2 instances of [**Eco Edition**](https://github.com/lyusupov/SoftRF/wiki
 
 <br>
 
-Unlike the [**Octave**](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept) , the **Duo** has built-in Wi-Fi and Bluetooth LE components in each core.
+Unlike [**Octave Edition**](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept) , the **Duo** has built-in Wi-Fi and Bluetooth LE components in each module.
 
 One can use the Duo's WebUI to select
 * an appropriate radio protocol and 
