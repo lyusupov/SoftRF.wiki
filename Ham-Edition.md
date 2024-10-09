@@ -379,6 +379,13 @@ One more OLED screen page is available when the sensor is active:
 ![](https://vr2xkp.org/wp-content/uploads/2023/12/t-case_r_thumb.jpg)
 
 <br>
+<br>
+
+[**Enclosure for LILYGO T-TWR Plus Rev. 2.1**](https://www.printables.com/model/983103-lilygo-t-twr-v21-case)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://media.printables.com/media/prints/983103/images/7503422_d3beece5-f576-42fd-af41-02450eb2492a_694eb4a8-a657-491a-940b-0fcc64c69ea1/thumbs/inside/1600x1200/jpg/1000047001.webp" width="800">
+
+<br>
 
 ## APRS Ground Station
 
