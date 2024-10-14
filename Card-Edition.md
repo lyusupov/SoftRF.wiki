@@ -14,23 +14,21 @@
     * Arm TrustZone Cryptocell 310 security subsystem
 * Wireless
     * [Semtech LoRa Edge LR1110](https://www.cnx-software.com/2020/02/29/semtech-lora-edge-uses-lr1110-single-chip-with-lora-wifi-and-gnss/) Asset Management Platform
-        * LoRa/(G)FSK Half-Duplex RF transceiver working in the 150 – 960MHz; compatible with LoRaWAN 1.0.4 standard
-GNSS (GPS/ BeiDou) low-power scanning
+        * LoRa/(G)FSK Half-Duplex RF transceiver working in the 150 – 960MHz
         * 802.11b/g/n Wi-Fi ultra-low-power passive scanning
-        * Bluetooth 5.1 LE for initial configuration (via nRF52840)
-    * Mediatek AG3335 GPS chip to provide high-precision positioning services.
+    * Bluetooth 5.1 LE
+    * Mediatek/Airoha AG3335 GPS chip to provide high-precision positioning services
     * Antennas – Internal antennas for GNSS, LoRa, and WiFi/BLE
-
 * Sensors
     * Temperature sensor with +/- 1°C accuracy, -20°C to +60°C measurement range
     * Light sensor from 0% (dark) to 100%
-    * 3-axis IMU to detect movement
+    * QMA6100P 3-axis IMU to detect movement
 * Misc
-    * 1x LED and 1x buzzer for status indication.
-    * 1x button for device operation.
+    * 1x LED and 1x buzzer for status indication
+    * 1x button for device operation
 * Power
     * Input voltage – 4.7 to 5.5V DC via USB magnetic charging cable
-    * Battery – 700mAh rechargeable lithium battery with periodic uplink battery level monitoring
+    * Battery – 700 mAh rechargeable lithium battery
 * Dimensions – 85 x 55 x 6.5mm
 * Weight – 32 grams
 Temperature Range
