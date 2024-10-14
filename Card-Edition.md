@@ -88,7 +88,7 @@ If you have issues with bringing up your new T1000-E or just not happy with the 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed SenseCAP T1000-E tracker|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)
+1|Seeed<br>SenseCAP<br>T1000-E<br>tracker|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)
 
 <br>
 
