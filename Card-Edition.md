@@ -67,9 +67,14 @@ No "bells and whistles" so far.
 
 ## Certificates
 
-Effective from September 19th of year 2024 the **Seeed SenseCAP T1000-E** has the following certificate of compliance :
+**Seeed SenseCAP T1000-E** has the following certificates of compliance :
 
+* (EU) CE : [VERIFICATION OF CONFORMITY](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)
 * (US) FCC ID : [Z4T-T1000-E](https://fcc.report/FCC-ID/Z4T-T1000-E)
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware.
 
 ## Disclaimer
 
