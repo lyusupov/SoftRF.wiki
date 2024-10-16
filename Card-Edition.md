@@ -204,7 +204,7 @@ This is a list of mobile applications that are known good to operate with the **
 * [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 * [FlySkyHy](https://flyskyhy.com/)
 
-Please, use [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **badge Edition** for more information.
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** for more information.
 
 ## Battery life
 
