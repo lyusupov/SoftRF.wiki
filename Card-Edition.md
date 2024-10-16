@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-1.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#compatibility-1)
 * [Certificates](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)
@@ -218,7 +219,14 @@ Current consumption from 3.7 Volt battery:
 Mode|Average current
 ---|--- 
 Active|<p align="center">40 mA</p>
-Sleep|<p align="center">0.02 mA</p> 
+Sleep|<p align="center">0.02 mA</p>
+
+<br>
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-2.png" width="800">
+
+<br>
+<br>
 
 Operating time from a full charge depends on your actual battery capacity.
 
