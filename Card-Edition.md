@@ -223,6 +223,9 @@ Sleep|<p align="center">0.02 mA</p>
 
 <br>
 
+This screenshot is a courtesy of Seeed Studio Lab.
+
+
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-2.png" width="800">
 
 <br>
