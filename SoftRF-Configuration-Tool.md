@@ -9,13 +9,15 @@
 
 **SoftRF Tool** is a cross-platform (Android and iOS) application that is designed to manage device settings of those SoftRF Editions that do not have built-in Wi-Fi and WebUI, such as:
 1) [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-2) [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
-3) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
-4) [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-5) [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
-6) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
-7) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-8) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
+2) [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+3) [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
+4) [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
+5) [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)
+6) [Academy](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition)
+7) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
+8) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+9) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
+10) Cozy
 
 This application has been solely developed by an independent author [Dmitry Dudkin](https://github.com/dmitrydudkin) as a part of this [Feature Request](https://github.com/lyusupov/SoftRF/issues/101).<br>
 
