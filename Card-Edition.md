@@ -144,8 +144,8 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 > EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
 If you are an application developer and you think about to add the **Card** configuration menu into your software, please, use:
-* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
-* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) <!--and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**) -->
 
 ## LED
 
@@ -204,7 +204,7 @@ This is a list of mobile applications that are known good to operate with the **
 * [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 * [FlySkyHy](https://flyskyhy.com/)
 
-For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+Please, use [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **badge Edition** for more information.
 
 ## Battery life
 
