@@ -112,6 +112,9 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
+TBD
+
+<!--
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|868 MHz SMA dipole antenna&nbsp;<sup>2</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
@@ -122,6 +125,8 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 <br>
+
+-->
 
 ## Quick start
 
