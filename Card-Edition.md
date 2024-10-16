@@ -163,7 +163,7 @@ When unit is **Off**:<br>
 - press and release the button to turn the unit **On**.
 
 When unit is **On**:<br>
-- press, keep holding the button for 2 seconds then release to turn the unit **Off**.
+- press, keep holding for 2 seconds then release the button to turn the unit **Off**.
 
 > [!IMPORTANT]
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
