@@ -8,6 +8,8 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#settings)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#led)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#buzzer)
+* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bluetooth-le)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#battery-life)
 
@@ -142,8 +144,24 @@ If you are an application developer and you think about to add the **Card** conf
 
 ## LED
 
-Green LED indicates unit power on status.
+Green LED indicates unit power on status.<br>
 Flashing green LED indicates low battery charge level.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
+When air traffic situation needs attention from a pilot - the **Card** makes one tone beep.
+
+## Button
+
+When unit is **Off**:<br>
+- press and release the button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press, keep holding the button for 2 seconds then release to turn the unit **Off**.
+
+> [!IMPORTANT]
+> The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
 
 ## Bluetooth LE
 
