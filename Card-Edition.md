@@ -5,6 +5,17 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#recommended)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#settings)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#led)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bluetooth-le)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#battery-life)
+
+**Card Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight credit card form factor.
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#required) tracker, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
 
 ![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)
 
@@ -109,3 +120,77 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
 <br>
+
+## Quick start
+
+TBD
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Card** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## LED
+
+Green LED indicates unit power on status.
+Flashing green LED indicates low battery charge level.
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART (both HM-10 and Nordic ones)
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Card Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+
+For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">40 mA</p>
+Sleep|<p align="center">0.02 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
+
