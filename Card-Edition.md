@@ -34,7 +34,7 @@ The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](h
         * LoRa/(G)FSK Half-Duplex RF transceiver working in the 150 – 960MHz
         * 802.11b/g/n Wi-Fi ultra-low-power passive scanning
     * Bluetooth 5.1 LE
-    * Mediatek/Airoha AG3335 GPS chip to provide high-precision positioning services
+    * Mediatek/Airoha AG3335 GNSS chip to provide high-precision positioning services
     * Antennas – Internal antennas for GNSS, LoRa, and WiFi/BLE
 * Sensors
     * Temperature sensor with +/- 1°C accuracy, -20°C to +60°C measurement range
@@ -161,6 +161,7 @@ Flashing green LED indicates low battery charge level.
 ## Buzzer
 
 The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
+<br>
 When air traffic situation needs attention from a pilot - the **Card** makes one tone beep.
 
 ## Button
