@@ -191,7 +191,7 @@ This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** 
 <br>
 
 These Bluetooth LE services are available:
-* UART (both HM-10 and Nordic ones)
+* UART
 * Battery
 * Bluefruit device information
 * OTA firmware update
