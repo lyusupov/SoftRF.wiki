@@ -115,11 +115,12 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+<!--
+
 ### Recommended
 
 TBD
 
-<!--
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|868 MHz SMA dipole antenna&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
