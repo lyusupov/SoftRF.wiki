@@ -221,7 +221,9 @@ Current consumption from 3.7 Volt battery:
 Mode|Average current
 ---|--- 
 Active|<p align="center">40 mA</p>
-Sleep|<p align="center">0.02 mA</p>
+Sleep&nbsp;<sup>3</sup>|<p align="center">0.02 mA</p>
+
+<sup>3</sup> - the value may vary depending on the firmware version
 
 <br>
 
