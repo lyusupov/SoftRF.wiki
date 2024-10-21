@@ -24,13 +24,13 @@ The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](h
 
 **SenseCAP Card Tracker T1000-E** specifications:
 
-* SoC – [Nordic Semiconductor nRF52840](https://www.cnx-software.com/2016/12/07/nordic-semi-unveils-nrf52840-bluetooth-5-ready-soc-and-development-kit/)
+* SoC – [Nordic Semiconductor nRF52840](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840)
     * CPU – 32-bit Cortex-M4 core with FPU running at 64 MHz
     * Flash – 1 MB
     * RAM – 256 kB RAM
     * Arm TrustZone Cryptocell 310 security subsystem
 * Wireless
-    * [Semtech LoRa Edge LR1110](https://www.cnx-software.com/2020/02/29/semtech-lora-edge-uses-lr1110-single-chip-with-lora-wifi-and-gnss/) Asset Management Platform
+    * [Semtech LoRa Edge LR1110](https://www.semtech.com/products/wireless-rf/lora-edge/lr1110) Asset Management Platform
         * LoRa/(G)FSK Half-Duplex RF transceiver working in the 150 – 960MHz
         * 802.11b/g/n Wi-Fi ultra-low-power passive scanning
     * Bluetooth 5.1 LE
