@@ -237,7 +237,7 @@ This screenshot is a courtesy of Seeed Studio Lab.
 
 Operating time from a full charge depends on your actual battery capacity.
 
-When battery charge level is getting low - the LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is getting low - the green LED will start flashing to indicate that charging is necessary.<br>
 When battery charge level is almost "zero" - the **Card** will enter into low power (`deep sleep`) mode.
 
 ### Charging
