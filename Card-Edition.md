@@ -237,3 +237,18 @@ This screenshot is a courtesy of Seeed Studio Lab.
 
 Operating time from a full charge depends on your actual battery capacity.
 
+When battery charge level is getting low - the LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the **Card** will enter into low power (`deep sleep`) mode.
+
+### Charging
+
+* device is **ON**
+
+Use a Bluetooth LE app to monitor charging progress / battery voltage.
+
+* device is in **Sleep**
+
+A tool like that can help to realize when charging process is complete.
+
+<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="300">
+
