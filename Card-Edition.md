@@ -8,6 +8,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#settings)
+* [Antenna](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#antenna)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#buzzer)
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#button)
@@ -153,6 +154,10 @@ If you are an application developer and you think about to add the **Card** conf
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
 <!--and
 * [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**) -->
+
+## Antenna
+
+[Built-in sub-1GHz antenna specs](https://fcc.report/FCC-ID/Z4T-T1000-E/7672569.pdf) are available in the [FCC report](https://fcc.report/FCC-ID/Z4T-T1000-E).
 
 ## LED
 
