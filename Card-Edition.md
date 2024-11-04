@@ -172,12 +172,20 @@ Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Editio
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-6.jpg)
+
 Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
 
 Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
 
 > [!IMPORTANT]  
 > EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+### Default settings
+
+Protocol|Aircraft type
+---|---
+FANET|Paraglider
 
 If you are an application developer and you think about to add the **Card** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
