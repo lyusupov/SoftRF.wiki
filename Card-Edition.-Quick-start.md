@@ -1,5 +1,6 @@
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#installation)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#bluetooth-le)
+* [Restore Meshtastic](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#restore-meshtastic)
 
 ## Installation
 
@@ -124,3 +125,9 @@
 
 <br>
 <br>
+
+
+## Restore Meshtastic
+
+Follow [these instructions](https://wiki.seeedstudio.com/sensecap_t1000_e/#device-bricked) on the Seeed Studio wiki to bring Meshtastic firmware back.<br>
+Install the bootloader first, then install the Meshtastic.
