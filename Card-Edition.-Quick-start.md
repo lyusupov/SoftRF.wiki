@@ -34,7 +34,7 @@
 <br>
 
 > [!IMPORTANT]  
-> This step is required because Meshtastic for T1000-E uses **SoftDevice 7.3.0** while SoftRF uses **SoftDevice 6.1.1** across all the nRF52 devices being supported.
+> This step is required because Meshtastic for T1000-E uses **SoftDevice 7.3.0** while SoftRF uses **SoftDevice 6.1.1** across all the nRF52 devices being supported
 
 7. Inspect that the update gives positive effect necessary:
 
@@ -50,10 +50,13 @@
 <br>
 <br>
 
-9. Turn on power of your SoftRF unit by the button press and release. Wait until 4 tones beep.
+9. Turn on power of your SoftRF unit by the button press and release. Wait until 4 tones beep ;
 
 <br>
 
+10. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card**:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-6.jpg)
 
 <br>
 
