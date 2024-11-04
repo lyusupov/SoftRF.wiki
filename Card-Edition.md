@@ -108,7 +108,7 @@ SoC|Nordic nRF52840|Nordic nRF52840
 QSPI flash memory|2 MB|
 sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 sub-1GHz antenna|external SMA|internal
-Battery|Li-Ion 800 mAh|Li-Ion 700 mAh
+Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
 GNSS|AT6558|AG3335
 Display|1.54" e-Paper with backlight|
 USB|2.0 device|2.0 device
