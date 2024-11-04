@@ -137,7 +137,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Card** device.<br>
 
 ## Settings
 
