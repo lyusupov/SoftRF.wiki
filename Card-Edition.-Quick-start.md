@@ -1,7 +1,7 @@
-* [General operations](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#general-operations)
+* [Installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#installation)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#bluetooth-le)
 
-## General operations
+## Installation
 
 1. Connect the USB cable to your PC, press and hold the device button, then **quickly** connect the charging cable twice, the green LED will be solid, and a virtual disk with **T1000-E** volume name should appear in your "File manager" afterwards ;
 
