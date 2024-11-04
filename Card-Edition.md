@@ -2,6 +2,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#compatibility-1)
 * [Certificates](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)
+* [Card vs Badge](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#card-vs-badge)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#required)
@@ -90,6 +91,34 @@ No "bells and whistles" so far.
 It means that this device is approved by corresponding agencies for:
 - land use and
 - with genuine factory firmware.
+
+## Card vs Badge
+
+This is a picture of [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) and **Card** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-7.jpg)
+
+<br>
+
+Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2021|2024
+Manufacturer|LilyGO|Seeed Studio
+SoC|Nordic nRF52840|Nordic nRF52840
+QSPI flash memory|2 MB|
+sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz antenna|external SMA|internal
+Battery|Li-Ion 800 mAh|Li-Ion 700 mAh
+GNSS|AT6558|AG3335
+Display|1.54" e-Paper with backlight|
+USB|2.0 device|2.0 device
+LED|red, green, blue|green
+Buttons|2 pcs.|1 pc.
+Buzzer||1 pc.
+Sensors|touch<br>air pressure Bosch BME280<br>_optional_ TDK MPU-9250 IMU|QMA6100P accelerometer<br>light<br>temperature
+Expansion|[power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)|
+
+<br>
 
 ## Disclaimer
 
