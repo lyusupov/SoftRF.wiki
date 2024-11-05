@@ -9,14 +9,15 @@ Hardware
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
 * [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Ham](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Ham](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition)
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Duo](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#duo-concept) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
-* [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Cozy](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)
 * [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
 * [Lego](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
 * [Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)
@@ -27,7 +28,7 @@ Hardware
 
 **SkyView**
 * [EZ](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [Pico](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Pico](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
 * [Pi](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pi)
 
 **Flight Recorder**
