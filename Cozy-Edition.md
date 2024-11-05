@@ -100,7 +100,7 @@ SoftRF firmware for Cozy Edition is distributed in the hope that it will be usef
 In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
 - sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
 - they may arbitrary change schematics and electronic components from one batch to the next one ;
-- they may terminate manufacturing of a board just few month after initial production.
+- they may terminate manufacturing of a board just few months after initial production.
 
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with Heltec T114 Tracker development kit. Ask for support from seller or manufacturer ;
