@@ -69,7 +69,7 @@ This is a picture of [**Midi**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edi
 <br>
 
 
-Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Cozy
+Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Cozy&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
 First appearance|2023|2024
 SoC|Espressif ESP32-S3|Nordic nRF52840
@@ -87,6 +87,11 @@ Air pressure sensor|external BMP280|external BMP280
 ## Use cases
 
 Same that the SoftRF [**Midi Edition**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#use-cases) has.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Cozy-3.jpg)
+
+<br>
+<br>
 
 ## Disclaimer
 
@@ -110,8 +115,8 @@ If you have issues with bringing up your new Heltec T114 Tracker or just not hap
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Heltec<br>T114 Tracker&nbsp;V2&nbsp;<sup>2</sup>&nbsp;<sup>3</sup>|1|![](https://heltec.org/wp-content/uploads/2024/08/9-1.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkKXOFn)&nbsp;[2](https://www.aliexpress.com/item/3256805572571108.html)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>[Heltec Store](https://heltec.org/project/mesh-node-t114/)
-
+1|Heltec<br>T114 Tracker&nbsp;V2&nbsp;<sup>2</sup>&nbsp;<sup>3</sup>|1|![](https://heltec.org/wp-content/uploads/2024/08/9-1.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DlhS1Fb)&nbsp;[2](https://www.aliexpress.com/item/1005007606217987.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DCX886V)<br>[Heltec Store](https://heltec.org/project/mesh-node-t114/)
+2|GNSS module for T114|1|![](https://heltec.org/wp-content/uploads/2024/08/nrf6.png)|same as above
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
@@ -123,11 +128,12 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-2|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
-3|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-4|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
-5|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
-6|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+3|Enclosure|1|![](https://heltec.org/wp-content/uploads/2024/08/nrf5.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DlhS1Fb)&nbsp;[2](https://www.aliexpress.com/item/1005007606217987.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DCX886V)<br>[Heltec Store](https://heltec.org/project/mesh-node-t114/)
+4|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+5|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+6|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+7|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
+8|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
@@ -139,8 +145,8 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-7|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
-8|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+9|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+10|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 
 <br>
 
@@ -152,7 +158,19 @@ TBD
 
 ## Settings
 
-Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Cozy** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
+
+<br>
 
 ## Buttons
 
