@@ -174,8 +174,6 @@ If you are an application developer and you think about to add the **Cozy** conf
 
 ## Buttons
 
-### USER button function
-
 When unit is **Off**:<br>
 - press and release USER button to turn the unit **On**.
 
