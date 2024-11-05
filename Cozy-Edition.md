@@ -1,0 +1,217 @@
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Cozy-1.jpg)
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#compatibility-1)
+* [Cozy vs Midi](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#cozy-vs-midi)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#use-cases)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#buttons)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#enclosure)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#battery-life)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#optional-equipment)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#additional-information-on-wireless-tracker-board) 
+
+<br>
+
+**Cozy Edition** is a successor of SoftRF [**Midi Edition**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Cozy** is based upon third-party's hardware - [**Heltec Mesh Node T114**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
+
+<img src="https://docs.heltec.org/en/node/nrf/_images/012.png" width="800">
+
+
+**Mesh Node T114** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **T114 Tracker** is an example of cutting edge technology. It contains:
+* Nordic nRF52840 SoC ;
+* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* (optional) Quectel L76K GNSS receiver;
+* 1.14" 240x135 SPI TFT display
+
+## Compatibility <sup>1</sup>
+
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+## Cozy vs Midi
+
+This is a picture of [**Midi**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) and **Cozy** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Cozy-2.jpg)
+
+<br>
+
+
+Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Cozy
+---|---|---
+First appearance|2023|2024
+SoC|Espressif ESP32-S3|Nordic nRF52840
+Flash memory|8 MB|1MB MCU + 2 MB QSPI
+SRAM|512 KB|256 KB
+Wi-Fi|802.11 b/g/n|
+Bluetooth|5 LE|5.3 LE
+sub-1GHz radio|SX1262|SX1262
+Battery|ext. Li-Ion|ext. Li-Ion
+GNSS|built-in UC6580|ext. AT6558
+Display|built-in 0.96" TFT|built-in 1.14" TFT
+USB|2.0 FS<br>Device/Host|2.0 FS<br>Device
+Air pressure sensor|external BMP280|external BMP280
+
+## Use cases
+
+Same that the SoftRF [**Midi Edition**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#use-cases) has.
+
+## Disclaimer
+
+SoftRF firmware for Cozy Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+- sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+- they may arbitrary change schematics and electronic components from one batch to the next one ;
+- they may terminate manufacturing of a board just few month after initial production.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with Heltec T114 Tracker development kit. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of Heltec T114 Tracker in the firmware at any time.
+
+For the time being ( November '24 ) there were **no** critical hardware issues reported for current version (V2) of the T114 tracker. However things my change over the time...<br>
+If you have issues with bringing up your new Heltec T114 Tracker or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Heltec<br>T114 Tracker&nbsp;V2&nbsp;<sup>2</sup>&nbsp;<sup>3</sup>|1|![](https://heltec.org/wp-content/uploads/2024/08/9-1.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_DkKXOFn)&nbsp;[2](https://www.aliexpress.com/item/3256805572571108.html)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>[Heltec Store](https://heltec.org/project/mesh-node-t114/)
+
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<sup>3</sup> - **SoftRF** firmware is designed to work with versions **V1.0** and **V2.0** of the Heltec T114 Tracker. Other versions may or may not work.<br>
+<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+2|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+3|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+4|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+5|602248 560mAh Li-Po battery with JST 1.25mm 2pin connector|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/JST125-602248.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AcmEAN)<br>
+6|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+7|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+8|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+
+<br>
+
+## Quick start
+
+TBD
+
+<!-- Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition.-Quick-start) to start operating with your delivered **Cozy Edition** board. -->
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+## Buttons
+
+### USER button function
+
+When unit is **Off**:<br>
+- press and release USER button to turn the unit **On**.
+
+When unit is **On**:<br>
+
+Button(s)|Function
+---|---
+USER|press and keep holding USER button for 2-3 seconds to turn the unit **Off**<br><br><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Cozy-4.jpg" width="300">
+RESET (once)| reboot the device
+RESET (twice)|enter into bootloader mode
+
+<br>
+
+## Enclosure
+
+This Heltec T114 enclosure is available as an option while placing an order:
+
+<img src="https://heltec.org/wp-content/uploads/2024/08/nrf5.png" width="600">
+
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current (mA)
+---|--- 
+Active|<p align="center">TBD</p>
+Sleep|<p align="center">TBD</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
+
+When battery charge level is getting low - the white LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on TFT display for a few seconds then the device will enter into low power (`deep sleep`) mode.
+<!--<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/midi-8.jpg" width="400">-->
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Cozy Edition**.
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
+
+## Additional information on T114 Tracker board
+
+1. [Heltec product info](https://docs.heltec.org/en/node/nrf/mesh_node_t114/index.html)
+2. Schematics: [V1.0](https://resource.heltec.cn/download/Mesh_Node_T114/schematic_diagram.pdf)&nbsp; , &nbsp;[V2.0](https://resource.heltec.cn/download/Mesh_Node_T114/MeshNode-T114_V2.0_SCH(2).pdf)&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<br>
