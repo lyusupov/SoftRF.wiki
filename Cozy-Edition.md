@@ -14,7 +14,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#optional-equipment)
-* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#additional-information-on-wireless-tracker-board) 
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#additional-information-on-t114-tracker-board) 
 
 <br>
 
