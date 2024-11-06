@@ -209,6 +209,34 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 
 ## Optional equipment
 
+### Sensor wiring
+
+T114 Tracker|BMP280
+---|--- 
+GND|<p align="center">GND</p>
+3V3|<p align="center">VCC</p>
+0.16|<p align="center">SDA</p> 
+0.13|<p align="center">SCL</p> 
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
+
+<br>
+
+### Serial port
+
+There is an option to connect an external RS-232C device to UART pins of the Heltec T114 Tracker MCU.
+
+Function|Pin
+---|---
+**Tx**D|0.10
+**Rx**D|0.09
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 38400 bps, 8N1<br>
+
+<br>
+
 ### SkyView
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Cozy Edition**.
