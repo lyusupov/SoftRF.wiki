@@ -152,9 +152,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
-
-<!-- Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition.-Quick-start) to start operating with your delivered **Cozy Edition** board. -->
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition.-Quick-start) to start operating with your delivered **Cozy** device.<br>
 
 ## Settings
 
