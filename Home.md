@@ -56,6 +56,7 @@
     * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition.-GNSS-module)
     * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/Uni)
 * [Cozy Edition](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition.-Quick-start)
 * [Midi Edition](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition.-Quick-start)
 * [Mini Edition](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
