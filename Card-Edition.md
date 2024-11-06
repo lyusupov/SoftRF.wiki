@@ -38,7 +38,7 @@ The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](h
     * [Semtech LoRa Edge LR1110](https://www.semtech.com/products/wireless-rf/lora-edge/lr1110) Asset Management Platform
         * LoRa/(G)FSK Half-Duplex RF transceiver working in the 150 – 960MHz
         * 802.11b/g/n Wi-Fi ultra-low-power passive scanning
-    * Bluetooth 5.1 LE
+    * Bluetooth 5.x LE
     * Mediatek/Airoha AG3335 GNSS chip to provide high-precision positioning services
     * Antennas – Internal antennas for GNSS, LoRa, and WiFi/BLE
 * Sensors
