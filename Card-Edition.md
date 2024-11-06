@@ -120,6 +120,7 @@ Buttons|2 pcs.|1 pc.
 Buzzer||1 pc.
 Sensors|touch<br>air pressure Bosch BME280<br>_optional_ TDK MPU-9250 IMU|QMA6100P accelerometer<br>light<br>temperature
 Expansion|[power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)|
+Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)
 
 <br>
 
