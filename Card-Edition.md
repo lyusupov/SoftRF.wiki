@@ -122,7 +122,7 @@ Sensors|touch<br>air pressure Bosch BME280<br>_optional_ TDK MPU-9250 IMU|QMA610
 Expansion|[power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)|
 Water and dust<br>resistance||[IP65](https://en.wikipedia.org/wiki/IP_code)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)
-Weight (grams)|74|32
+Weight (g)|74|32
 
 <br>
 
