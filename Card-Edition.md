@@ -15,6 +15,9 @@
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bluetooth-le)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#battery-life)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#additional-information-on-t1000-e-tracker) 
+
+<br>
 
 **Card Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight credit card form factor.
 
@@ -294,3 +297,6 @@ A tool like that can help to realize when charging process is complete.
 
 <img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="300">
 
+## Additional information on T1000-E Tracker
+
+1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
