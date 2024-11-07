@@ -129,7 +129,7 @@
 
 <br>
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > Default radio [protocol setting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#default-settings) for the **Card Edition** is **FANET**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
 
 <br>
