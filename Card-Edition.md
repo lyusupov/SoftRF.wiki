@@ -303,3 +303,4 @@ A tool like that can help to realize when charging process is complete.
 ## Additional information on T1000-E Tracker
 
 1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
+2. [Meshtastic T1000-E Wiki](https://meshtastic.org/docs/hardware/devices/seeed-studio/sensecap/card-tracker/)
