@@ -55,7 +55,12 @@
 
 <br>
 
-10. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card**:
+10. Move your **Card** into an area of good GPS/GLONASS reception and wait until it will pick satellites up.<br>
+    The device will start to transmit as soon as it gets a GNSS fix ;
+
+<br>
+
+11. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card**:
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-6.jpg)
 
