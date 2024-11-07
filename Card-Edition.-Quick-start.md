@@ -55,8 +55,7 @@
 
 <br>
 
-10. Move your **Card** into an area of good GPS/GLONASS reception and wait few minutes until it will pick satellites up.<br>
-    The device will start to transmit as soon as it gets a GNSS fix ;
+10. Move your **Card** into an area of good GPS/GLONASS reception and wait few minutes until it will pick satellites up. The device will start to transmit as soon as it gets a GNSS fix ;
 
 <br>
 
