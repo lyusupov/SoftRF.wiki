@@ -213,10 +213,10 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 
 T114 Tracker|BMP280
 ---|--- 
-GND|<p align="center">GND</p>
 3V3|<p align="center">VCC</p>
-0.16|<p align="center">SDA</p> 
+GND|<p align="center">GND</p>
 0.13|<p align="center">SCL</p> 
+0.16|<p align="center">SDA</p> 
 
 > [!WARNING]  
 > Reported pressure altitude value may deviate from true value at any time.
