@@ -120,7 +120,7 @@
 <br>
 <br>
 
-7. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(another **SoftRF** unit or **OGN Tracker**)</sup> is around - you should see it on this screen:
+7. Swipe three times to the left to reach **Radar View**. When any other traffic <sup>(another **SoftRF** unit or **Skytraxx**)</sup> is around - you should see it on this screen:
 
 <br>
 <br>
@@ -128,6 +128,10 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
 
 <br>
+
+> [!NOTE]  
+> Default radio [protocol setting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#default-settings) for the **Card Edition** is **FANET**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
+
 <br>
 
 
