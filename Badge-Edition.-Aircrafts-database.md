@@ -41,6 +41,11 @@ Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configurati
 
 <br>
 
+> [!IMPORTANT]  
+> The third-party [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) version 1.2 is out of sync with [SoftRF settings API](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h). It makes an unwanted reset of aircraft database selector into "OFF" state while in use with SoftRF **Badge** firmware version 1.5 or higher.<br>See [this issue report](https://github.com/lyusupov/SoftRF/issues/175#issuecomment-2463867037) for details.<br>Use [SoftRF online UI tool](http://soaringweather.no-ip.info/SoftRF/ui.html) instead to select a proper aircraft database setting.
+
+<br>
+
 When an air traffic _(if registered in the OGN DDB already)_ is received by your **Badge** - the device will show some additional traffic info on the _['Text Screen'](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)_:<br>
 
 <br>
