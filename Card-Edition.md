@@ -113,16 +113,17 @@ sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupo
 sub-1GHz antenna|external SMA|internal
 Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
 GNSS|HZM AT6558|Airoha AG3335
-Display|1.54" e-Paper with backlight|
+Display|1.54" e-Paper with backlight&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 USB|2.0 device|2.0 device
 LED|red, green, blue|green
 Buttons|2 pcs.|1 pc.
 Buzzer||1 pc.
-Sensors|touch<br>air pressure Bosch BME280<br>_optional_ TDK MPU-9250 IMU|QMA6100P accelerometer<br>light<br>temperature
-Expansion|[power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)|
+Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU|QMA6100P accelerometer<br>light<br>temperature
+Expansion|[power and GPIO adapter&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module)|
 Water and dust<br>resistance||[IP65](https://en.wikipedia.org/wiki/IP_code)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)
-Weight (g)|74|32
+Weight (g)|74|32&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Thickness (mm)|24.3|6.5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
