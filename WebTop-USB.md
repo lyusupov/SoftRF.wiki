@@ -16,7 +16,9 @@
 * [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) , <!-- * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) , -->
 * [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ,
 * [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ,
-* [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) .
+* [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) ,
+* [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) , ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [**Cozy**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) . ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 The **WebTop USB** provides a Web interface and data transport to:
 * monitor status of connected SoftRF device , and
