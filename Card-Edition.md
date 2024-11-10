@@ -322,6 +322,12 @@ Recommended connection method is Bluetooth LE.
 
 <br>
 
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg" width="500"><br>
+
+<br>
+
 ## Additional information on T1000-E Tracker
 
 1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
