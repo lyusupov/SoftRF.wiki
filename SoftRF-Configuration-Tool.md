@@ -96,7 +96,7 @@ A copy of the APK file is [shared over **Google Drive**](https://drive.google.co
 
 ## Known issues
 
-1. The tool has an issue with setting of a specific aircraft type that has numeric Id more than (decimal) 9, such as:
+1. The tool has an issue with setting of a specific aircraft type that has numeric Id greater than (decimal) 9, such as:
     * Balloon
     * UAV
     * Static
