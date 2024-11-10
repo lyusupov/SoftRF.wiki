@@ -17,6 +17,8 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#battery-life)
     * [Charging](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#skyview)
+    * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#webtop)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#additional-information-on-t1000-e-tracker) 
 
 <br>
