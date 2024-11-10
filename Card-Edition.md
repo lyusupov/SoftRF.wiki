@@ -15,6 +15,8 @@
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bluetooth-le)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#battery-life)
+    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#charging)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#additional-information-on-t1000-e-tracker) 
 
 <br>
@@ -300,6 +302,25 @@ Use a Bluetooth LE app to monitor charging progress / battery voltage.
 A tool like that can help to realize when charging process is complete.
 
 <img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="300">
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Card Edition**.<br>
+Recommended connection method is Bluetooth LE.
+
+<br>
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
 
 ## Additional information on T1000-E Tracker
 
