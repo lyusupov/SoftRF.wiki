@@ -251,6 +251,12 @@ Function|Pin
 
 <br>
 
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg" width="500"><br>
+
+<br>
+
 ## Additional information on T114 Tracker board
 
 1. [Heltec product info](https://docs.heltec.org/en/node/nrf/mesh_node_t114/index.html)
