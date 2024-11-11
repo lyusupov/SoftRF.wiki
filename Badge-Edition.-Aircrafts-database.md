@@ -42,7 +42,7 @@ Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configurati
 <br>
 
 > [!IMPORTANT]  
-> The third-party [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) version 1.2 is currently out of sync with [SoftRF settings API](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h). It makes an unwanted reset of aircraft database selector into "OFF" state while in use with SoftRF **Badge** firmware version 1.5 or higher.<br>See [this issue report](https://github.com/lyusupov/SoftRF/issues/175#issuecomment-2463867037) for details.<br>Use [**SoftRF online UI tool**](http://soaringweather.no-ip.info/SoftRF/ui.html) together with [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select a proper aircraft database setting.
+> The third-party [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) version 1.2 is [**known to have an issue**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#known-issues) with improper aircraft database selection.<br>Use [**SoftRF online UI tool**](http://soaringweather.no-ip.info/SoftRF/ui.html) together with [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select a proper aircraft database setting.
 
 <br>
 
