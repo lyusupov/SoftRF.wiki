@@ -119,7 +119,7 @@ Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
 GNSS|HZM AT6558|Airoha AG3335
 Display|1.54" e-Paper with backlight&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 USB|2.0 device|2.0 device
-LED|red, green, blue|green
+LED|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|green
 Buttons|2 pcs.|1 pc.
 Buzzer||1 pc.
 Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU|QMA6100P accelerometer<br>light<br>temperature
