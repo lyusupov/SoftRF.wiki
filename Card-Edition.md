@@ -114,7 +114,7 @@ Manufacturer|LilyGO|Seeed Studio
 SoC|Nordic nRF52840|Nordic nRF52840
 QSPI flash memory|2 MB|
 sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-sub-1GHz antenna|external SMA|internal
+sub-1GHz antenna|external, SMA|internal, PCB
 Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
 GNSS|HZM AT6558|Airoha AG3335
 Display|1.54" e-Paper with backlight&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
