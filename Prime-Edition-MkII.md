@@ -91,7 +91,11 @@ In this case, follow [these instructions](https://github.com/lyusupov/SoftRF/tre
 
 Effective from July 26th of year 2022 the **TTGO T-Beam V1.1** has the following certificate of compliance :
 
-* (US) FCC ID : [2ASYE-T-BEAM](https://fccid.io/2ASYE-T-BEAM)
+* (US) FCC ID : [**2ASYE-T-BEAM**](https://fccid.io/2ASYE-T-BEAM)
+
+and effective from July 1st of year 2022 the product has this certificate as well :
+
+* (EU) CE : [**RED**](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_V1.1_CE_RED.pdf?v=1691477907)
 
 ## Disclaimer
 
