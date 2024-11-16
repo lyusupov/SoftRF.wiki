@@ -1,6 +1,7 @@
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-4.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#compatibility-1)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#certificates) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Supreme vs Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#supreme-vs-classic)
 * [Air pressure option](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#air-pressure-option)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#disclaimer)
@@ -54,7 +55,15 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
-<br>
+## Certificates
+
+Effective from August 20 of year 2024 the **LilyGO T-Beam Supreme** has the following certificate of compliance :
+
+* (US) FCC ID : [**2ASYE-T-BEAM-S3**](https://fccid.io/2ASYE-T-BEAM-S3)
+
+and effective from August 21 of year 2024 the product has these certificates as well :
+
+* (EU) CE : [**EMC**](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/CE-EMC__compressed.pdf?v=1725589418) , [**RED**](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/CE-RF__compressed.pdf?v=1725589418)
 
 ## Supreme vs Classic
 
