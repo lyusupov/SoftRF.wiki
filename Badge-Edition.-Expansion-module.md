@@ -15,13 +15,25 @@ Certain pads of the cable have direct match to pinout of most I2C sensors on the
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-47.jpg)
 
+Either MPU-9250 or _more recent_ ICM-20948 IMU sensor can be purchased separately.<br>
+This is a picture of LilyGO ICM-20948 sensor board applicable for the **Expansion module**.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/ticm-1.jpg" width="600">
+
+<br>
+<br>
+
 When a sensor is connected properly - it gets detected at boot time. 
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-49.jpg)
 
 <br>
 
-**ATTENTION**: the basic IMU support is a part of [**Release 1.2** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.2) update.
+> [!NOTE]
+> Basic (MPU-9250) IMU support is a part of [**Release 1.2** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.2) update.<br>
+> ICM-20948 sensor is supported since SoftRF firmware [**Release 1.6**](https://github.com/lyusupov/SoftRF/releases/tag/1.6)
 
 <br>
 
@@ -64,3 +76,4 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|LilyGO&#174;<br>T-Echo&nbsp; Expansion module|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/gpio_module.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AXinRH)
 2|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+3|LilyGO&#174;<br>ICM-20948<br>IMU sensor|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ICM-20948_3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DCYxwEh)
