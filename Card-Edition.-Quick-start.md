@@ -23,9 +23,13 @@
 > [!IMPORTANT]  
 > This step is required to remove some data left from Meshtastic in the T1000-E device flash memory . SoftRF Bluetooth LE feature may fail to operate properly if this step is not done
 
-4. Download **t1000_e_bootloader-0.9.2_s140_6.1.1.zip** file from [this location](https://github.com/lyusupov/Adafruit_nRF52_Bootloader/releases/tag/0.9.2) ;
+4. Download **t1000_e_bootloader-0.9.2_s140_6.1.1.zip** file from [**this location**](https://github.com/lyusupov/Adafruit_nRF52_Bootloader/releases/tag/0.9.2) ;
 
-5. Download **adafruit-nrfutil** file from [this location](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases) and extract the ZIP ;
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-8.jpg" width="800">
+
+<br>
+
+5. Download **adafruit-nrfutil** file from [**this location**](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases) and extract the ZIP ;
 
 6. Update the bootloader. Use this picture as a reference:
 
