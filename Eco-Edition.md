@@ -153,7 +153,8 @@ IO 9|<p align="center">SCL</p>
 
 ## Firmware
 
-Users of **Eco Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+Users of **Eco Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.<br>
+Use `Minimal SPIFFS` partition scheme and enable `USB CDC On Boot` option.
 
 ## Settings
 
