@@ -332,6 +332,22 @@ Recommended connection method is Bluetooth LE.
 
 <br>
 
+## 3D Accessories
+
+[**Dock**](https://www.printables.com/model/1022239-seeed-sensecap-t1000-dock)
+
+<img src="https://media.printables.com/media/prints/1022239/images/7762626_19f091bd-6262-4e13-8153-4bc9e78278cb_6d1be72d-d107-4435-bb4f-92d4a1c183b4/thumbs/inside/1600x1200/jpg/107-img_1071.webp" width="400"><br>
+
+[**Frame**](https://www.printables.com/model/1069177-seeed-studio-sensecap-t1000-e-caseframeholder)
+
+<img src="https://media.printables.com/media/prints/1069177/images/8090302_1101bc2e-ac13-4d12-83ac-f5b691d1e70f_da571c39-673b-4f28-8851-255492afb4ba/thumbs/inside/1600x1200/jpg/p_20241111_124313.webp" width="400"><br>
+
+[**Holster**](https://www.printables.com/model/1070854-holster-for-seeed-studio-t1000-e-meshtastic-tracke)
+
+<img src="https://media.printables.com/media/prints/1070854/images/8102520_36e1eb5f-c692-4ce8-817c-b074fe51f542_5787b8db-163a-4535-a59f-abc128feba6d/thumbs/inside/1600x1200/jpg/img_5162.webp" width="400">
+
+<br>
+
 ## Additional information on T1000-E Tracker
 
 1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
