@@ -7,6 +7,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#optional)
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#wiring)
+* [Firmware](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#buttons)
 
@@ -149,6 +150,10 @@ IO 9|<p align="center">SCL</p>
 > Reported pressure altitude value may deviate from true value at any time.
 
 <br>
+
+## Firmware
+
+Users of **Eco Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 
 ## Settings
 
