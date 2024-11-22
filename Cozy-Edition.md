@@ -75,7 +75,7 @@ Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Cozy&nbsp;!
 ---|---|---
 First appearance|2023|2024
 SoC|Espressif ESP32-S3|Nordic nRF52840
-Flash memory|8 MB|1MB MCU + 2 MB QSPI
+Flash memory|8 MB|1 MB
 SRAM|512 KB|256 KB
 Wi-Fi|802.11 b/g/n|
 Bluetooth|5 LE|5.3 LE
