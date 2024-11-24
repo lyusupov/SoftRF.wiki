@@ -24,7 +24,7 @@ Word **Eco** in the name of this SoftRF Edition stands for
 It is based on a small module that aims for a money saving at purchase time and applying less harm on the ecology when the device will be disposed at the end of it's life cycle.
 
 > [!IMPORTANT]
-> **Purpose of this SoftRF Edition is NOT for new users!**<br> Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Prime Mk III](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to start with.
+> **Purpose of this SoftRF Edition is NOT for new users!**<br> Either [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition), [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII), [Prime Mk III](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII), [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) or [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) Editions are recommended for a new user to begin with.
 
 **Eco Edition** is for those of **current** SoftRF users who are already familiar with other devices and ready to spend own time and efforts to evaluate if the LilyGO&#174; T-Lora C6 module works appropriately for his or her needs.<br>
 <br>
