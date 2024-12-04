@@ -18,7 +18,7 @@
 7) [Uni](https://github.com/lyusupov/SoftRF/wiki/Uni-Edition)
 8) [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 9) [Mini](https://github.com/lyusupov/SoftRF/wiki/Mini-Edition)
-10) Cozy
+10) [Cozy](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 This application has been solely developed by an independent author [Dmitry Dudkin](https://github.com/dmitrydudkin) as a part of this [Feature Request](https://github.com/lyusupov/SoftRF/issues/101).<br>
 
