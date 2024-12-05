@@ -41,28 +41,27 @@
 <sup>7</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
 <!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
-**ATTENTION:**
-
-1) **FANET** protocol frequency and bandwidth
-
-Region|MHz|BW (KHz)
----|---|---
-Europe , Russia , India|868.2|250
-US/CA , Australia , South Korea , Israel|920.8|500
-
-2) the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
-
-Region|VHF (MHz)|UHF (MHz)
----|---|---
-Europe|144.8|432.5
-Australia|145.175|439.1
-New Zealand|144.575|432.575
-US|144.39|445.925
-China|144.64|
-South Korea|144.62|
-
-&nbsp;&nbsp;&nbsp;&nbsp; VHF band is the SoftRF firmware default setting for T-TWR Plus **V2.0** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; UHF band can be assigned through [**settings.json**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings) file only.
+> [!IMPORTANT]  
+> 1) **FANET** protocol frequency and bandwidth
+>
+> Region|MHz|BW (KHz)
+> ---|---|---
+> Europe , Russia , India|868.2|250
+> US/CA , Australia , South Korea , Israel|920.8|500
+>
+> 2) the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
+>
+> Region|VHF (MHz)|UHF (MHz)
+> ---|---|---
+> Europe|144.8|432.5
+> Australia|145.175|439.1
+> New Zealand|144.575|432.575
+> US|144.39|445.925
+> China|144.64|
+> South Korea|144.62|
+>
+> &nbsp;&nbsp;&nbsp;&nbsp; VHF band is the SoftRF firmware default setting for T-TWR Plus **V2.0** ;<br>
+> &nbsp;&nbsp;&nbsp;&nbsp; UHF band can be assigned through [**settings.json**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings) file only.
 
 ### Aircraft type
 
@@ -205,7 +204,9 @@ It is applicable for certain hardware platforms only:
 
 Access to the hexadecimal key on the ESP32-XX is provided through WebUI. For other platforms one should use [NMEA command line method](http://soaringweather.no-ip.info/SoftRF/security.html).
 
-**ATTENTION**: Use of **wrong key will make your device ignored** by both air traffic and OGN ground stations. If you are uncertain - leave the key value to stay 00000000000000000000000000000000 _(i.e. no encryption)_ all the time.
+> [!WARNING]
+> Use of **wrong key will make your device ignored** by both air traffic and OGN ground stations.<br>
+> If you are uncertain - leave the key value to stay 00000000000000000000000000000000 _(i.e. no encryption)_ all the time.
 
 <sup>21</sup> - this setting is applicable for OGNTP radio protocol only ;<br>
 
