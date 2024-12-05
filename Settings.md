@@ -46,8 +46,11 @@
 >
 > Region|MHz|BW (KHz)
 > ---|---|---
-> Europe , Russia , India|868.2|250
-> US/CA , Australia , South Korea , Israel|920.8|500
+> Europe , Russia , New Zealand|868.2|250
+> US/CA , Australia|920.8|500
+> India|866.2|250
+> Israel|918.5|125
+> South Korea|923.2|125
 >
 > 2) the [**Ham Edition**](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) uses different ([APRS](https://en.wikipedia.org/wiki/Automatic_Packet_Reporting_System)) frequency per region assignment:
 >
