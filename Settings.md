@@ -65,7 +65,7 @@ Code|Region|M-Band<br>MHz|O-Band<br>MHz
 <!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
 
 > [!IMPORTANT]  
-> 1) **FANET** protocol frequency and bandwidth
+> 1) [**FANET** protocol frequency and bandwidth](https://github.com/3s1d/fanet-stm32/blob/master/Src/fanet/radio/protocol.txt#L23)
 >
 > Region|MHz|BW (KHz)
 > ---|---|---
