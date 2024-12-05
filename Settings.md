@@ -23,20 +23,43 @@
 <sup>5</sup> - **1090ES** protocol selection is applicable for SDR ( [ES Edition](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ) radio only ;<br>
 <sup>6</sup> - **APRS** protocol selection is applicable for SA868 ( [Ham Edition](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition) ) radio only.
 
+Protocol|sub-1GHz Band
+---|--
+Legacy|M
+OGNTP|M
+FANET|M
+ADS-L|M<!--or O-->
+P3I|O
+APRS|VHF or UHF
+PRoL|UHF
+
+<br>
 
 ### Region <sup>7</sup>
 
 <!--&nbsp;&nbsp;&nbsp;&nbsp; **AUTO** <sup>8</sup> - Auto-select regional RF ISM band settings based on your current GNSS location ;<br>-->
-&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom). Applicable for: **Legacy**, **OGNTP**, **FANET**, **ADS-L** _(868.2 MHz band)_ and **P3I** _(869.525 MHz band)_;<br>
+<!--&nbsp;&nbsp;&nbsp;&nbsp; **EU** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Europe (and United Kingdom). Applicable for: **Legacy**, **OGNTP**, **FANET**, **ADS-L** _(868.2 MHz band)_ and **P3I** _(869.525 MHz band)_;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **RU** &nbsp;&nbsp;&nbsp;&nbsp; - Russia, 868.8 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **CN** &nbsp;&nbsp;&nbsp;&nbsp; - China, 470 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **US/CA** - USA and Canada, 915 MHz band ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br><!--
-&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **P3I** radio protocol only ;<br>
--->&nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **NZ** &nbsp;&nbsp;&nbsp;&nbsp; - New Zealand, 869.25 MHz band ;<br>-->
+<!--&nbsp;&nbsp;&nbsp;&nbsp; **UK** &nbsp;&nbsp;&nbsp;&nbsp; - United Kingdom (and Europe), 869.52 MHz band. Applicable for: **P3I** radio protocol only ;<br>-->
+<!--&nbsp;&nbsp;&nbsp;&nbsp; **AU** &nbsp;&nbsp;&nbsp;&nbsp; - Australia, 921 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **IN** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - India, 866 MHz band ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **KR** &nbsp;&nbsp;&nbsp;&nbsp; - South Korea, 920.9 MHz band ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **IL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Israel, 916.2 MHz band.<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **IL** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - Israel, 916.2 MHz band.<br>-->
+
+Code|Region|M-Band<br>MHz|O-Band<br>MHz
+---|---|---|--
+**EU**|Europe (and United Kingdom)|868.2|869.525
+**RU**|Russia|868.8|N/A
+**CN**|China|470|N/A
+**US/CA**|USA and Canada|915|N/A
+**NZ**|New Zealand|869.25|N/A
+**AU**|Australia|921|N/A
+**IN**|India|866|N/A
+**KR**|South Korea|920.9|N/A
+**IL**|Israel|916.2|N/A
 
 <sup>7</sup> - the region selection is applicable for ISM band radio protocols only. For North America ADS-B UAT (978 MHz) and worldwide ADS-B 1090ES (1090 MHz) ones - your are safe to leave the region value intact ;<br>
 <!--<sup>8</sup> - it is **not recommended** to use AUTO region setting right now. It may not work as expected.-->
