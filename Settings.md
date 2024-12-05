@@ -70,12 +70,14 @@ Your aircraft type.
 &nbsp;&nbsp;&nbsp;&nbsp; **Glider** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Towplane** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Powered** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Jet** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Helicopter** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **UAV** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Hangglider** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Paraglider**<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Balloon**<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **Static**<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Paraglider** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Parachute** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Balloon** <br>
+&nbsp;&nbsp;&nbsp;&nbsp; **Static** <br>
 
 ### Alarm trigger
 
