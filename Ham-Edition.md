@@ -12,7 +12,6 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#required)
-    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition#settings)
@@ -126,14 +125,10 @@ If you have issues with bringing up your new T-TWR Plus or just not happy with t
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|LilyGO&#174;<br>T-TWR Plus<br>V2.x&nbsp;<sup>2</sup>|1|![](https://ae04.alicdn.com/kf/S0ae308c50b514628a164761906b0ab2cr.jpg)|**V2.1**:![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)<br>[AliExpress](https://s.click.aliexpress.com/e/_DFsx9Oj)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/t-twr-rev2-1)<br><br>**V2.0**:<br>[AliExpress 1](https://s.click.aliexpress.com/e/_DkHkWnD)&nbsp;[2](https://aliexpress.ru/item/1005005734253889.html)<br>[Banggood](https://www.banggood.com/custlink/mDGP9CmJos)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/t-twr-plus)<!--&nbsp;[2](https://s.click.aliexpress.com/e/_Dl9sUrF)&nbsp;[3](https://www.aliexpress.com/item/3256805511495839.html)<br>--><br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-T-TWR-Plus-ESP32-S3_1600812995773.html)
+2|Samsung 21700 Li-Ion battery&nbsp;<sup>3</sup>|1|![](https://ir.ozone.ru/s3/multimedia-s/wc800/6238871080.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DmpH2z5)&nbsp;[2](https://www.aliexpress.com/item/1005005852959379.html)&nbsp;[3](https://www.aliexpress.com/item/1005005853075057.html)
 
-<sup>2</sup> - **"Standard"** version of **T-TWR Plus** device is the only supported at this time. This version contains SA868 radio module with NiceRF factory default firmware.<br>
-
-### Recommended
-
-Number|Part|Qty|Picture|Source
----|---|---|---|---
-2|Samsung 21700 Li-Ion battery|1|![](https://ir.ozone.ru/s3/multimedia-s/wc800/6238871080.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DmpH2z5)&nbsp;[2](https://www.aliexpress.com/item/1005005852959379.html)&nbsp;[3](https://www.aliexpress.com/item/1005005853075057.html)
+<sup>2</sup> - **"Standard"** version of **T-TWR Plus** device is the only supported at this time. This version contains SA868 radio module with NiceRF factory default firmware ;<br>
+<sup>3</sup> - battery is a mandatory component for T-TWR Plus **V2.1** built-in SA868 radio module to operate properly.<br>
 
 <br>
 
@@ -313,11 +308,11 @@ Power LED|Status
 ---|---
 ON|Supply power is ON and good
 OFF|Supply power is OFF
-Flashing|Low battery voltage <sup>3</sup>
+Flashing|Low battery voltage <sup>4</sup>
 
 **GNSS LED** flashes when the device has proper satellites fix.<br>
 
-<sup>3</sup> - when battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
+<sup>4</sup> - when battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-29.jpg)
 
