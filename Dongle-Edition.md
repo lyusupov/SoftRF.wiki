@@ -265,7 +265,7 @@ Procedure of settings change is explained [here](https://github.com/lyusupov/Sof
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 > [!IMPORTANT]  
-> EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
 If you are an application developer and you think about to add the Dongle configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
