@@ -151,7 +151,7 @@ Procedure of settings change is [similar to that the **Dongle** has](https://git
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 > [!IMPORTANT]  
-> EASA **ADS-L** radio protocol selection is not applicable for current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
 ## Hardware dependencies
 
