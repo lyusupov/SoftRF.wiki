@@ -26,7 +26,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Cozy** is based upon third-party's hardware - [**Heltec Mesh Node T114**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
 
-<img src="https://docs.heltec.org/en/node/nrf/_images/012.png" width="800">
+<img src="https://docs.heltec.org/en/node/nrf/_images/017.png" width="800">
 
 
 **Mesh Node T114** is:
