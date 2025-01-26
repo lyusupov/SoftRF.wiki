@@ -117,7 +117,7 @@ sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupo
 sub-1GHz antenna|external, SMA|internal, PCB
 NFC antenna|internal, PCB|
 Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
-GNSS|HZM AT6558|Airoha AG3335
+GNSS receiver|HZM AT6558|Airoha AG3335
 Display|1.54" e-Paper with backlight&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 USB|2.0 device|2.0 device
 LED|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|green
