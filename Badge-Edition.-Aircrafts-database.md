@@ -19,7 +19,8 @@ It is indicated at device boot time by the following message:<br>
 
 4. Download most recent .CDB file that contains OGN Aircrafts Data from [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) ;
 
-**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
+> [!TIP]  
+> Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
 
 <!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
@@ -71,7 +72,8 @@ For more details, please, read [this section](https://github.com/lyusupov/SoftRF
 
 3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Badge** internal storage ;
 
-**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
+> [!TIP]  
+> Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
 
 <!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
