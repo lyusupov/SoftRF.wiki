@@ -23,6 +23,7 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#additional-information-on-t-beam-supreme-board) 
+* [Upgrade of sub-1GHz radio with most recent **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#upgrade-of-sub-1ghz-radio-with-most-recent-semtech-lr1121) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
 
@@ -413,3 +414,34 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
     * [LinuxGizmos](https://linuxgizmos.com/new-esp32-dev-kit-equipped-with-6-axis-imu-1-3-oled-and-flexible-wireless-connectivity/) 
     * [ELECTRONICS LAB](https://www.electronics-lab.com/lilygo-softrf-t-beamsupreme/)
 
+## Upgrade of sub-1GHz radio with most recent Semtech LR1121
+
+The upgrade is now possible by purchasing this new **LilyGO T-Beam LR1121 Core** board then installing it into the **Supreme** base by yourself.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-33.jpg" width="800">
+
+<br>
+<br>
+
+The Core is basically the same as before but contains a LilyGO branded HPDTeK HPD-16E _( LR1121 based )_ module instead.<br>
+This module is pin to pin compatible with previous HPDTeK HPD-16A _( SX1262 based )_ one.<br>
+
+A little bit closer look on the LR1121 Core board.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-34.jpg" width="800">
+
+<br>
+<br>
+
+The radio has been initialized by SoftRF firmware and is able to transmit and receive.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-36.jpg" width="600">
+
+<br>
+<br>
