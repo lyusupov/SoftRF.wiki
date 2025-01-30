@@ -405,13 +405,13 @@ This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/w
 
 ## Aircrafts database
 
-The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ): <sup>13</sup><br>
+The **Badge Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ): <!-- <sup>13</sup><br> -->
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
 
 For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
 
-<sup>13</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update.
+<!-- <sup>13</sup> - this feature is a part of [Stable **Release 1.0** firmware](https://github.com/lyusupov/SoftRF/releases/tag/1.0) update. -->
 
 <br>
 
