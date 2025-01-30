@@ -18,7 +18,8 @@ It is indicated at device boot time by the following message:<br>
 
 4. Download most recent .CDB file that contains OGN Aircrafts Data from [this location](http://soaringweather.no-ip.info/ADB/data/ogn.cdb) ;
 
-**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
+> [!IMPORTANT]  
+> Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
 
 <!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
@@ -44,7 +45,8 @@ It is indicated at device boot time by the following message:<br>
 
 3. Download the .CDB file and copy it into 'Aircrafts' folder of your **Prime Mk3** internal storage ;
 
-**ATTENTION**: Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
+> [!IMPORTANT]  
+> Make sure that the file you've downloaded has [valid size](http://soaringweather.no-ip.info/ADB/data/) and MD5 hash ('checksum').
 
 <!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
