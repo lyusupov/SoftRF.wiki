@@ -3,6 +3,7 @@
 * [PCB](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#pcb-manufacturing)
 * [BOM](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#bill-of-materials)
 * [Errata](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#errata)
+* [Upgrade with most recent **Semtech LR1121** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-most-recent-semtech-lr1121-radio) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 This module is designed to be pin-to-pin compatible with Nordic NRF905-based one.<br>
 Physical dimensions are very close.
@@ -76,7 +77,47 @@ Solder a wire as shown on this picture:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_1-errata.jpg)
 
+<br>
+<br>
 
+# Upgrade with most recent **Semtech LR1121** radio
+
+A user has now chance to build the **SoftRF LoRa** board with **Semtech LR1121** radio ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images//SoftRF-LoRa-upgrade-1.jpg" width="800">
+
+<br>
+<br>
+
+The upgrade is now possible by soldering this new **LilyGO T-LR1121** module _( also known as **HPDTeK HPD-16E** )_
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-35.jpg" width="800">
+
+<br>
+<br>
+
+The module is mostly pin compatible with HopeRF RFM95-868 one listed in the BoM above.<br>
+However, applying of two external wires is necessary.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/SoftRF-LoRa-upgrade-2.jpg" width="800">
+
+<br>
+<br>
+
+The radio has been initialized by SoftRF firmware and is able to transmit and receive.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-36.jpg" width="600">
+
+<br>
+<br>
 
 
 
