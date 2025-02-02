@@ -103,6 +103,16 @@ The upgrade is now possible by soldering this new **LilyGO T-LR1121** module _( 
 The module is mostly pin compatible with HopeRF RFM95-868 one listed in the BoM above.<br>
 However, applying of two external wires is necessary.
 
+Pin|header
+---|---
+&nbsp;|&nbsp;
+&nbsp;|&nbsp;
+&nbsp;|&nbsp;
+&nbsp;|&nbsp;
+&nbsp;|&nbsp;
+&nbsp;|DIO11
+BUSY|&nbsp;
+
 <br>
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/SoftRF-LoRa-upgrade-2.jpg" width="800">
