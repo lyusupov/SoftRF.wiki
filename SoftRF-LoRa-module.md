@@ -114,7 +114,8 @@ The radio has been initialized by SoftRF firmware and is able to transmit and re
 
 <br>
 
-<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-36.jpg" width="600">
+![](https://private-user-images.githubusercontent.com/5849637/382203567-9c72e6f2-9e44-4214-ab2a-4916c0973e22.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mzg0NzY1NjYsIm5iZiI6MTczODQ3NjI2NiwicGF0aCI6Ii81ODQ5NjM3LzM4MjIwMzU2Ny05YzcyZTZmMi05ZTQ0LTQyMTQtYWIyYS00OTE2YzA5NzNlMjIucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI1MDIwMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNTAyMDJUMDYwNDI2WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9OTEwYjFiNmNiYjJlYWJiZmIwN2M3Y2E4NzA4ZTNjOTI5NTk3MTAxZDdhOTJjYzE5Y2I5ZWMwYmZkZTAzNzM4OSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.KmzfKJ2UChafPlRdPA6fSeQ2S9m36PiiU2PKrTR4Ago)
+<!-- <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-36.jpg" width="600"> -->
 
 <br>
 <br>
