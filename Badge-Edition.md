@@ -28,6 +28,7 @@
 * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
+* [Upgrade of sub-1GHz radio with most recent **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#upgrade-of-sub-1ghz-radio-with-most-recent-semtech-lr1121) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -464,3 +465,40 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 
 <img src="https://m.media-amazon.com/images/I/71Vk+S0dkkL.jpg" width="800">
 
+<br>
+<br>
+<br>
+
+## Upgrade of sub-1GHz radio with most recent Semtech LR1121
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-55.jpg" width="600">
+
+<br>
+<br>
+
+The upgrade is possible by purchasing this LilyGO branded HPDTeK HPD-16E _( LR1121 based )_ module.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-35.jpg" width="800">
+
+<br>
+<br>
+
+The module is mostly pin compatible with previous HPDTeK HPD-16A _( SX1262 based )_ one.<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-57.jpg" width="800">
+
+<br>
+<br>
+<br>
+
+Here is a boot log of **Badge Edition** with new Semtech LR1121 radio been taken over it's USB console
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-56.jpg" width="800">
+
+<br>
