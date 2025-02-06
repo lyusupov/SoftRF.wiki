@@ -478,7 +478,10 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 <br>
 <br>
 
-The upgrade is possible by purchasing this LilyGO branded HPDTeK HPD-16E _( LR1121 based )_ module.
+The upgrade is possible by purchasing an HPDTeK HPD-16E _( LR1121 based )_ module.
+
+> [!TIP]
+> The modules pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/). They are branded there as **LilyGO T-LR1121** product.
 
 <br>
 
