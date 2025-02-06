@@ -405,7 +405,8 @@ TikTok &nbsp;&nbsp; : &nbsp; [video 1](https://www.tiktok.com/@nakhontiktok/vide
 Features: &nbsp; APRS Tracker , Digipeater and igate<br>
 Website : &nbsp; https://github.com/Hamlabs/ArcticTracker-ESP32<br>
 
-<img src="http://hamlabs.no/wp-content/uploads/sites/4/2023/01/Screenshot_20230110_223416.png" width="800">
+<!-- <img src="http://hamlabs.no/wp-content/uploads/sites/4/2023/01/Screenshot_20230110_223416.png" width="800"> -->
+<img src="https://arctictracker-docs.readthedocs.io/en/latest/_images/webapp.2.png" width="800">
 
 <br>
 <br>
