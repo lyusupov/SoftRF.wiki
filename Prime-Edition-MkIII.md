@@ -416,7 +416,10 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 
 ## Upgrade of sub-1GHz radio with most recent Semtech LR1121
 
-The upgrade is now possible by purchasing this new **LilyGO T-Beam LR1121 Core** board then installing it into the **Supreme** base by yourself.
+The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** board then installing it into the **Supreme** base by yourself.
+
+> [!TIP]
+> The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/).
 
 <br>
 
@@ -425,8 +428,8 @@ The upgrade is now possible by purchasing this new **LilyGO T-Beam LR1121 Core**
 <br>
 <br>
 
-This Core is basically the same as before but it contains a LilyGO branded HPDTeK HPD-16E _( LR1121 based )_ module instead.<br>
-The module is mostly  pin compatible with previous HPDTeK HPD-16A _( SX1262 based )_ one.<br>
+This Core is basically the same as before but it contains an HPDTeK HPD-16E _( LR1121 based )_ module instead.<br>
+The module is branded by LilyGO as **T-LR1121** product and it is mostly  pin compatible with previous HPDTeK HPD-16A _( SX1262 based )_ one.<br>
 
 Here is a little bit closer look on the LR1121 Core board -
 
