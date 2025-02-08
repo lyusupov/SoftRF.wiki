@@ -1,9 +1,13 @@
 
-![](https://via.placeholder.com/800x100/FF0000/000000?text=ATTENTION)
+<!-- ![](https://via.placeholder.com/800x100/FF0000/000000?text=ATTENTION)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Validation of the LilyGO&#174;TTGO T-Impulse wristband is still in progress...**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**It is NOT recommended at this time to use the information below to make your purchasing decision !**<br>
-<br><br><br>
+<br><br><br> -->
+
+> [!WARNING]  
+> **Validation of the LilyGO&#174;TTGO T-Impulse wristband is still in progress...**<br>
+> **It is NOT recommended at this time to use the information below to make your purchasing decision !**
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#compatibility-1)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#use-cases)
