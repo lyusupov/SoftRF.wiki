@@ -3,6 +3,7 @@
 * [PCB](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#pcb-manufacturing)
 * [BOM](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#bill-of-materials)
 * [Errata](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#errata)
+* [Upgrade with **Semtech SX1262** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-semtech-sx1262-radio)
 * [Upgrade with most recent **Semtech LR1121** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-most-recent-semtech-lr1121-radio) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 This module is designed to be pin-to-pin compatible with Nordic NRF905-based one.<br>
@@ -78,6 +79,28 @@ Solder a wire as shown on this picture:<br>
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/rfm95w-nrf905-1_1-errata.jpg)
 
 <br>
+<br>
+
+# Upgrade with **Semtech SX1262** radio
+
+One has a chance to build the **SoftRF LoRa** board with **Semtech SX1262** radio 
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images//SoftRF-LoRa-upgrade-3.jpg" width="800">
+
+<br>
+<br>
+
+The upgrade is possible by soldering an **HPDTeK HPD16A** module
+
+> [!TIP]
+> The module has been delivered from [**LilyGO Store**](https://lilygo.cc/products/t-beam-accessories).
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images//SoftRF-LoRa-upgrade-4.jpg)
+
+This module is mostly pin compatible with HopeRF RFM95-868 one listed in the BoM above.<br>
+
 <br>
 
 # Upgrade with most recent **Semtech LR1121** radio
