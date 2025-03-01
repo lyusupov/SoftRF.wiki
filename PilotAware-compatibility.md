@@ -42,7 +42,7 @@ When the **PilotAware-OGN** is running normally, it typically looks like this:<b
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Validation_PAW_OGN_log.JPG) 
 
-**PilotAware-OGN** is having a built-in webserver and is listening on port number **8082**.<br>
+**PilotAware-OGN** has a built-in webserver and it is listening on port number **8082**.<br>
 Here is how the status page looks like:<br>
 <br>
 
