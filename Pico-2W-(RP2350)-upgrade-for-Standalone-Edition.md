@@ -2,6 +2,17 @@
 
 <!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-2.jpg)-->
 
+<br>
+
+## Benefits
+
+* better GNSS serial input stability
+* better Wi-Fi stability
+* _(built-in)_ Bluetooth LE data output
+* NMEA TCP data output
+
+<br>
+
 ## Pinmap
 
 NodeMCU|Pico|Function
@@ -25,8 +36,23 @@ GND|GND|
 SD3|9|BUZZER
 SD2|0|GNSS TxD (optional)
 
+<br>
+
+## Wiring
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-4.jpg)
 
+<br>
+
+## Assembly
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-1.jpg)
+
+<br>
+
+## Software installation procedure
+
+1. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#first-time-firmware-installation-procedure)
+2. Open up the **SoftRF** WebUI status page to inspect if everything is doing good
 
 ![](https://github.com/user-attachments/assets/75f48f5f-10ef-4faf-a8df-c2eab675feca)
