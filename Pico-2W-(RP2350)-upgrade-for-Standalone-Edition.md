@@ -13,7 +13,7 @@
 
 <br>
 
-## Pinmap
+## Wiring
 
 NodeMCU|Pico|Function
 --|--|--
@@ -37,8 +37,6 @@ SD3|9|BUZZER
 SD2|0|GNSS TxD (optional)
 
 <br>
-
-## Wiring
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-4.jpg)
 
