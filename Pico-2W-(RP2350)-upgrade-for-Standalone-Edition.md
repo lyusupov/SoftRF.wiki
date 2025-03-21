@@ -1,3 +1,7 @@
+Use of a Raspberry Pico 2W together with SoftRF **Standalone Edition** is possible by means of an adapter board.
+
+<br>
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-3.jpg)
 
 <!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-2.jpg)-->
@@ -52,6 +56,8 @@ SD2|0||GNSS TxD (optional)
 <br>
 
 ## Assembly
+
+This adapter has a nice fit to the Standalone Edition board.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-1.jpg)
 
