@@ -17,6 +17,14 @@ Use of a Raspberry Pico 2W together with SoftRF **Standalone Edition** is possib
 
 <br>
 
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|Raspberry Pico 2W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DD36aMv)&nbsp;[2](https://s.click.aliexpress.com/e/_DcY7StF)&nbsp;[3](https://www.aliexpress.com/item/1005004909874604.html)<br>[Other](https://www.raspberrypi.com/products/raspberry-pi-pico/?variant=raspberry-pi-pico-w)
+2|1x40 female header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/f1x40.jpg)|Local
+3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
 ## Wiring
 
 > [!TIP]
