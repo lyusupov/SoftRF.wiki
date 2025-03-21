@@ -17,7 +17,7 @@
 
 > [!TIP]
 > For the purpose of this document it was most time efficient to make the adapter with use of a prototype board.<br>
-> We will be happy to see a volunteer who will design a PCB for the adapter then share it's Gerber files to public.<br>
+> We will be happy to see a volunteer who will design a PCB for the adapter then share it's Gerber files to public.
 > PCB needs few days to wait _(manufacturing)_ but takes less time **and skills** to solder.
 
 <br>
