@@ -21,9 +21,15 @@ These are some benefits for use of Pico 2W (RP2350) as a component of SoftRF **S
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|Raspberry Pico 2W(H)|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress](https://www.aliexpress.com/item/1005007661772006.html)<br>[Other](https://www.raspberrypi.com/products/raspberry-pi-pico-2/?variant=pico-2-w)
+1|Raspberry Pico 2W(H)&nbsp;<sup>1</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/picowh.jpg)|[AliExpress](https://www.aliexpress.com/item/1005007661772006.html)<br>[Other](https://www.raspberrypi.com/products/raspberry-pi-pico-2/?variant=pico-2-w)
 2|1x40 female header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/f1x40.jpg)|Local
 3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+> [!IMPORTANT]
+> <sup>1</sup> - be aware that regular Pico 2 has no built-in wireless features available which makes it less useful for the purpose of SoftRF project.<br>
+> Please, make sure that you are ordering right Pico **2W** (**W**ireless) model.
+
+<br>
 
 ## Wiring
 
