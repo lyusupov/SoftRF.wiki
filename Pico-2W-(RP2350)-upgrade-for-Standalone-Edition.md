@@ -15,6 +15,13 @@ These are some benefits for use of Pico 2W (RP2350) as a component of SoftRF **S
 * _(built-in)_ Bluetooth LE or "Classic" SPP data output
 * NMEA TCP data output
 
+Even though primary target for this adapter is Raspberry Pico 2W (RP2350), it is known to work nicely with
+* Raspberry Pico W (RP2040)
+* [Banana PicoW](https://wiki.banana-pi.org/BPI-PicoW-S3) (ESP32-S3)
+
+and may work in the future with other devices implemented in Pico form factor, such as
+* Milk-V Duo
+
 <br>
 
 ## Bill of materials
