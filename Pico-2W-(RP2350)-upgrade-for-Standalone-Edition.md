@@ -19,7 +19,7 @@ Even though primary target for this adapter is Raspberry Pico 2W (RP2350), it is
 * Raspberry Pico W (RP2040)
 * [Banana PicoW](https://wiki.banana-pi.org/BPI-PicoW-S3) (ESP32-S3)
 
-and may work in the future with other devices implemented in Pico form factor, such as
+and may _(or may not)_ work in the future with other devices implemented in Pico form factor, such as
 * Milk-V Duo (SG2002, Linux)
 * Luckfox Pico (RV1103, Linux)
 
