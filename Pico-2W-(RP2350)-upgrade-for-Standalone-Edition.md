@@ -4,8 +4,6 @@ Use of a Raspberry Pico 2W together with SoftRF **Standalone Edition** is possib
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-3.jpg)
 
-<!--![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-2.jpg)-->
-
 <br>
 
 ## Benefits
@@ -60,6 +58,8 @@ SD2|0||GNSS TxD (optional)
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-4.jpg)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-2.jpg)
 
 <br>
 
