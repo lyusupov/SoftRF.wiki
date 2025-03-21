@@ -8,9 +8,11 @@ Use of a Raspberry Pico 2W together with SoftRF **Standalone Edition** is possib
 
 ## Benefits
 
+These are some benefits for use of Pico 2W (RP2350) as a component of SoftRF **Standalone Edition** over NodeMCU (ESP8266):
+
 * better GNSS serial input stability
 * better Wi-Fi stability
-* _(built-in)_ Bluetooth LE data output
+* _(built-in)_ Bluetooth LE or "Classic" SPP data output
 * NMEA TCP data output
 
 <br>
