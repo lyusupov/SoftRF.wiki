@@ -21,7 +21,7 @@ Even though primary target for this adapter is Raspberry Pico 2W (RP2350), it is
 
 and may _(or may not)_ work in the future with other devices implemented in Pico form factor, such as
 * Milk-V Duo (SG2002, Linux)
-* Luckfox Pico (RV1103, Linux)
+* Luckfox Pico (RV1103, Linux) or Lyra (RK3506, Linux)
 
 <br>
 
