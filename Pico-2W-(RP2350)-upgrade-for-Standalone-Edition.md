@@ -79,6 +79,14 @@ SD2|0||GNSS TxD (optional)
 
 <br>
 
+> [!TIP]
+> The Raspberry Pico 2W [pinout was chosen to be compatible](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option) with:
+> * [WaveShare Pico-LoRa-SX1262-868M](https://www.waveshare.com/wiki/Pico-LoRa-SX1262-868M) sub-1GHz ISM band radio daughter board ;<br>
+> * [WaveShare Pico-GPS-L76B](https://www.waveshare.com/wiki/Pico-GPS-L76B) GNSS daughter board ;<br>
+> * [WaveShare Pico Environment Sensor](https://www.waveshare.com/wiki/Pico-Environment-Sensor) module.<br>
+>
+> This means that the same **SoftRF firmware binary** that is targeted for the Pico 2W with the adapter to Standalone Edition may be used with the WaveShare products as well.
+
 ## Assembly
 
 This adapter has a nice fit to the Standalone Edition board.
