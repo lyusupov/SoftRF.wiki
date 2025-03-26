@@ -85,7 +85,7 @@ SD2|0||GNSS TxD (optional)
 > * [WaveShare Pico-GPS-L76B](https://www.waveshare.com/wiki/Pico-GPS-L76B) GNSS daughter board ;<br>
 > * [WaveShare Pico Environment Sensor](https://www.waveshare.com/wiki/Pico-Environment-Sensor) module.<br>
 >
-> This means that the same **SoftRF firmware binary** that is targeted for the Pico 2W with the adapter to Standalone Edition may be used with the WaveShare products as well.
+> This means that the same **SoftRF firmware binary** that is targeted for the Pico 2W with the adapter to Standalone Edition may (or may not) be used with the WaveShare products as well.
 
 ## Assembly
 
