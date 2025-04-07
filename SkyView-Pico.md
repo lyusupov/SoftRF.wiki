@@ -51,6 +51,11 @@ Just plug the **Pico W** product into the pin header of the **Waveshare e-Paper*
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-47.jpg)
 
+> [!TIP]
+> Effective from [Release 0.14](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) of the SkyView firmware - Raspberry **Pico 2W** (RP2350) product  is supported as well:
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-57.jpg" width="500">
+
 <br>
 
 ## Display notes
@@ -221,7 +226,7 @@ Operating time from a full charge depends on your actual battery capacity.
 <br>
 
 ## Additional information
-1. [Raspberry Pico W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico-w-and-pico-wh)
+1. [Raspberry Pico W and 2W](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html#raspberry-pi-pico-w-and-pico-wh)
 2. Waveshare Pico e-Paper 2.7 [**product info**](https://www.waveshare.com/pico-epaper-2.7.htm)
 3. Waveshare Pico e-Paper 2.7 [**wiki**](https://www.waveshare.com/wiki/Pico-ePaper-2.7)  and [**schematic**](https://www.waveshare.com/w/upload/0/08/Pico-ePaper-2.7.pdf)
 4. Banana PI BPI-PicoW-S3 [**schematic**](https://github.com/BPI-STEAM/BPI-PicoW-Doc/blob/main/sch/BPI-PicoW-V0.4.pdf)
