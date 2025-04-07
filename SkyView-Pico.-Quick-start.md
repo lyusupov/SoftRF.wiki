@@ -1,15 +1,17 @@
-* [Raspberry Pico W](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Quick-start#raspberry-pico-w)
+* [Raspberry Pico W or 2W](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Quick-start#raspberry-pico-w-or-2w)
 * [Banana BPI-PicoW-S3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Quick-start#banana-bpi-picow-s3)
 
-## Raspberry Pico W
+## Raspberry Pico W or 2W
 
-1. Take an appropriate version of the **SkyView** firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView) ; 
+1. Take an appropriate version of the **SkyView** firmware from the followings location:
+    * [Pico W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView)
+    * [Pico 2W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2350/SkyView)
 
-2. Press and keep holding BOOT button of the Raspberry Pico W ;
+2. Press and keep holding BOOT button of the Raspberry Pico W _(or 2W)_ ;
 
-3. Connect the Pico W to your PC by means of a USB cable (Type-A <-> micro Type-B) ;
+3. Connect the Pico W _(or 2W)_ to your PC by means of a USB cable (Type-A <-> micro Type-B) ;
 
-4. Release BOOT button of Pico W. A virtual disk with **RPI-RP2** label should appear in your "File manager" afterwards ;
+4. Release BOOT button of Pico W _(or 2W)_. A virtual disk with **RPI-RP2** label should appear in your "File manager" afterwards ;
 
 5. Drag the downloaded firmware file by your pointing device (mouse, trackball,...) , then drop it into **RPI-RP2** disk. Wait until the file transfer is complete ;
 
