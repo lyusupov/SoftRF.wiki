@@ -36,6 +36,9 @@ However, there are **certain limitations of the Raspberry Pico W** hardware:
 
 <sup>1</sup> - unlike ESP32, the Pico W's Wi-Fi can do either AP or STA mode, but not both at the same time
 
+> [!TIP]
+> Internal flash memory filesystem size limit for **Pico 2W** (RP2350) is 3 Mbytes.
+
 The **SkyView Pico** is considered as a "quick build kit" that requires very basic skills from a builder to assemble a complete unit.<br>
  
 This **SkyView**'s variant is based on third-party's hardware:
