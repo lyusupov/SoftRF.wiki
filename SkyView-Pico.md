@@ -139,6 +139,7 @@ This is an example of a good looking WebUI status page:
 
 Firmware binaries for the **SkyView Pico** can be downloaded from these locations:
 * [Raspberry Pico W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView)
+* [Raspberry Pico 2W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2350/SkyView) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Banana BPI-PicoW-S3](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SkyView)
 
 Please, read [**Release Notes**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) to keep track of every new update.
@@ -213,13 +214,13 @@ This feature is currently applicable for Raspberry Pico W variant only.
 
 Approximate current consumption from 3.7 Volt battery:
 
-Board|Raspberry<br>Pico W|Banana<br>BPI-PicoW-S3
----|---|--- 
-Display|Waveshare Pico<br>e-Paper 2.7 V2|Waveshare Pico<br>e-Paper 2.7 V2
-Active<br>Wi-Fi ON<br>BLE ON|<p align="center">70 mA</p>|<p align="center">120 mA</p>
-Active<br>Wi-Fi **OFF**<br>BLE ON|<p align="center">40 mA</p>|<p align="center">120 mA</p> 
-Active<br>Wi-Fi **OFF**<br>BLE **OFF**|<p align="center">30 mA</p>|<p align="center">60 mA</p> 
-Sleep|<p align="center">1.1 mA</p>|<p align="center">TBD</p> 
+Board|Raspberry<br>Pico W|Raspberry<br>Pico 2W|Banana<br>BPI-PicoW-S3
+---|---|---|--- 
+Display|Waveshare Pico<br>e-Paper 2.7 V2|Waveshare Pico<br>e-Paper 2.7 V2|Waveshare Pico<br>e-Paper 2.7 V2
+Active<br>Wi-Fi ON<br>BLE ON|<p align="center">70 mA</p>|<p align="center">TBD</p>|<p align="center">120 mA</p>
+Active<br>Wi-Fi **OFF**<br>BLE ON|<p align="center">40 mA</p>|<p align="center">TBD</p>|<p align="center">120 mA</p> 
+Active<br>Wi-Fi **OFF**<br>BLE **OFF**|<p align="center">30 mA</p>|<p align="center">TBD</p>|<p align="center">60 mA</p> 
+Sleep|<p align="center">1.1 mA</p>|<p align="center">TBD</p>|<p align="center">TBD</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
 
