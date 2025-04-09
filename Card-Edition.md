@@ -112,7 +112,7 @@ Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](
 First appearance|2021|2024
 Manufacturer|LilyGO|Seeed Studio
 SoC|Nordic nRF52840|Nordic nRF52840
-QSPI flash memory|2 MB|
+QSPI flash memory|2 MB|_not specified_ <sup>2</sup>
 sub-1GHz radio|Semtech SX1262|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 sub-1GHz antenna|external, SMA|internal, PCB
 NFC antenna|internal, PCB|
@@ -129,6 +129,8 @@ Water and dust<br>resistance||[IP65](https://en.wikipedia.org/wiki/IP_code)&nbsp
 Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)
 Weight (g)|74|32&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Thickness (mm)|24.3|6.5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<sup>2</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80).<br>
 
 <br>
 
@@ -149,10 +151,10 @@ If you have issues with bringing up your new T1000-E or just not happy with the 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>2</sup><br>tracker|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)
+1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>3</sup><br>tracker|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)
 
 > [!IMPORTANT]
-> <sup>2</sup> - Seeed Studio SenseCAP T1000-A, -B, -C and -D products are using different hardware and therefore NOT supported by SoftRF project !<br>
+> <sup>3</sup> - Seeed Studio SenseCAP T1000-A, -B, -C and -D products are using different hardware and therefore NOT supported by SoftRF project !<br>
 > Please, double check that you are ordering right **T1000-E** model.
 
 <br>
@@ -165,10 +167,10 @@ TBD
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-2|868 MHz SMA dipole antenna&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+2|868 MHz SMA dipole antenna&nbsp;<sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+3|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
 
-<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 
@@ -275,9 +277,9 @@ Current consumption from 3.7 Volt battery:
 Mode|Average current
 ---|--- 
 Active|<p align="center">40 mA</p>
-Sleep&nbsp;<sup>3</sup>|<p align="center">0.02 mA</p>
+Sleep&nbsp;<sup>5</sup>|<p align="center">0.02 mA</p>
 
-<sup>3</sup> - the value may vary depending on the firmware version
+<sup>5</sup> - the value may vary depending on the firmware version
 
 <br>
 
