@@ -31,6 +31,13 @@ The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](h
 
 ![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)
 
+<br>
+
+<img src="https://geekzona.ru/upload/iblock/472/a5tmejg1hsxnbbbqk3f8gbmmpb1hzwow/kupit-Figurka-Hot-Toys-MMS774-Terminator-2-T_1000-2.0-1_6-Scale-Collectible-Figure-1.jpg.webp" width="400">
+
+<br>
+<br>
+
 **SenseCAP Card Tracker T1000-E** specifications:
 
 * SoC – [Nordic Semiconductor nRF52840](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52840)
