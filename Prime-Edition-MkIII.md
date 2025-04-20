@@ -419,7 +419,7 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) board then installing it into the **Supreme** base by yourself.
 
 > [!TIP]
-> The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/).
+> The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
