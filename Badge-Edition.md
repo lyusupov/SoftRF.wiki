@@ -481,7 +481,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 The upgrade is possible by obtaining an HPDTeK HPD-16E _( LR1121 based )_ module.
 
 > [!TIP]
-> The modules pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/).<br>
+> The modules pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
