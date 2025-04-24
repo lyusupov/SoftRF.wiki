@@ -118,4 +118,6 @@ A copy of the APK file is [shared over **Google Drive**](https://drive.google.co
 
 4. The **SoftRF Tool** version 1.2 is currently out of sync with [SoftRF settings API](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h). It makes an unwanted reset of aircraft database selector into "OFF" state while in use with SoftRF **Badge** firmware version 1.5 or higher.<br><!--See [this issue report](https://github.com/lyusupov/SoftRF/issues/175#issuecomment-2463867037) for details.<br>-->Use [**SoftRF online UI tool**](http://soaringweather.no-ip.info/SoftRF/ui.html) together with [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select a proper aircraft database setting.
 
-5. The tool may fail to show RMC sentences in the NMEA monitor screen.
+5. The tool may fail to read/write settings from/to a device connected by USB cable.<br> Try to disconnect and reconnect again - this typically does the trick.
+
+6. The tool may fail to show RMC sentences in the NMEA monitor screen.
