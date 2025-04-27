@@ -73,7 +73,7 @@ There are six different screens available:
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
 * [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
 
-You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#function-button-function) to switch between these screens.
+You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#function-button) to switch between these screens.
 
 The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages).
 
