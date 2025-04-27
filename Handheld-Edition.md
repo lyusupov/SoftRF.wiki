@@ -315,4 +315,4 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 
 1. [Elecrow&#174; ThinkNode M1 Wiki](https://www.elecrow.com/wiki/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840.html)
 2. [User Manual](https://www.elecrow.com/download/product/CIL12901M/ThinkNode-M1_User_Manual.pdf)
-3. [DataSheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
+3. [Datasheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
