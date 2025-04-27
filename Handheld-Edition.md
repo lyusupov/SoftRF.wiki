@@ -3,6 +3,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#compatibility-3)
+* [Handheld vs Badge](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#handheld-vs-badge)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#screen-pages)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bill-of-materials)
@@ -67,6 +68,37 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Handheld vs Badge
+
+<!--
+This is a picture of [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) and **Handheld** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-7.jpg)
+
+<br>
+-->
+
+Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Handheld &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2021|2025
+Manufacturer|LilyGO|Elecrow
+SoC|Nordic nRF52840|Nordic nRF52840
+QSPI flash memory|2 MB|2 MB
+sub-1GHz radio|Semtech SX1262|Semtech SX1262
+sub-1GHz antenna|external, SMA|external, SMA
+NFC antenna|internal, PCB|
+Battery|Li-Ion 850 mAh|Li-Ion 1200 mAh&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+GNSS receiver|HZM AT6558|HZM AT6558
+Display|1.54" e-Paper with backlight|1.54" e-Paper with backlight
+USB|2.0 device|2.0 device
+LED|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|red, blue
+Buzzer||1 pc.&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|
+Expansion|[power and GPIO adapter&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|
+Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|pending
+
+<br>
 
 ## Screen pages
 
