@@ -250,6 +250,6 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 
 ## Additional information on ThinkNode M1
 
-1. [Elecrow&#174; ThinkNode M1 Wiki](https://www.elecrow.com/wiki/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840.html#if-two-devices-want-to-communicate-they-need-to-join-to-the-same-channel-this-time-you-need-to-select-the-fourth-of-the-five-options-above-the-other-end-of-the-phone-needs-to-join-to-the-same-channel-by-scanning-the-code-or-entering-the-link-the-channel-can-be-customized-name-and-so-on)
+1. [Elecrow&#174; ThinkNode M1 Wiki](https://www.elecrow.com/wiki/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840.html)
 2. [User Manual](https://www.elecrow.com/download/product/CIL12901M/ThinkNode-M1_User_Manual.pdf)
 3. [DataSheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
