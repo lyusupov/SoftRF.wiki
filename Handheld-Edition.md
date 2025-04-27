@@ -8,6 +8,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buttons)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#leds)
@@ -129,6 +130,15 @@ Number|Part|Qty|Picture|Source
 <sup>4</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
 
 <br>
+
+## Quick start
+
+TBD
+
+<br>
+<!--
+Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Handheld** device.<br>
+-->
 
 ## Settings
 
