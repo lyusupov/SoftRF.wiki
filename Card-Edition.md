@@ -320,7 +320,12 @@ Use a Bluetooth LE app to monitor charging progress / battery voltage.
 
 A tool like that can help to realize when charging process is complete.
 
-<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="300">
+<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">
+
+> [!NOTE]  
+> Recent Seeed Studio [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product has an extra [red LED to indicate charging status](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/#led)  when the device is connected to a charger while in **Sleep** state.
+
+<br>
 
 ## Optional equipment
 
