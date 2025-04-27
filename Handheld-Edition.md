@@ -164,12 +164,12 @@ When unit is **On**:<br>
 - press and release Function button to cycle between display view modes, or
 - press and keep holding Function button for 2-3 seconds to turn the unit **Off**.
 
-### Page button function
+### Page button
 
 - **Radar** view - cycle between zoom levels <br>
 - **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
 
-### Reset button function
+### Reset button
 
 - press and release reset button one time to restart the SoftRF unit, or
 - press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
