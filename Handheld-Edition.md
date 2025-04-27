@@ -30,7 +30,7 @@ The **Handheld** is a synergy of two leading edge technologies in one miniature 
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Handheld** is based upon a partner's hardware - [**Elecrow&#174; ThinkNode M1**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
+The **Handheld** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M1**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
 
 **ThinkNode M1** is:
 * a multipurpose ,
