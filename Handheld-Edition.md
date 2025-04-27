@@ -1,0 +1,255 @@
+![Handheld-1](https://github.com/user-attachments/assets/8c337618-97b0-4ecb-82c7-6b434dac5e5a)
+
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#compatibility-3)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#screen-pages)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buttons)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bluetooth-le)
+* [Two seater](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#two-seater)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#aircrafts-database)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#display-care)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#additional-information-on-thinknode-m1)
+
+<br>
+
+**Handheld Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+
+The **Handheld** is a synergy of two leading edge technologies in one miniature unit:
+1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
+2) [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) air traffic visualization engine for an e-Paper display.  
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Handheld** is based upon a partner's hardware - [**Elecrow&#174; ThinkNode M1**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
+
+**ThinkNode M1** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **ThinkNode M1** is an example of cutting edge technology. It contains:
+* Nordic nRF52840 Low Power MCU ;
+* Semtech SX1262 Long Range Low Power RF Transceiver <!--**with TCXO** clock source -->;
+* Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* GooDisplay® 1.54" SPI e-Paper display with backlight;
+* Macronix MX25R1635F 2 Mbytes QSPI flash memory storage
+
+![Handheld-2](https://github.com/user-attachments/assets/524dd852-7666-427e-9930-0d0f4f5def93)
+
+<br>
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V6|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to feel the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+## Screen pages
+
+There are six different screens available:
+* [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
+* [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
+
+You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#function-button-function) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-8.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
+:---:|:---:|:---:|:---:
+
+<br>
+
+## Disclaimer
+
+SoftRF firmware for Handheld Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+* sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+* they may arbitrary change schematics and electronic components from one batch to the next one.
+
+Author of SoftRF firmware:
+* will reject any hardware related claims associated with Elecrow&#174; ThinkNode M1 product. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M1 in the firmware at any time.
+
+For the time being ( Apr'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M1 product. However things my change over the time...<br>
+If you have issues with bringing up your new Elecrow&#174; ThinkNode M1 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Elecrow&#174;<br>ThinkNode M1&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/wiki/assets/images/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840/ThinkNode-M1-A.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_om4b5P3)&nbsp;[2](https://s.click.aliexpress.com/e/_ol0ZFFT)<br>[Elecrow Store](https://www.elecrow.com/thinknode-m1-meshtastic-lora-signal-transceiver-powered-by-nrf52840-with-154-screen-support-gps.html)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|868 MHz SMA dipole antenna&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+2|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_2.jpg)|[AliExpress](https://www.aliexpress.com/item/32879401562.html)
+3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+4|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+5|ST-LINK V2 adapter <sup>4</sup>|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR**.<br>
+<sup>4</sup> - ST-LINK V2 is able to operate with 3.3V logic levels only. For 1.8V logic levels - you should consider to use genuine SEGGER J-LINK or similar equipment.
+
+<br>
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+e-Paper UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Handheld** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## Buttons
+
+<img src="https://github.com/user-attachments/assets/c7447e9c-2c0f-44e8-8726-244c20145d87" width="800">
+
+### Function button
+
+When unit is **Off**:<br>
+- press and release Function button to turn the unit **On**.
+
+<!--
+> [!IMPORTANT]
+> The button press may not wake the **Handheld** device up from sleep if the main battery is deeply discharged. It is recommended to charge it up for at least one hour by a USB charger, then retry.
+-->
+
+When unit is **On**:<br>
+- press and release Function button to cycle between display view modes, or
+- press and keep holding Function button for 2-3 seconds to turn the unit **Off**.
+
+### Page button function
+
+- **Radar** view - cycle between zoom levels <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+
+### Reset button function
+
+- press and release reset button one time to restart the SoftRF unit, or
+- press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+
+<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART (both HM-10 and Nordic ones)
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Handheld Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+
+For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+
+## Two seater
+
+One may consider to use [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) as a second traffic display in a multiple seat aircraft.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-29.jpg" height="543" width="600">
+
+<br>
+<br>
+
+Recommended wireless connection method of the **SkyView** to the **Handheld** is: **Bluetooth LE**<br>
+This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings):
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-30.jpg" height="457" width="300">
+
+<br>
+
+**ATTENTION**: There is only one active Bluetooth LE connection possible. When the [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is connected to the **Handheld** - you will not be able to use your smartphone app together with the SoftRF unit at the same time.
+
+<br>
+
+## Aircrafts database
+
+The **Handheld Edition** is able to use internal 2 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
+
+<br>
+
+## Display care
+
+For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
+
+<br>
+
+## Additional information on ThinkNode M1
+
+1. [Elecrow&#174; ThinkNode M1 Wiki](https://www.elecrow.com/wiki/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840.html#if-two-devices-want-to-communicate-they-need-to-join-to-the-same-channel-this-time-you-need-to-select-the-fourth-of-the-five-options-above-the-other-end-of-the-phone-needs-to-join-to-the-same-channel-by-scanning-the-code-or-entering-the-link-the-channel-can-be-customized-name-and-so-on)
+2. [User Manual](https://www.elecrow.com/download/product/CIL12901M/ThinkNode-M1_User_Manual.pdf)
+3. [DataSheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
