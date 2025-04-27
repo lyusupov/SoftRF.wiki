@@ -10,6 +10,8 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buttons)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#leds)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buzzer)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#two-seater)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#aircrafts-database)
@@ -171,6 +173,25 @@ When unit is **On**:<br>
 
 - press and release reset button one time to restart the SoftRF unit, or
 - press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+
+## LEDs
+
+When unit is **On**:<br>
+
+* steady red LED indicates unit power on status ;
+* flashing red LED indicates low battery charge level.
+
+When unit is **Off**:<br>
+
+* red LED indicates charging status.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
+When air traffic situation needs attention from a pilot - the **Handheld** makes one tone beep.
 
 <br>
 
