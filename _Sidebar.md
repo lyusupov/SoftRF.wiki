@@ -10,6 +10,7 @@ Hardware
 * [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Ham](https://github.com/lyusupov/SoftRF/wiki/Ham-Edition)
+* [Handheld](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
