@@ -1,4 +1,4 @@
-![Handheld-1](https://github.com/user-attachments/assets/8c337618-97b0-4ecb-82c7-6b434dac5e5a)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-1.jpg)
 
 <br>
 
@@ -47,7 +47,7 @@ The **ThinkNode M1** is an example of cutting edge technology. It contains:
 * GooDisplay® 1.54" SPI e-Paper display with backlight;
 * Macronix MX25R1635F 2 Mbytes QSPI flash memory storage
 
-![Handheld-2](https://github.com/user-attachments/assets/524dd852-7666-427e-9930-0d0f4f5def93)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-2.jpg)
 
 <br>
 
