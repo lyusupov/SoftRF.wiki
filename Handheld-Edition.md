@@ -11,7 +11,9 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#settings)
+* [Knob](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#knob)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buttons)
+* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition##gnss-switch)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buzzer)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bluetooth-le)
@@ -165,12 +167,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
-
-<br>
-<!--
-Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Handheld** device.<br>
--->
+For a while, please, use [**instructions for Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Handheld** device.<br>
 
 ## Settings
 
@@ -187,6 +184,12 @@ e-Paper UI settings description is located [there](https://github.com/lyusupov/S
 If you are an application developer and you think about to add the **Handheld** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
 * [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## Knob
+
+The knob has two features:
+1) it connects or disconnects battery terminal(s) to turn the device on or off
+2) it helps to adjust e-Paper display backlight brightness
 
 ## Buttons
 
@@ -215,6 +218,14 @@ When unit is **On**:<br>
 
 - press and release reset button one time to restart the SoftRF unit, or
 - press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+
+## GNSS switch
+
+The switch controls power supply for built-in GNSS receiver component.
+
+> [!WARNING]  
+> SoftRF firmware will not operate properly when the GNSS feature is turned OFF.<br>
+> Please, make sure that the switch is in ON position all the time.
 
 ## LEDs
 
