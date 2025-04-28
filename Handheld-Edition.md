@@ -193,7 +193,7 @@ If you are an application developer and you think about to add the **Handheld** 
 
 The knob has two features:
 1) it connects or disconnects battery terminal(s) to turn the device on or off
-2) it helps to adjust e-Paper display backlight brightness
+2) it helps to adjust backlight brightness of e-Paper display 
 
 ## Buttons
 
