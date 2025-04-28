@@ -201,7 +201,7 @@ The knob has two features:
 
 ### Function button
 
-When unit is **Off**:<br>
+When unit is in **Sleep**:<br>
 - press and release Function button to turn the unit **On**.
 
 <!--
@@ -211,7 +211,8 @@ When unit is **Off**:<br>
 
 When unit is **On**:<br>
 - press and release Function button to cycle between display view modes, or
-- press and keep holding Function button for 2-3 seconds to turn the unit **Off**.
+- press and release Function button 2 times to toggle display backlight On/Off, or
+- press and keep holding Function button for 2-3 seconds to put the unit into **Sleep**.
 
 ### Page button
 
