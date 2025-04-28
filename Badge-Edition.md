@@ -402,7 +402,7 @@ This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/w
 
 > [!IMPORTANT]  
 > There is only one active Bluetooth LE connection possible.<br>
-> When the [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is connected to the **Handheld** - you will not be able to use your smartphone app together with the SoftRF unit at the same time.
+> When the [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is connected to the **Badge** - you will not be able to use your smartphone app together with the SoftRF unit at the same time.
 
 <br>
 
