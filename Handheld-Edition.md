@@ -177,6 +177,8 @@ Number|Part|Qty|Picture|Source
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
 
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Handheld-3.jpg)
+
 Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
 
 Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
