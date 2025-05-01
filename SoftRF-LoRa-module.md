@@ -114,7 +114,7 @@ A user has now chance to build the **SoftRF LoRa** board with **Semtech LR1121**
 <br>
 <br>
 
-The upgrade is possible by soldering this new **LilyGO T-LR1121** module _( also known as **HPDTeK HPD-16E** )_
+The upgrade is possible by soldering this new **LilyGO T-LR1121** module _( also known as [**HPDTeK HPD-16E**](https://www.hpdtek.cn/productinfo/3501934.html) )_
 
 > [!TIP]
 > The modules pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
