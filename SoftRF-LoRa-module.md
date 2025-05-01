@@ -126,6 +126,8 @@ The upgrade is possible by soldering this new **LilyGO T-LR1121** module _( also
 <br>
 <br>
 
+Datasheet: [**HPD16E V1.1**](https://github.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/blob/main/information/HPD16E_Series_V0.1_20230913.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
 The module is mostly pin compatible with HopeRF RFM95-868 one listed in the BoM above.<br>
 However, applying of two external wires is necessary.
 
