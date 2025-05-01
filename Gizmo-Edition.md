@@ -1,7 +1,14 @@
+<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode-m1_for_meshtastic_with_case.jpg" width="800">
+
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#compatibility-1)
 * [Gizmo vs Midi](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#gizmo-vs-midi)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#disclaimer)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buttons)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#additional-information-on-thinknode-m2)
 
 <br>
 
@@ -9,7 +16,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode M2**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
+The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode M2**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/s/i/size_of_thinknode-m2_for_meshtastic_with_case_1.jpg" width="600">
 
@@ -78,3 +85,59 @@ Author of SoftRF firmware:
 
 For the time being ( Apr'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M2 product. However things my change over the time...<br>
 If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Buttons
+
+<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/h/a/hardware_overview_of_thinknode-m2_with_case.jpg" width="800">
+
+### Power button
+
+When unit is in **Sleep**:<br>
+- press and release Power button to turn the unit **On**.
+
+<!--
+> [!IMPORTANT]
+> The button press may not wake the **Gizmo** device up from sleep if the main battery is deeply discharged. It is recommended to charge it up for at least one hour by a USB charger, then retry.
+-->
+
+When unit is **On**:<br>
+- press and release Power button to cycle between display view modes, or
+- press and keep holding Power button for 2-3 seconds to put the unit into **Sleep**.
+
+### Function button
+
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+
+### Reset button
+
+- press and release reset button one time to restart the SoftRF unit
+
+<br>
+
+## LED
+
+When unit is **On**:<br>
+
+* steady red LED indicates unit power on status ;
+* flashing red LED indicates low battery charge level.
+
+When unit is **Off**:<br>
+
+* red LED indicates charging status.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
+When air traffic situation needs attention from a pilot - the **Gizmo** makes one tone beep.
+
+<br>
+
+## Additional information on ThinkNode M2
+
+1. [Elecrow&#174; ThinkNode M2 Wiki](https://www.elecrow.com/wiki/ThinkNode-M2_Transceiver_Device%28Meshtastic%29_Power_By_NRF52840.html)
+2. [User Manual](https://www.elecrow.com/download/product/CIL13002M/ThinkNode-M2_User_Manual.pdf)
+3. [Datasheet](https://www.elecrow.com/download/product/CIL13002M/ThinkNode_M2_Meshtastic_Signal_Transceiver_DataSheet.pdf)
+
