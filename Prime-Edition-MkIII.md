@@ -428,7 +428,7 @@ The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** 
 <br>
 <br>
 
-This Core is basically the same as before but it contains an HPDTeK HPD-16E _( LR1121 based )_ module instead.<br>
+This Core is basically the same as before but it contains an [HPDTeK HPD-16E](https://www.hpdtek.cn/productinfo/3501934.html) _( LR1121 based )_ module instead.<br>
 The module is branded by LilyGO as **T-LR1121** product and it is mostly  pin compatible with previous HPDTeK HPD-16A _( SX1262 based )_ one.<br>
 
 Here is a little bit closer look on the LR1121 Core board -
