@@ -1,4 +1,5 @@
-<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode-m1_for_meshtastic_with_case.jpg" width="800">
+<!--<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode-m1_for_meshtastic_with_case.jpg" width="800">-->
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-1.jpg)
 
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#compatibility-1)
@@ -89,6 +90,13 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just 
 ## Buttons
 
 <img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/h/a/hardware_overview_of_thinknode-m2_with_case.jpg" width="800">
+
+<br>
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-2.jpg)
+
+<br>
 
 ### Power button
 
