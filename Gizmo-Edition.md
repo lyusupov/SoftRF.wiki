@@ -110,8 +110,16 @@ When unit is in **Sleep**:<br>
 -->
 
 When unit is **On**:<br>
-- press and release Power button to cycle between display view modes, or
-- press and keep holding Power button for 2-3 seconds to put the unit into **Sleep**.
+- press and release Power button to scroll onto next OLED information page, or
+- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to put the unit into **Sleep**, then release the button.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
+
+<br>
+
+To enforce power **Off** for the device at any time - press and keep holding the Power button for **more than 6 seconds**. This event will be handled directly at the ThinkNode M2 hardware level. 
+
+<br>
 
 ### Function button
 
@@ -132,7 +140,7 @@ There are three different screens available:
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
 
-One can use [Power button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#power-pwr-button-function) to switch between these screens.
+One can use [Power button](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#power-button) to switch between these screens.
 
 The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages).
 
