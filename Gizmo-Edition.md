@@ -7,6 +7,7 @@
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#disclaimer)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buttons)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#additional-information-on-thinknode-m2)
@@ -119,6 +120,26 @@ When unit is **On**:<br>
 ### Reset button
 
 - press and release reset button one time to restart the SoftRF unit
+
+<br>
+
+## Screen pages
+
+Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful as the system diagnostic tool.
+
+There are three different screens available:
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
+
+One can use [Power button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#power-pwr-button-function) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+:---:|:---:|:---:
 
 <br>
 
