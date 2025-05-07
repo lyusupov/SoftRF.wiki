@@ -9,7 +9,7 @@ Other make and models, such as OGN Tracker, PilotAware, FLARM (or, optionally, S
 
 <br>
 
-Radio|UAT|Air V6|OGNTP|P3I|FANET+
+Radio|UAT|Air V7|OGNTP|P3I|FANET+
 ---|---|---|---|---|---
 Receive|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||||
 Transmit|<p align="center">&nbsp;</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)&nbsp;<sup>1</sup></p>
@@ -23,7 +23,7 @@ Data|Stratux|NMEA|GDL90|Dump1090
 Input||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)&nbsp;<sup>2</sup></p>||
 Output||||
 
-<sup>2</sup> - input of NMEA data from a GNSS source is required to operate over "Air V6" radio protocol.<br>
+<sup>2</sup> - input of NMEA data from a GNSS source is required to operate over "Air V7" radio protocol.<br>
 
 Procedure of settings change is [similar to that the **Dongle** has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
@@ -37,6 +37,6 @@ other settings will be ignored.
 Default settings are: **EU** and **OGNTP**.
 While using these default settings the **TI SensorTag** is able to bridge UAT traffic into OGNTP 'out-of-the-box' - no extra hardware is required.
 
-**WARNING** : UAT ADS-B protocol is typically reporting air traffic relative to **barometric altitude** while "Air V6", OGNTP, P3I and FANET protocols are using **GNSS altitude** for traffic resolution. Thus, pilots should be aware that actual UAT traffic can be higher or lower than reported.
+**WARNING** : UAT ADS-B protocol is typically reporting air traffic relative to **barometric altitude** while "Air V7", OGNTP, P3I and FANET protocols are using **GNSS altitude** for traffic resolution. Thus, pilots should be aware that actual UAT traffic can be higher or lower than reported.
 
 
