@@ -13,7 +13,7 @@ The [Stratux UATRadio, Low Power v3](https://www.amazon.com/dp/B07JNSHCLQ/) data
 
 For this particular use case, there are no options to choose from:
 
-Radio|UAT|Air V6|OGNTP|P3I|FANET+
+Radio|UAT|Air V7|OGNTP|P3I|FANET+
 ---|---|---|---|---|---
 Receive|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||||
 Transmit|||||
