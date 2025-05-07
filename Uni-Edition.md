@@ -131,7 +131,7 @@ then to re-broadcast the data using one of supported RF ISM band protocols.<br>
 We assume that you are already familiar with [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) and [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) Editions.<br>
 In **Solo** use case the **Uni** is operating exactly the same way as other Editions do:
 
-Radio|UAT|Air V6|OGNTP|P3I|FANET+|SRD&nbsp;860<br>ADS-L
+Radio|UAT|Air V7|OGNTP|P3I|FANET+|SRD&nbsp;860<br>ADS-L
 ---|---|---|---|---|---|---
 Receive|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)&nbsp;<sup>4</sup></p>|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)
 Transmit|<p align="center">&nbsp;</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)&nbsp;<sup>4</sup></p>|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)
@@ -162,7 +162,7 @@ Bridge|Required&nbsp;<sup>5</sup>|Highly recommended&nbsp;<sup>6</sup>| Recommen
 Solo|Required&nbsp;<sup>5</sup>|**Required**| Recommended | Recommended | Recommended
 
 <sup>5</sup> - 'USB to Serial adapter' is in use by **Bridge** and **Solo** variants for the purpose of troubleshooting and settings change only ;<br>
-<sup>6</sup> - bridging of UAT traffic into "Air V6" radio protocol needs accurate timing and true own position data to operate properly. It will NOT function in '"Air V6" option without a GNSS source. OGNTP, P3I and (optional) FANET bridging should be fine (in **EU** region) without GNSS.
+<sup>6</sup> - bridging of UAT traffic into "Air V7" radio protocol needs accurate timing and true own position data to operate properly. It will NOT function in '"Air V7" option without a GNSS source. OGNTP, P3I and (optional) FANET bridging should be fine (in **EU** region) without GNSS.
 
 ## Known limitations
 
