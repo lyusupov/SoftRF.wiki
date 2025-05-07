@@ -15,7 +15,7 @@ Physical dimensions are very close.
 # Pros:
 * better link budget ;
 * very flexible RF chip settings allow implementation for variety of radio protocols, such as (FSK modulated):
-    * "Legacy" (FLARM AIR V6) ;
+    * "Legacy" (FLARM AIR V7) ;
     * [P3I](https://github.com/lyusupov/SoftRF/wiki/PilotAware-compatibility) (PilotAware) ;
     * [OGNTP](https://github.com/lyusupov/SoftRF/wiki/OGNTP-compatibility) (OGN tracker)
 * when Semtech's proprietary **LoRa** modulation is in use, operating range of the SoftRF is increasing up to 2-4 times **under same Tx power level**.<br>
