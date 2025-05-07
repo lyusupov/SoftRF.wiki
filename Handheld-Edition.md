@@ -87,7 +87,7 @@ Manufacturer|LilyGO|Elecrow
 SoC|Nordic nRF52840|Nordic nRF52840
 QSPI flash memory|2 MB|2 MB
 sub-1GHz radio|Semtech SX1262|Semtech SX1262
-sub-1GHz antenna|external, SMA|external, SMA
+sub-1GHz antenna|external, SMA|external, **RP**-SMA
 NFC antenna|internal, PCB|
 Battery|Li-Ion 850 mAh|Li-Ion 1200 mAh&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 GNSS receiver|HZM AT6558|HZM AT6558
