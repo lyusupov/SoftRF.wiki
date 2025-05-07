@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-1.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-4.jpg)
 
 <br>
 
@@ -73,13 +73,12 @@ No "bells and whistles" so far.
 
 ## Handheld vs Badge
 
-<!--
 This is a picture of [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) and **Handheld** Editions, side by side.
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-7.jpg)
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-5.jpg)
 
 <br>
--->
+<br>
 
 Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Handheld &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
@@ -200,6 +199,13 @@ The knob has two features:
 ## Buttons
 
 <img src="https://github.com/user-attachments/assets/c7447e9c-2c0f-44e8-8726-244c20145d87" width="800">
+
+<br>
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-6.jpg)
+
+<br>
 
 ### Function button
 
