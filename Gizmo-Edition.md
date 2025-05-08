@@ -60,6 +60,7 @@ No "bells and whistles" so far.
 Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Gizmo|
 ---|---|---
 First appearance|2023|2025
+Manufacturer|Heltec|Elecrow
 SoC|Espressif ESP32-S3|Espressif ESP32-S3
 Flash memory|8 MB|4 MB
 sub-1GHz radio|SX1262|SX1262
