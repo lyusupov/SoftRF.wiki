@@ -103,7 +103,10 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just 
 ### Power button
 
 When unit is in **Sleep**:<br>
-- press and release Power button to turn the unit **On**.
+- press and release Power button to wake the unit from **Sleep** state.
+
+When unit is **Off**:<br>
+- press, hold (1-2 seconds) then release Power button to turn the unit **On**.
 
 <!--
 > [!IMPORTANT]
