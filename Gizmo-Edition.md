@@ -161,7 +161,7 @@ When unit is **On**:<br>
 
 When unit is **Off**:<br>
 
-* red LED indicates charging status.
+* red LED indicates charging status. It flashes when charging is in progress. It goes steady when charging is complete.
 
 ## Buzzer
 
