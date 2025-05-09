@@ -64,11 +64,14 @@ Manufacturer|Heltec|Elecrow
 SoC|Espressif ESP32-S3|Espressif ESP32-S3
 Flash memory|8 MB|4 MB
 sub-1GHz radio|SX1262|SX1262
-Battery|ext. Li-Ion|Li-Ion 1000 mAh
-GNSS|built-in UC6580|ext. uBlox Neo-8
-Display|built-in 0.96" TFT|built-in 0.96" OLED
-USB|2.0 FS<br>`Client/Host|
-Air pressure sensor|external BMP280|external BMP280
+Battery|ext. Li-Ion|**built-in** Li-Ion<br>1000 mAh
+GNSS|**built-in** UC6580|ext. uBlox Neo-8
+Display|built-in 0.96" TFT|built-in **1.3"** OLED
+LED|2 pcs.|1 pc.
+Buttons|BOOT<br>RESET|BOOT<br>RESET<br>POWER<br>FUNCTION
+Buzzer||1 pc.
+USB|2.0 FS<br>`Client/Host|CH340K<br>USB to UART
+Air pressure sensor|ext. BMP280|ext. BMP280
 
 ## Use cases
 
