@@ -198,6 +198,13 @@ The knob has two features:
 1) it connects or disconnects battery terminal(s) to turn the device on or off
 2) it helps to adjust backlight brightness of e-Paper display 
 
+> [!IMPORTANT]  
+> When you turned the device `Off`  by the knob and turn it `On` afterwards, please, be aware that:<br>
+> 1. `real time clock` (RTC) data will be cleared. UTC time will remain unset until very first positive GNSS fix<br>
+> 2. expect to wait an extended time _(also known as **cold start** time)_ to very first GNSS fix
+
+<br>
+
 ## Buttons
 
 <img src="https://github.com/user-attachments/assets/c7447e9c-2c0f-44e8-8726-244c20145d87" width="800">
