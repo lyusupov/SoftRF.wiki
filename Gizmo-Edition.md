@@ -10,6 +10,7 @@
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#additional-information-on-thinknode-m2)
 
 <br>
@@ -105,11 +106,8 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just 
 
 ### Power button
 
-When unit is in **Sleep**:<br>
-- press and release Power button to wake the unit from **Sleep** state.
-
 When unit is **Off**:<br>
-- press, hold (1-2 seconds) then release Power button to turn the unit **On**.
+- press, hold then release Power button to turn the unit **On**.
 
 <!--
 > [!IMPORTANT]
@@ -118,7 +116,7 @@ When unit is **Off**:<br>
 
 When unit is **On**:<br>
 - press and release Power button to scroll onto next OLED information page, or
-- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to put the unit into **Sleep**, then release the button.
+- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
@@ -130,7 +128,11 @@ To enforce power **Off** for the device at any time - press and keep holding the
 
 ### Function button
 
-- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>2</sup> <br>
+
+<sup>2</sup> - applicable when more than one aircraft is received
+
+<br>
 
 ### Reset button
 
@@ -176,6 +178,19 @@ The buzzer makes a four-tone sound at boot time to indicate completion of initia
 It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
 
 When air traffic situation needs attention from a pilot - the **Gizmo** makes one tone beep.
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active<br>GNSS is NC|<p align="center">90 mA</p>
+Off|<p align="center">0.005 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
