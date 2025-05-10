@@ -19,6 +19,7 @@
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#two-seater)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#aircrafts-database)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#battery-life)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#display-care)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#additional-information-on-thinknode-m1)
 
@@ -337,6 +338,21 @@ The **Handheld Edition** is able to use internal 2 Mbyte flash memory storage to
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
 
 For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active<br>backlight OFF|<p align="center">60 mA</p>
+Active<br>backlight FULL|<p align="center">95 mA</p>
+Sleep|<p align="center">0.3 mA</p> 
+Off|<p align="center">0 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
