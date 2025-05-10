@@ -195,7 +195,7 @@ If you are an application developer and you think about to add the **Handheld** 
 ## Knob
 
 The knob has two features:
-1) it connects or disconnects battery terminal(s) to turn the device on or off
+1) it connects or disconnects battery terminal(s) to turn the device `On` or `Off`
 2) it helps to adjust brightness of e-Paper display backlight
 
 > [!IMPORTANT]  
