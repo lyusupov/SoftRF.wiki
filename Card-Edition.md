@@ -231,8 +231,10 @@ Flashing green LED indicates low battery charge level.
 
 ## Buzzer
 
-The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
-<br>
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
 When air traffic situation needs attention from a pilot - the **Card** makes one tone beep.
 
 ## Button
