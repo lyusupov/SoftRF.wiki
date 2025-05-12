@@ -12,6 +12,9 @@
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#battery-life)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#optional-equipment)
+    * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#sensor-wiring)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#additional-information-on-thinknode-m2)
 
 <br>
@@ -205,6 +208,36 @@ Active<br>GNSS is NC|<p align="center">90 mA</p>
 Off|<p align="center">0.005 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
+
+<br>
+
+## Optional equipment
+
+### Sensor wiring
+
+ThinkNode M2|BMP280
+---|--- 
+3V3|<p align="center">VCC</p>
+GND|<p align="center">GND</p>
+IO18|<p align="center">SCL</p> 
+IO8|<p align="center">SDA</p> 
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
+
+<br>
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Gizmo Edition**.
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
 <br>
 
