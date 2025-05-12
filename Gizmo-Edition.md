@@ -142,9 +142,9 @@ To enforce power **Off** for the device at any time - press and keep holding the
 
 ### Function button
 
-- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>2</sup> <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>3</sup> <br>
 
-<sup>2</sup> - applicable when more than one aircraft is received
+<sup>3</sup> - applicable when more than one aircraft is received
 
 <br>
 
