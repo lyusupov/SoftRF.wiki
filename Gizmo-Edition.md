@@ -6,6 +6,7 @@
 * [Gizmo vs Midi](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#gizmo-vs-midi)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#bill-of-materials)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
@@ -92,6 +93,19 @@ Author of SoftRF firmware:
 
 For the time being ( Apr'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M2 product. However things my change over the time...<br>
 If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Elecrow&#174;<br>ThinkNode M2&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode-m1_for_meshtastic_with_case.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_omLZWQ7)<br>[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m2-meshtastic-lora-signal-transceiver-powered-by-esp32-s3-with-1-3-oled-display.html)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
 
 ## Buttons
 
@@ -199,4 +213,5 @@ Operating time from a full charge depends on your actual battery capacity.
 1. [Elecrow&#174; ThinkNode M2 Wiki](https://www.elecrow.com/wiki/ThinkNode-M2_Transceiver_Device%28Meshtastic%29_Power_By_NRF52840.html)
 2. [User Manual](https://www.elecrow.com/download/product/CIL13002M/ThinkNode-M2_User_Manual.pdf)
 3. [Datasheet](https://www.elecrow.com/download/product/CIL13002M/ThinkNode_M2_Meshtastic_Signal_Transceiver_DataSheet.pdf)
-
+4. Articles:
+    * [CNX Software](https://www.cnx-software.com/2025/05/11/thinknode-m2-esp32-s3-meshtastic-handset-features-1-3-inch-oled-display-1000-mah-battery/)
