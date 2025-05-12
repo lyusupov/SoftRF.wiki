@@ -11,9 +11,11 @@
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#wiring)
+    * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#gnss)
+    * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#sensor)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#optional-equipment)
-    * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#sensor-wiring)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#additional-information-on-thinknode-m2)
 
@@ -198,6 +200,35 @@ When air traffic situation needs attention from a pilot - the **Gizmo** makes on
 
 <br>
 
+## Wiring
+
+### GNSS
+
+ThinkNode M2|GNSS
+---|---
+GND|<p align="center">GND</p>
+3V3|<p align="center">VCC</p>
+IO 41|<p align="center">RXD</p>
+IO 40|<p align="center">TXD</p>
+IO 39|<p align="center">PPS</p>
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 9600 bps, 8N1<br>
+
+### Sensor
+
+ThinkNode M2|BMP280
+---|--- 
+3V3|<p align="center">VCC</p>
+GND|<p align="center">GND</p>
+IO 18|<p align="center">SCL</p> 
+IO 8|<p align="center">SDA</p> 
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
+
+<br>
+
 ## Battery life
 
 Current consumption from 3.7 Volt battery:
@@ -212,20 +243,6 @@ Operating time from a full charge depends on your actual battery capacity.
 <br>
 
 ## Optional equipment
-
-### Sensor wiring
-
-ThinkNode M2|BMP280
----|--- 
-3V3|<p align="center">VCC</p>
-GND|<p align="center">GND</p>
-IO18|<p align="center">SCL</p> 
-IO8|<p align="center">SDA</p> 
-
-> [!WARNING]  
-> Reported pressure altitude value may deviate from true value at any time.
-
-<br>
 
 ### SkyView
 
