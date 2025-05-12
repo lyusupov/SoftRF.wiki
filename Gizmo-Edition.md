@@ -11,7 +11,7 @@
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buzzer)
-* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#wiring)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#wiring)
     * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#gnss)
     * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#sensor)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#battery-life)
