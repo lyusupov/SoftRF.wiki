@@ -308,3 +308,4 @@ Operating time from a full charge depends on your actual battery capacity.
 3. [Datasheet](https://www.elecrow.com/download/product/CIL13002M/ThinkNode_M2_Meshtastic_Signal_Transceiver_DataSheet.pdf)
 4. Articles:
     * [CNX Software](https://www.cnx-software.com/2025/05/11/thinknode-m2-esp32-s3-meshtastic-handset-features-1-3-inch-oled-display-1000-mah-battery/)
+    * [Hackster](https://www.hackster.io/news/elecrow-s-thinknode-m2-is-a-lower-cost-successor-to-its-original-meshtastic-handheld-28bfed5b61fb)
