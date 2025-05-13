@@ -7,6 +7,8 @@
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#screen-pages)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led)
@@ -109,6 +111,18 @@ Number|Part|Qty|Picture|Source
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+
+## Quick start
+
+For the time being users of Gizmo Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+
+<br>
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 <br>
 
