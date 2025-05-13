@@ -72,6 +72,13 @@ No "bells and whistles" so far.
 
 ## Gizmo vs Midi
 
+This is a picture of [**Midi**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) and **Gizmo** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-3.jpg)
+
+<br>
+<br>
+
 Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Gizmo|
 ---|---|---
 First appearance|2023|2025
