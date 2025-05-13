@@ -283,6 +283,11 @@ Off|<p align="center">0.005 mA</p>
 
 Operating time from a full charge depends on your actual battery capacity.
 
+When battery charge level is getting low - the [**red LED**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#led) will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the system will indicate "**LOW BAT**" message on OLED display for a few seconds then will turn power off completely.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-29.jpg)
+
 <br>
 
 ## Optional equipment
