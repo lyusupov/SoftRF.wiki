@@ -45,6 +45,8 @@ The **ThinkNode M2** is an example of cutting edge technology. It contains:
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
 * 0.96" 128x64 I<sup>2</sup>C OLED display
 
+<br>
+
 ## Compatibility <sup>1</sup>
 
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -64,6 +66,8 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+<br>
+
 ## Gizmo vs Midi
 
 Edition|[Midi](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition)|Gizmo|
@@ -82,6 +86,8 @@ Buzzer||1 pc.
 USB|2.0 FS<br>`Client/Host|CH340K<br>USB to UART
 Air pressure sensor|ext. BMP280|ext. BMP280
 
+<br>
+
 ## Use cases
 
 Same that the SoftRF [**Midi Edition**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition#use-cases) has.
@@ -98,7 +104,7 @@ Author of SoftRF firmware:
 * will reject any hardware related claims associated with Elecrow&#174; ThinkNode M2 product. Ask for support from seller or manufacturer ;
 * reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M2 in the firmware at any time.
 
-For the time being ( Apr'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M2 product. However things my change over the time...<br>
+For the time being ( May'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M2 product. However things my change over the time...<br>
 If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
