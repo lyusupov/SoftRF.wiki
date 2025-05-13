@@ -7,6 +7,8 @@
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#buttons)
@@ -120,6 +122,21 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+2|SMA female to uFL adapter|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/SMA-IPEX.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AZ3TLT)<br>
+3|868 MHz SMA dipole antenna&nbsp;<sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+4|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+5|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+
+<br>
+
 ## Quick start
 
 For the time being users of Gizmo Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
@@ -167,9 +184,9 @@ To enforce power **Off** for the device at any time - press and keep holding the
 
 ### Function button
 
-- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>3</sup> <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>4</sup> <br>
 
-<sup>3</sup> - applicable when more than one aircraft is received
+<sup>4</sup> - applicable when more than one aircraft is received
 
 <br>
 
