@@ -124,6 +124,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Elecrow&#174;<br>ThinkNode M2&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode-m1_for_meshtastic_with_case.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_omLZWQ7)<br>[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m2-meshtastic-lora-signal-transceiver-powered-by-esp32-s3-with-1-3-oled-display.html)
 2|GNSS module|1|TBD|TBD
+
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
