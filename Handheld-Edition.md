@@ -142,7 +142,7 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M1 or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Elecrow&#174;<br>ThinkNode M1&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/wiki/assets/images/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840/ThinkNode-M1-A.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_om4b5P3)&nbsp;[2](https://s.click.aliexpress.com/e/_ol0ZFFT)<br>[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m1-meshtastic-lora-signal-transceiver-powered-by-nrf52840-with-154-screen-support-gps.html)
+1|Elecrow&#174;<br>ThinkNode M1&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/wiki/assets/images/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840/ThinkNode-M1-A.webp)|[AliExpress 1](https://s.click.aliexpress.com/e/_om4b5P3)&nbsp;[2](https://s.click.aliexpress.com/e/_ol0ZFFT)<br>[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m1-meshtastic-lora-signal-transceiver-powered-by-nrf52840-with-154-screen-support-gps.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
