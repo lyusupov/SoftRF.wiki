@@ -51,7 +51,7 @@ No "bells and whistles" so far.
 
 ## Nano vs UAV
 
-Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano|
+Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|
 ---|---|---
 First appearance|2017|2025
 Manufacturer|you|RadioMaster
