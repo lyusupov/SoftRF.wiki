@@ -1,11 +1,12 @@
 <img src="https://www.radiomasterrc.com/cdn/shop/files/05_b88ac8e6-7ce5-497f-96a9-2761cd12316f_1800x1800.jpg" width="600">
 
-* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#compatibility-3)
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#compatibility-1)
 * [Nano vs UAV](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#nano-vs-uav)
-* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#screen-pages)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#settings)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#additional-information-on-radiomaster-xr1) 
 
 <br>
@@ -50,7 +51,15 @@ No "bells and whistles" so far.
 
 ## Nano vs UAV
 
-TBD
+Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano|
+---|---|---
+First appearance|2017|2025
+Manufacturer|you|RadioMaster
+SoC|Espressif<br>ESP8266 or ESP32|Espressif<br>ESP32-C3
+Flash memory|2 MB (ESP8266)<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>4 MB (ESP32)|4 MB
+sub-1GHz radio|Nordic nRF905<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>Semtech SX1276|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+LED|1 pc.|1 pc.
+Buttons|2 pcs.|1 pc.
 
 <br>
 
@@ -81,6 +90,18 @@ Number|Part|Qty|Picture|Source
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+
+## Quick start
+
+For the time being users of Nano Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+
+<br>
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 <br>
 
