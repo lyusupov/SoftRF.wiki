@@ -18,10 +18,10 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 The **Nano** is based upon third-party's hardware - [**RadioMaster&#174; XR1**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
 
 ![](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/10_d9fe5e8e-f698-4545-a665-3147b5065c8c_480x480.jpg)
+
 <img src="https://cdn.shopify.com/s/files/1/0609/8324/7079/files/09_dd73355f-ff71-4d14-ad4a-726095252696.jpg">
 
-<br>
-<br>
+<br><br>
 
 The **RadioMaster&#174; XR1** is an example of cutting edge technology. It contains:
 * Espressif ESP32-C3 SoC ;
