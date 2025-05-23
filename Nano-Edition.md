@@ -17,9 +17,10 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Nano** is based upon third-party's hardware - [**RadioMaster&#174; XR1**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="" width="600">
 ![](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/10_d9fe5e8e-f698-4545-a665-3147b5065c8c_480x480.jpg)
+<img src="https://cdn.shopify.com/s/files/1/0609/8324/7079/files/09_dd73355f-ff71-4d14-ad4a-726095252696.jpg">
 
+<br>
 <br>
 
 The **RadioMaster&#174; XR1** is an example of cutting edge technology. It contains:
@@ -108,4 +109,5 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 ## Additional information on RadioMaster XR1
 
 1. [RadioMaster&#174; XR1 product page](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
-2. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
+2. [User Manual](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/XR1.pdf)
+3. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
