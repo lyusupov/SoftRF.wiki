@@ -22,7 +22,7 @@ Below is a complete description of older SoftRF **UAV Edition** design which is 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-hookup.jpg)
 
-SoftRF is using a wired connection to autopilot in order to pick current position and time stamp. MAVLINK 1.0 datalink protocol is involved.<br>
+SoftRF  **UAV Edition** uses a wired connection to autopilot in order to pick current position and time stamp. MAVLINK 1.0 datalink protocol is involved.<br>
 It does also supply received air traffic data to an ADS-B capable AP,
 such as Pixhawk.<br>
 
