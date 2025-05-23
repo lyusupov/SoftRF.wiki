@@ -1,3 +1,14 @@
+> [!TIP] 
+> **UPDATE**<br>
+>
+> The SoftRF **UAV Edition** device described on this page  was first introduced in **2017**.<br>
+> Today, in **2025**, there is a new [**Nano Edition**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) design available. It is way more advanced than the the previous one.
+
+[<img src="https://www.radiomasterrc.com/cdn/shop/files/05_b88ac8e6-7ce5-497f-96a9-2761cd12316f_1800x1800.jpg" width="300">](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)<br>
+Below is a complete description of older SoftRF **UAV Edition** design which is still available on the market.
+
+***
+
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV-BOM)
 * [Wiring and pin-out](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
 * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
