@@ -1,4 +1,4 @@
-<img src="https://www.radiomasterrc.com/cdn/shop/files/09_7f5cb4e6-1395-4b15-8d3d-a9fdc501179c_1800x1800.jpg" width="600">
+<img src="https://www.radiomasterrc.com/cdn/shop/files/05_b88ac8e6-7ce5-497f-96a9-2761cd12316f_1800x1800.jpg" width="600">
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#compatibility-3)
 * [Nano vs UAV](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#nano-vs-uav)
@@ -6,6 +6,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#additional-information-on-radiomaster-xr1) 
 
 <br>
 
@@ -15,7 +16,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <br>
 The **Nano** is based upon third-party's hardware - [**RadioMaster&#174; XR1**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.radiomasterrc.com/cdn/shop/files/RP1-2.4_900_1800x1800.png" width="600">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="" width="600">
+![](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/10_d9fe5e8e-f698-4545-a665-3147b5065c8c_480x480.jpg)
 
 <br>
 
@@ -75,9 +77,15 @@ If you have issues with bringing up your new RadioMaster&#174; XR1 or just not h
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|RadioMaster&#174;<br>XR1&nbsp;<sup>2</sup>|1|![](https://www.radiomasterrc.com/cdn/shop/files/03_605c14f5-8d54-49b2-8591-2a8eef4cf602_1800x1800.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_omLZWQ7)<br>[RadioMaster&nbsp;Store](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
+1|RadioMaster&#174;<br>XR1&nbsp;<sup>2</sup>|1|![](https://www.radiomasterrc.com/cdn/shop/files/RP1-2.4_900_1800x1800.png)|[AliExpress 1](https://www.aliexpress.com/item/1005008449852662.html)<br>[RadioMaster&nbsp;Store](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)<br>[Banggood](https://www.banggood.com/custlink/mDm8sKupjB?title=XR1)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
 <br>
+
+## Additional information on RadioMaster XR1
+
+1. [RadioMaster&#174; XR1 product page](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
+
+
