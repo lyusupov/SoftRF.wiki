@@ -77,7 +77,7 @@ If you have issues with bringing up your new RadioMaster&#174; XR1 or just not h
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|RadioMaster&#174;<br>XR1&nbsp;<sup>2</sup>|1|![](https://www.radiomasterrc.com/cdn/shop/files/RP1-2.4_900_1800x1800.png)|[AliExpress 1](https://www.aliexpress.com/item/1005008449852662.html)<br>[RadioMaster&nbsp;Store](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)<br>[Banggood](https://www.banggood.com/custlink/mDm8sKupjB?title=XR1)
+1|RadioMaster&#174;<br>XR1&nbsp;<sup>2</sup>|1|![](https://www.radiomasterrc.com/cdn/shop/files/RP1-2.4_900_1800x1800.png)|[AliExpress 1](https://s.click.aliexpress.com/e/_oDLR2Xc)&nbsp;[2](https://www.aliexpress.com/item/1005008449852662.html)<br>[RadioMaster&nbsp;Store](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)<br>[Banggood](https://www.banggood.com/custlink/mDm8sKupjB?title=XR1)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
