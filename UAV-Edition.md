@@ -1,7 +1,11 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/UAV-BOM)
 * [Wiring and pin-out](https://github.com/lyusupov/ESP32-NODEMCU-ADAPTER)
 * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
+* [Hookup](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition#hookup)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition#settings)
+* [Success stories](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition#success-stories)
 
+<br>
 
 ## Hookup
 
