@@ -3,14 +3,16 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/tree/master/case/UAV)
 
 
-Hookup:
+## Wiring
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-hookup.jpg)
 
 SoftRF is using a wired connection to autopilot in order to pick current position and time stamp. MAVLINK 1.0 datalink protocol is involved.<br>
 It does also supply received air traffic data to an ADS-B capable AP,
 such as Pixhawk.<br>
- 
+
+## Settings
+
 Please, make sure your autopilot is configured in Mission Planner as explained in this page:<br>
 [http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
 
@@ -31,3 +33,9 @@ This picture is an illustration for RX capability of the SoftRF-UAV:<br>
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/uav-rx-MP.JPG)
+
+<br>
+
+## Success stories
+
+1. [Ardupilot.org thread](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
