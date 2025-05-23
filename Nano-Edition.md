@@ -87,5 +87,4 @@ Number|Part|Qty|Picture|Source
 ## Additional information on RadioMaster XR1
 
 1. [RadioMaster&#174; XR1 product page](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
-
-
+2. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
