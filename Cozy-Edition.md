@@ -11,6 +11,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#buttons)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#bluetooth-le)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#enclosure)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition#optional-equipment)
@@ -184,6 +185,47 @@ Button(s)|Function
 USER|press and keep holding USER button for 2-3 seconds to turn the unit **Off**<br><br><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Cozy-4.jpg" width="300">
 RESET (once)| reboot the device
 RESET (twice)|enter into bootloader mode
+
+<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Cozy Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
 
 <br>
 
