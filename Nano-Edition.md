@@ -110,4 +110,5 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 1. [RadioMaster&#174; XR1 product page](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
 2. [User Manual](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/XR1.pdf)
-3. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
+3. [ExpressLRS on GitHub](https://github.com/ExpressLRS/ExpressLRS)
+4. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
