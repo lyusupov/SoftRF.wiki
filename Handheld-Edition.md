@@ -306,6 +306,7 @@ This is a list of mobile applications that are known good to operate with the **
 * [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
 * [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 * [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
 
 For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
 
