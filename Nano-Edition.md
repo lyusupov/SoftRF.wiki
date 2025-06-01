@@ -59,6 +59,7 @@ Manufacturer|you|RadioMaster
 SoC|Espressif<br>ESP8266 or ESP32|Espressif<br>ESP32-C3
 Flash memory|2 MB (ESP8266)<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>4 MB (ESP32)|4 MB
 sub-1GHz radio|Nordic nRF905<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>Semtech SX1276|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz antenna|external, SMA|external, IPEX-1 ( U.FL )
 LED|1 pc.|1 pc.
 Buttons|2 pcs.|1 pc.
 
