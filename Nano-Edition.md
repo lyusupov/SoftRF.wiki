@@ -57,8 +57,11 @@ No "bells and whistles" so far.
 
 This is a picture of [**UAV**](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition) and **Nano** Editions, side by side.
 
+<br>
+
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-2.jpg" width="600">
 
+<br>
 <br>
 <br>
 
