@@ -1,4 +1,7 @@
-<img src="https://www.radiomasterrc.com/cdn/shop/files/05_b88ac8e6-7ce5-497f-96a9-2761cd12316f_1800x1800.jpg" width="600">
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)
+<!--<img src="https://www.radiomasterrc.com/cdn/shop/files/05_b88ac8e6-7ce5-497f-96a9-2761cd12316f_1800x1800.jpg" width="600">-->
+
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#compatibility-1)
 * [Nano vs UAV](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#nano-vs-uav)
@@ -51,6 +54,13 @@ No "bells and whistles" so far.
 <br>
 
 ## Nano vs UAV
+
+This is a picture of [**UAV**](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition) and **Nano** Editions, side by side.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-2.jpg" width="600">
+
+<br>
+<br>
 
 Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|
 ---|---|---
