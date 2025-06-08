@@ -118,6 +118,12 @@ For the time being users of Nano Edition should [build and install the SoftRF fi
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
+### Default settings
+
+Mode|Protocol|Aircraft type
+---|---|---
+UAV|ADS-L|UAV
+
 <br>
 
 ## Additional information on RadioMaster XR1
