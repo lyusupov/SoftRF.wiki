@@ -8,6 +8,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#optional)
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#wiring)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#settings)
@@ -108,6 +109,15 @@ Number|Part|Qty|Picture|Source
 
 <!--<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>-->
+
+### Optional
+
+In order to install the SoftRF **WebTop Serial** firmware into the "Serial WiFi adapter" at first time - you will need to utilize a USB to serial converter. 
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
+3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_etzIe7)
 
 <br>
 
