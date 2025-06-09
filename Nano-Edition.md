@@ -8,6 +8,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#required)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#wiring)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#settings)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#additional-information-on-radiomaster-xr1) 
@@ -108,10 +109,28 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+## Wiring
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-4.jpg)
+
+<br>
+
+Data protocol|Baud rate
+---|---
+MAVLINK 1|57600
+
+<br>
+
 ## Quick start
 
 For the time being users of Nano Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 
+**RadioMaster&#174; XR1** comes with pre-installed [**ExpressLRS**](https://github.com/ExpressLRS/ExpressLRS) firmware.<br>
+One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterwards.
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-3.jpg" width="800">
+
+<br>
 <br>
 
 ## Settings
@@ -120,7 +139,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ### Default settings
 
-Mode|Protocol|Aircraft type
+Mode|Radio protocol|Aircraft type
 ---|---|---
 UAV|ADS-L|UAV
 
