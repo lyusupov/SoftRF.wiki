@@ -11,6 +11,8 @@
 * [Wiring](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#wiring)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#settings)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#led)
+* [Button](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#button)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition#additional-information-on-radiomaster-xr1) 
 
 <br>
@@ -145,10 +147,21 @@ UAV|ADS-L|UAV
 
 <br>
 
+## LED
+
+RGB LED gets lit with steady green color to indicate device power on status.
+
+## Button
+
+When unit is **Off**:<br>
+- press, keep holding and release the button after power up to enter into `Espressif Service Mode`.
+
+<br>
+
 ## Additional information on RadioMaster XR1
 
 1. [RadioMaster&#174; XR1 product page](https://www.radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver)
 2. [User Manual](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/XR1.pdf)
 3. [ExpressLRS on GitHub](https://github.com/ExpressLRS/ExpressLRS)
 4. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
-5. [Ardupilot.org thread](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
+5. [SoftRF UAV Edition thread on Ardupilot.org forum](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
