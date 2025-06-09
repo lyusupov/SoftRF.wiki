@@ -127,7 +127,7 @@ Number|Part|Qty|Picture|Source
 
 Data protocol|Baud rate
 ---|---
-MAVLINK 1|57600
+MAVLink 1.0|57600
 
 <br>
 
