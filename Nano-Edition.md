@@ -151,7 +151,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 Mode|Radio protocol|Aircraft type
 ---|---|---
-UAV|ADS-L|UAV
+UAV|EASA ADS-L|UAV
 
 <br>
 
