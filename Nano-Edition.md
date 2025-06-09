@@ -112,12 +112,10 @@ Number|Part|Qty|Picture|Source
 
 ### Optional
 
-In order to install the SoftRF **WebTop Serial** firmware into the "Serial WiFi adapter" at first time - you will need to utilize a USB to serial converter. 
-
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
-3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](http://s.click.aliexpress.com/e/_etzIe7)
+3|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_okiKpoe)
 
 <br>
 
