@@ -156,6 +156,9 @@ RGB LED gets lit with steady green color to indicate device power on status.
 When unit is **Off**:<br>
 - press, keep holding and release the button after power up to enter into `Espressif Service Mode`.
 
+When unit is **On**:<br>
+- any button press has no effect.
+
 <br>
 
 ## Additional information on RadioMaster XR1
