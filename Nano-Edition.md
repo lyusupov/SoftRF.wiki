@@ -133,7 +133,7 @@ MAVLink 1.0|57600
 
 ## Quick start
 
-For the time being users of Nano Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+For the time being users of **Nano Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 
 **RadioMaster&#174; XR1** comes with pre-installed [**ExpressLRS**](https://github.com/ExpressLRS/ExpressLRS) firmware.<br>
 One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterwards.
