@@ -144,7 +144,7 @@ One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterw
 <br>
 <br>
 
-This is an example of good looking SoftRF **Nano Edition** WebUI status page:
+This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-5.jpg" width="800">
 
@@ -152,7 +152,7 @@ This is an example of good looking SoftRF **Nano Edition** WebUI status page:
 <br>
 <br>
 
-If a signal from local air traffic is received - it gets displayed in the **Mission Planner**:
+When a signal is received from local air traffic, a corresponding icon is displayed in the **Mission Planner**:
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-6.jpg" width="800">
 
@@ -167,7 +167,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 Mode|Radio protocol|Aircraft type
 ---|---|---
-UAV|EASA ADS-L|UAV
+UAV|[**EASA ADS-L**](https://www.easa.europa.eu/en/downloads/137503/en) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|UAV
 
 <br>
 
