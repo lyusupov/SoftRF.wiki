@@ -119,7 +119,7 @@ Your aircraft type.
 
 ### Volume
 
-Control for volume level of [**Standalone Edition**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition)'s built-in speaker.
+Control for volume level of built-in speaker / buzzer available on some SoftRF Edition's, such as [**Standalone**](https://github.com/lyusupov/SoftRF/wiki/Standalone-Edition) , [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) , [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) and [**Gizmo**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition)
 
 &nbsp;&nbsp;&nbsp;&nbsp; **Loud** <br>
 &nbsp;&nbsp;&nbsp;&nbsp; **Low** <sup>9</sup><br>
