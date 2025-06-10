@@ -142,6 +142,22 @@ One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterw
 
 <br>
 <br>
+<br>
+
+This is an example of good looking SoftRF **Nano Edition** WebUI status page:
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-5.jpg" width="800">
+
+<br>
+<br>
+<br>
+
+If a signal from local air traffic is received - it gets displayed in the **Mission Planner**:
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-6.jpg" width="800">
+
+<br>
+<br>
 
 ## Settings
 
