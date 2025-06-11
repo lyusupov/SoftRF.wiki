@@ -169,6 +169,9 @@ Mode|Radio protocol|Aircraft type
 ---|---|---
 UAV|[**EASA ADS-L**](https://www.easa.europa.eu/en/downloads/137503/en) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|UAV
 
+> [!IMPORTANT]  
+> Default radio protocol setting for the **Nano Edition** is **ADS-L**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
+
 <br>
 
 ## LED
