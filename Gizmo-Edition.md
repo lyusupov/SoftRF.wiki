@@ -45,7 +45,7 @@ The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode 
 The **ThinkNode M2** is an example of cutting edge technology. It contains:
 * Espressif ESP32-S3FN8 SoC ;
 * Semtech SX1262 Long Range Low Power RF Transceiver ;
-* 0.96" 128x64 I<sup>2</sup>C OLED display
+* 1.3" 128x64 I<sup>2</sup>C OLED display
 
 <br>
 
