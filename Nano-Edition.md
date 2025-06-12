@@ -112,6 +112,8 @@ Number|Part|Qty|Picture|Source
 
 ### Optional
 
+The clip and adapter are not required for daily use but can make sense for firmware recovery & troubleshooting.
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
@@ -133,10 +135,17 @@ MAVLink 1.0|57600
 
 ## Quick start
 
-For the time being users of **Nano Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+1. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32C3/SoftRF) and unzip the archive ; <br>
+<!--For the time being users of **Nano Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.-->
 
-**RadioMaster&#174; XR1** comes with pre-installed [**ExpressLRS**](https://github.com/ExpressLRS/ExpressLRS) firmware.<br>
-One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterwards.
+> [!IMPORTANT]  
+> **Nano Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+
+2. **RadioMaster&#174; XR1** comes with pre-installed [**ExpressLRS**](https://github.com/ExpressLRS/ExpressLRS) firmware.<br>
+One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterwards.<br>
+Apply **SoftRF.ino.bin** firmware file taken from the ZIP above ;
+
+<br>
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-3.jpg" width="800">
 
@@ -144,6 +153,13 @@ One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterw
 <br>
 <br>
 
+3. Move your **Nano** and autopilot into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
+
+4. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br>
+
+5. Open up a browser then proceed to this URL: _http://192.168.1.1_ <br>
 This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-5.jpg" width="800">
@@ -152,7 +168,7 @@ This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 <br>
 <br>
 
-When a signal is received from local air traffic, a corresponding icon is displayed in the **Mission Planner**:
+6. When a signal is received from local air traffic, a corresponding icon is displayed in the **Mission Planner**:
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-6.jpg" width="800">
 
