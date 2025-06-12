@@ -158,9 +158,40 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-TBD
+1. Connect the **Gizmo** device to a PC with bundled Type-C USB cable. Power it up by button press ;
+
+2. Open up [**Meshtastic Flasher**](https://flasher.meshtastic.org) website in either **Chrome** or **Edge** browser ;
+
+3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32C3/SoftRF/) ;
+
+4. Select `ThinkNode M2` target and custom firmware file as follows :
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-4.jpg" width="800">
 
 <br>
+<br>
+
+5. Complete the firmware installation procedure ;
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-5.jpg" width="800">
+
+<br>
+
+6. Move your **Gizmo** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby ;
+
+7. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br>
+
+8. Use a browser and proceed to this URL: _http://192.168.1.1_ ;
+
+9. A page like this should come up:<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)
+
+<br>
+<br>
+
 
 ## Settings
 
