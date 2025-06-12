@@ -162,7 +162,7 @@ Number|Part|Qty|Picture|Source
 
 2. Open up [**Meshtastic Flasher**](https://flasher.meshtastic.org) website in either **Chrome** or **Edge** browser ;
 
-3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32C3/SoftRF/) ;
+3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ;
 
 4. Select `ThinkNode M2` target and custom firmware file as follows :
 
