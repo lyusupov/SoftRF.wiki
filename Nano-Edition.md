@@ -166,6 +166,11 @@ This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 
 <br>
 <br>
+
+> [!IMPORTANT]  
+> In order to succeed, your autopilot has to be configured in [**Mission Planner**](https://github.com/ArduPilot/MissionPlanner) as explained on this page:<br>
+> [http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
+
 <br>
 
 6. When a signal is received from local air traffic, a corresponding icon is displayed in the **Mission Planner**:
