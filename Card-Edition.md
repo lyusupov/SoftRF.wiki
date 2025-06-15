@@ -277,6 +277,7 @@ These Bluetooth LE services are available:
 
 This is a list of mobile applications that are known good to operate with the **Card Edition** over Bluetooth LE:
 * [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
 * [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
 * [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
