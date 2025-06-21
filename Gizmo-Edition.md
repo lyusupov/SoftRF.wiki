@@ -358,3 +358,4 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 4. Articles:
     * [CNX Software](https://www.cnx-software.com/2025/05/11/thinknode-m2-esp32-s3-meshtastic-handset-features-1-3-inch-oled-display-1000-mah-battery/)
     * [Hackster](https://www.hackster.io/news/elecrow-s-thinknode-m2-is-a-lower-cost-successor-to-its-original-meshtastic-handheld-28bfed5b61fb)
+5. [Unboxing Elecrow ThinkNode M1 & M2 video](https://www.youtube.com/watch?v=dA7PuCYg9oc)
