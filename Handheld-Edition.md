@@ -372,3 +372,4 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 2. [User Manual](https://www.elecrow.com/download/product/CIL12901M/ThinkNode-M1_User_Manual.pdf)
 3. [Datasheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
 4. [Reddit thread](https://www.reddit.com/r/meshtastic/comments/1kgo1n4/elecrow_thinknode_m1_arrived_some_impressions/)
+5. [Unboxing Elecrow ThinkNode M1 & M2 video](https://www.youtube.com/watch?v=dA7PuCYg9oc)
