@@ -103,21 +103,27 @@ A copy of the APK file is [shared over **Google Drive**](https://drive.google.co
     * Static
 
     An attempt to set any of these types causes **the tool to no longer enter into basic settings menu**.<br>
-    Apply [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) together with USB or [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select an aircraft type other than listed above, then resume use of the **SoftRF Tool** app.
+    Apply [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) together with USB or [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select an aircraft type other than listed above, then resume use of the **SoftRF Tool** app.<br>
+One can try out [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) application as an alternative.
 
 2. Selection of these aircraft types
     * Jet
     * Parachute
 
-    is not available with the **SoftRF Tool** app. If you need them - use [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html).<br>
+    is not available with the **SoftRF Tool** app. If you need them - use
+    * [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html), or
+    * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 3. Selection of these radio protocols
     * ADS-L
     * PRoL (APRS via LoRa)
 
-    is not available with the **SoftRF Tool** app. If you need them - use [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html).<br>
+    is not available with the **SoftRF Tool** app. If you need them - use
+    * [**SoftRF online Basic tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) , or
+    * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
-4. The **SoftRF Tool** version 1.2 is currently out of sync with [SoftRF settings API](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h). It makes an unwanted reset of aircraft database selector into "OFF" state while in use with SoftRF **Badge** firmware version 1.5 or higher.<br><!--See [this issue report](https://github.com/lyusupov/SoftRF/issues/175#issuecomment-2463867037) for details.<br>-->Use [**SoftRF online UI tool**](http://soaringweather.no-ip.info/SoftRF/ui.html) together with [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select a proper aircraft database setting.
+4. The **SoftRF Tool** version 1.2 is currently out of sync with [SoftRF settings API](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h). It makes an unwanted reset of aircraft database selector into "OFF" state while in use with SoftRF **Badge** firmware version 1.5 or higher.<br><!--See [this issue report](https://github.com/lyusupov/SoftRF/issues/175#issuecomment-2463867037) for details.<br>-->Use [**SoftRF online UI tool**](http://soaringweather.no-ip.info/SoftRF/ui.html) together with [**Web Bluetooth LE Terminal**](https://loginov-rocks.github.io/Web-Bluetooth-Terminal/) to select a proper aircraft database setting.<br>
+One can try out [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) application as an alternative.
 
 5. The tool may fail to read/write settings from/to a device connected by USB cable.<br> Try to disconnect and reconnect again - this typically does the trick.
 
