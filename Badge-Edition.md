@@ -459,7 +459,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 
 1. [LilyGO&#174; product info](https://www.lilygo.cc/products/t-echo-nrf52840)
 2. LilyGO&#174; T-Echo [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo)
-3. [Schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Echo/blob/main/T-Echo_Schematic.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+3. [Schematics](https://github.com/Xinyuan-LilyGO/T-Echo/blob/main/schematic/T-Echo_Schematic.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 4. LilyGO&#174; videos on:<br>
     * Twitter: [1](https://twitter.com/lilygo9/status/1383323118756712457) , [2](https://twitter.com/lilygo9/status/1399289337997529089) , [3](https://twitter.com/lilygo9/status/1400454056246616070)<br>
     * YouTube: [1](https://www.youtube.com/watch?v=1Gyg51ySmrI)
