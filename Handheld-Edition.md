@@ -310,6 +310,7 @@ This is a list of mobile applications that are known good to operate with the **
 * [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
 * [FlySkyHy](https://flyskyhy.com/)
 * [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
 
 For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
 
