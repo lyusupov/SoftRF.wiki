@@ -149,7 +149,7 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition.-Q
 
 ## Settings
 
-[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).

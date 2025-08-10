@@ -179,7 +179,7 @@ Number|Part|Qty|Picture|Source
 
 ## Settings
 
-[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://play.google.com/store/apps/details?id=com.dda.softrftool)
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Handheld-3.jpg)
 
