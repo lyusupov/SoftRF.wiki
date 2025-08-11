@@ -11,7 +11,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#settings)
 * [Knob](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#knob)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buttons)
-* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition##gnss-switch)
+* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#gnss-switch)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buzzer)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#display-care)
