@@ -1,0 +1,222 @@
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-1.jpg)
+
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#compatibility-3)
+* [Airventure vs Handheld and Gizmo](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#airventure-vs-handheld)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#screen-pages)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#settings)
+* [Knob](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#knob)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buttons)
+* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition##gnss-switch)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#leds)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buzzer)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#display-care)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#additional-information-on-thinknode-m5)
+
+<br>
+
+**Airventure Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+
+The **Airventure** is a synergy of two leading edge technologies in one miniature unit:
+1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
+2) [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) air traffic visualization engine for an e-Paper display.  
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Airventure** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M5**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.elecrow.com/media/wysiwyg/products/2025/ILM13205D/size_of_Thinknode_M5.jpg" width="600">
+
+
+**ThinkNode M5** is:
+* a multipurpose ,
+* DIY-friendly ,
+* low power ,
+* lightweight
+
+\- LoRaWAN GNSS assets tracker board.<br>
+<br>
+The **ThinkNode M5** is an example of cutting edge technology. It contains:
+* Espressif ESP32-S3FN8 SoC ;
+* Semtech SX1262 Long Range Low Power RF Transceiver ;
+* Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* GooDisplay® 1.54" SPI e-Paper display with backlight.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-2.jpg)
+
+<br>
+
+## Compatibility <sup>1</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V7|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to feel the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+<br>
+
+## Airventure vs Handheld
+
+TBD
+
+<br>
+
+## Screen pages
+
+There are four different screens available:
+* [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
+* [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
+
+You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#function-button) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-8.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-7.jpg)
+:---:|:---:|:---:|:---:
+
+<br>
+
+## Disclaimer
+
+SoftRF firmware for Airventure Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+* sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+* they may arbitrary change schematics and electronic components from one batch to the next one.
+
+Author of SoftRF firmware:
+* will reject any hardware related claims associated with Elecrow&#174; ThinkNode M5 product. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M5 in the firmware at any time.
+
+For the time being ( Aug'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M5 product. However things my change over the time...<br>
+If you have issues with bringing up your new Elecrow&#174; ThinkNode M5 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Elecrow&#174;<br>ThinkNode M5&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode_m5_1.jpg)|[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m5-meshtastic-lora-signal-transceiver-esp32-s3-1-54-screen-gps-function.html)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+<br>
+
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<br>
+
+## Knob
+
+The knob has two features:
+1) it connects or disconnects battery terminal(s) to turn the device `On` or `Off`
+2) it helps to adjust brightness of e-Paper display backlight
+
+> [!IMPORTANT]  
+> When you've turned the device `Off`  by the knob and then turn it `On` afterwards, please, be aware that:<br>
+> 1. `real time clock` (RTC) data will be cleared. UTC time will remain unset until very first positive GNSS fix<br>
+> 2. expect to wait an extended time _(also known as **cold start** time)_ to get very first GNSS fix
+
+<br>
+
+## Buttons
+
+<img src="https://github.com/user-attachments/assets/c7447e9c-2c0f-44e8-8726-244c20145d87" width="800">
+
+<br>
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Handheld-6.jpg)
+
+<br>
+
+### Function button
+
+When unit is in **Sleep**:<br>
+- press and release Function button to turn the unit **On**.
+
+<!--
+> [!IMPORTANT]
+> The button press may not wake the **Airventure** device up from sleep if the main battery is deeply discharged. It is recommended to charge it up for at least one hour by a USB charger, then retry.
+-->
+
+When unit is **On**:<br>
+- press and release Function button to cycle between display view modes, or
+- press and release Function button 2 times to toggle display backlight On/Off, or
+- press and keep holding Function button for 2-3 seconds to put the unit into **Sleep**.
+
+### Page button
+
+- **Radar** view - cycle between zoom levels <br>
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <br>
+
+### Reset button
+
+- press and release reset button one time to restart the SoftRF unit, or
+- press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+
+## GNSS switch
+
+The switch controls power supply for built-in GNSS receiver component.
+
+> [!WARNING]  
+> SoftRF firmware will not operate properly when the GNSS feature is turned OFF.<br>
+> Please, make sure that the switch is in ON position all the time.
+
+## LEDs
+
+When unit is **On**:<br>
+
+* steady red LED indicates unit power on status ;
+* flashing red LED indicates low battery charge level.
+
+When unit is **Off**:<br>
+
+* red LED indicates charging status.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.<br>
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
+When air traffic situation needs attention from a pilot - the **Airventure** makes one tone beep.
+
+<br>
+
+## Display care
+
+For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
+
+<br>
+
+## Additional information on ThinkNode M5
+
+1. [Elecrow&#174; ThinkNode M5 Wiki](https://www.elecrow.com/wiki/ThinkNode_M5_Meshtastic_LoRa_Signal_Transceiver_ESP32-S3.html)
+2. [User Manual](https://www.elecrow.com/download/product/ILM13205D/ThinkNode_M5_User_Manual.pdf)
+
