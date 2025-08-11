@@ -13,7 +13,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#settings)
 * [Knob](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#knob)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buttons)
-* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition##gnss-switch)
+* [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#gnss-switch)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#buzzer)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#bluetooth-le)
