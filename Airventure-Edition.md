@@ -192,8 +192,7 @@ When unit is **On**:<br>
 
 ### Reset button
 
-- press and release reset button one time to restart the SoftRF unit, or
-- press and release reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
+Press and release reset button one time to restart the SoftRF unit
 
 ## GNSS switch
 
