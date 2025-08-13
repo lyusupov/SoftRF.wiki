@@ -10,6 +10,7 @@
     * [ESP32‐C3 upgrade](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C3-upgrade-for-Standalone-Edition)
     * [ESP32‐C6 upgrade](https://github.com/lyusupov/SoftRF/wiki/ESP32%E2%80%90C6-upgrade-for-Standalone-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [**Pico 2W** (RP2350) upgrade](https://github.com/lyusupov/SoftRF/wiki/Pico-2W-(RP2350)-upgrade-for-Standalone-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [**Lyra** (RK3506) upgrade](https://github.com/lyusupov/SoftRF/wiki/Luckfox-Lyra-(RK3506)-upgrade-for-Standalone-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
 
