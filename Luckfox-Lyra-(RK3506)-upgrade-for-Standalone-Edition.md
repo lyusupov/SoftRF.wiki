@@ -27,26 +27,26 @@ Number|Part|Qty|Picture|Source
 
 NodeMCU|Lyra|BMx280 sensor|Function
 --|--|--|--
-D0|2||RADIO BUSY
-D1|13||LED ring
-D2|15||RADIO RESET
-D3|1||GNSS RxD
-D4|20|SDA|
-&nbsp;|21|SCL|
+D0|RMIO 12||RADIO BUSY
+D1|RMIO 4||LED ring
+D2|RMIO 2||RADIO RESET
+D3|RMIO 1||GNSS RxD
+D4|RMIO 27|SDA|
+&nbsp;|RMIO 26|SCL|
 &nbsp;|3V3(OUT)|VCC|
 &nbsp;|GND|GND|
 3V3|3V3(OUT)||
 GND|GND||
-D5|10||RADIO SCK
-D6|12||RADIO MISO
-D7|11||RADIO MOSI
-D8|3||RADIO SLAVE SELECT
-RxD|5||UART RxD
-TxD|4||UART TxD
+D5|RMIO 7||RADIO SCK
+D6|RMIO 5||RADIO MISO
+D7|RMIO 6||RADIO MOSI
+D8|RMIO 13||RADIO SLAVE SELECT
+RxD|RMIO 23||UART RxD
+TxD|RMIO 22||UART TxD
 GND|GND||
 3V3|3V3(OUT)||
-SD3|9||buzzer
-SD2|0||GNSS TxD (optional)
+SD3|RMIO 8||buzzer
+SD2|RMIO 0||GNSS TxD (optional)
 
 <br>
 
@@ -76,5 +76,7 @@ This adapter has a nice fit to the Standalone Edition board.
 
 1. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#first-time-firmware-installation-procedure)
 2. Open up the **SoftRF** WebUI status page to inspect if everything is doing good
+
+<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-1.jpg)
