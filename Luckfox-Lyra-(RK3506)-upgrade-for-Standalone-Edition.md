@@ -1,0 +1,80 @@
+Use of a Luckfox Lyra together with SoftRF **Standalone Edition** is possible by means of an adapter board.
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-3.jpg)
+
+<br>
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+1|Luckfox Lyra|1|![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra/Luckfox-Lyra-1-550x550w.jpg)|[AliExpress](https://aliexpress.com/item/1005008264476560.html)<br>[Luckfox Store](https://www.luckfox.com/Luckfox-Lyra?ci=681)
+2|1x40 female header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/f1x40.jpg)|Local
+3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+<br>
+
+## Wiring
+
+> [!TIP]
+> For the purpose of this document it was most time efficient to make the adapter with use of a prototype board.<br>
+> We will be happy to see a volunteer who will design a PCB for the adapter then share it's Gerber files to public.
+> PCB needs few days to wait _(manufacturing)_ but takes less time **and skills** to solder.
+
+<br>
+
+NodeMCU|Lyra|BMx280 sensor|Function
+--|--|--|--
+D0|2||RADIO BUSY
+D1|13||LED ring
+D2|15||RADIO RESET
+D3|1||GNSS RxD
+D4|20|SDA|
+&nbsp;|21|SCL|
+&nbsp;|3V3(OUT)|VCC|
+&nbsp;|GND|GND|
+3V3|3V3(OUT)||
+GND|GND||
+D5|10||RADIO SCK
+D6|12||RADIO MISO
+D7|11||RADIO MOSI
+D8|3||RADIO SLAVE SELECT
+RxD|5||UART RxD
+TxD|4||UART TxD
+GND|GND||
+3V3|3V3(OUT)||
+SD3|9||buzzer
+SD2|0||GNSS TxD (optional)
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Standalone-RP2350-4.jpg)
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-4.jpg)
+
+<br>
+
+> [!TIP]
+> The Luckfox Lyra [pinout was chosen to be compatible](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition#alternative-hardware-option) with:
+> * [WaveShare Pico-LoRa-SX1262-868M](https://www.waveshare.com/wiki/Pico-LoRa-SX1262-868M) sub-1GHz ISM band radio daughter board ;<br>
+> * [WaveShare Pico-GPS-L76B](https://www.waveshare.com/wiki/Pico-GPS-L76B) GNSS daughter board ;<br>
+> * [WaveShare Pico Environment Sensor](https://www.waveshare.com/wiki/Pico-Environment-Sensor) module.<br>
+>
+> This means that the same **SoftRF firmware binary** that is targeted for the Luckfox Lyra with the adapter to Standalone Edition may (or may not) be used with the WaveShare products as well.
+
+## Assembly
+
+This adapter has a nice fit to the Standalone Edition board.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-2.jpg)
+
+<br>
+
+## Software installation procedure
+
+1. Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#first-time-firmware-installation-procedure)
+2. Open up the **SoftRF** WebUI status page to inspect if everything is doing good
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-1.jpg)
