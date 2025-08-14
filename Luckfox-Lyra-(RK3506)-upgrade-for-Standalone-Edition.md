@@ -25,7 +25,7 @@ Operating System|Buildroot or Ubuntu 22.04
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-1|Luckfox Lyra|1|![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra/Luckfox-Lyra-1-550x550w.jpg)|[AliExpress](https://aliexpress.com/item/1005008264476560.html)<br>[Luckfox Store](https://www.luckfox.com/Luckfox-Lyra?ci=681)
+1|Luckfox Lyra B|1|![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra/Luckfox-Lyra-1-550x550w.jpg)|[AliExpress](https://aliexpress.com/item/1005008264476560.html)<br>[Luckfox Store](https://www.luckfox.com/Luckfox-Lyra?ci=681)
 2|1x40 female header 2.54mm|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/f1x40.jpg)|Local
 3|Bosch BMP280<br>pressure<br>sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
