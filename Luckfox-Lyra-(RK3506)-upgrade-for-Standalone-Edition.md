@@ -17,6 +17,7 @@ USB|2 x USB OTG 2.0
 GPIO|24 RM_IO pins
 Int. storage|256MB of SPI NAND FLASH
 Ext. storage|TF Card
+Operating System|Buildroot or Ubuntu 22.04
 
 <br>
 
