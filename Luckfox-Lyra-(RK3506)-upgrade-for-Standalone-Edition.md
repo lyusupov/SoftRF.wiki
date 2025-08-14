@@ -10,7 +10,7 @@ Use of a Luckfox Lyra together with SoftRF **Standalone Edition** is possible by
 
 Component|Data
 ---|---
-Processor | 3 x 32-bit Cortex A7 @ 1.2 GHz<br> 1 x 32-bit Cortex-M0
+Processor(s) | 3 x 32-bit Cortex A7 @ 1.2 GHz<br> 1 x 32-bit Cortex-M0
 Memory | 128MB DDR3
 MIPI Interface|Supports MIPI interface (2-lane, 22-pin)<br>with a maximum output resolution of 1280x800@60fps
 USB|2 x USB OTG 2.0
