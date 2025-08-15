@@ -89,6 +89,12 @@ USB|2.0 device|CH340K<br>USB to UART|CH340K<br>USB to UART
 LED|red, blue|red, blue|red
 Buzzer|1 pc|1 pc|1 pc
 
+### Summary
+
+**Airventure** has the same "look and feel" as [**Handheld Edition**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) does.<br>
+However, it gives Wi-Fi feature that [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) lacks of<br>
+at cost of reduced operating time from fully charged battery and no storage space for aircrafts database.
+
 <br>
 
 ## Screen pages
