@@ -8,6 +8,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#settings)
 * [Knob](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#knob)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buttons)
@@ -15,6 +16,8 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buzzer)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#display-care)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#additional-information-on-thinknode-m5)
 
 <br>
@@ -145,6 +148,46 @@ Number|Part|Qty|Picture|Source
 <br>
 <br>
 
+## Quick start
+
+> [!TIP]  
+> For the time being users of **Airventure** Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+
+<!--**Airventure Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.-->
+
+1. Connect the **Airventure** device to a PC with bundled Type-C USB cable. Power it up by button press ;
+
+2. Open up [**Meshtastic Flasher**](https://flasher.meshtastic.org) website in either **Chrome** or **Edge** browser ;
+
+<!-- 3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ; -->
+
+3. Select `ThinkNode M5` target and custom firmware file as follows :
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-4.jpg" width="800">
+
+<br>
+<br>
+
+4. Complete the firmware installation procedure ;
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-5.jpg" width="800">
+
+<br>
+
+5. Move your **Airventure** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby ;
+
+6. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+**SSID**: SoftRF-XXXXXX<br>
+**Key**: 12345678<br>
+
+7. Use a browser and proceed to this URL: _http://192.168.1.1_ ;
+
+8. A page like this should come up:<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)
+
+<br>
+<br>
 
 ## Settings
 
@@ -232,6 +275,22 @@ When air traffic situation needs attention from a pilot - the **Airventure** mak
 ## Display care
 
 For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
+
+<br>
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Airventure Edition**.
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
 <br>
 
