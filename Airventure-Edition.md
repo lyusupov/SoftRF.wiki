@@ -163,7 +163,7 @@ Number|Part|Qty|Picture|Source
 
 3. Select `ThinkNode M5` target and custom firmware file as follows :
 
-<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-4.jpg" width="800">
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-2.jpg" width="800">
 
 <br>
 <br>
