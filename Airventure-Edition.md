@@ -151,7 +151,7 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 > [!TIP]  
-> For the time being users of **Airventure** Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+> For the time being users of **Airventure Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 
 <!--**Airventure Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.-->
 
