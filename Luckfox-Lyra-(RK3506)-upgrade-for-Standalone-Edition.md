@@ -1,4 +1,4 @@
-Use of a Luckfox Lyra together with SoftRF **Standalone Edition** is possible by means of an adapter board.
+Use of a **Luckfox Lyra** together with SoftRF **Standalone Edition** is possible by means of an adapter board.
 
 <br>
 
