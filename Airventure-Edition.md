@@ -76,6 +76,13 @@ No "bells and whistles" so far.
 
 ## Airventure vs Handheld
 
+This is a picture of [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition), **Airventure** and [**Gizmo**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition) Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-4.jpg)
+
+<br>
+<br>
+
 Edition|[Handheld](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|Airventure &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|[Gizmo](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---|---
 First appearance|2025|2025|2025
@@ -92,6 +99,21 @@ Display|1.54" e-Paper with backlight|1.54" e-Paper with backlight|1.3" OLED
 USB|2.0 device|CH340K<br>USB to UART|CH340K<br>USB to UART
 LED|red, blue|red, blue|red
 Buzzer|1 pc|1 pc|1 pc
+
+### Exterior
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-5.jpg)
+
+<br>
+
+### Interior
+
+Both **Airventure** and [**Gizmo**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition) use the same Espressif ESP32-S3 SoC.<br>
+[**Gizmo**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition) has a feature connector _( soldered separately )_ with 2.54 mm spacing. **Airventure** does not have this option.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-6.jpg)
+
+<br>
 
 ### Summary
 
