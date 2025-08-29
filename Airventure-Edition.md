@@ -15,6 +15,7 @@
 * [GNSS switch](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#gnss-switch)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#buzzer)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#battery-life)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#display-care)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#skyview)
@@ -288,6 +289,21 @@ The buzzer makes a four-tone sound at boot time to indicate completion of initia
 It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
 
 When air traffic situation needs attention from a pilot - the **Airventure** makes one tone beep.
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active<br>Wi-Fi ON<br>backlight OFF|<p align="center">150 mA</p>
+Active<br>Wi-Fi ON<br>backlight FULL|<p align="center">180 mA</p>
+Sleep|<p align="center">0.5 mA</p> 
+Off|<p align="center">0 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
