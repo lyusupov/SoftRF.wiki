@@ -97,7 +97,7 @@ Buzzer|1 pc|1 pc|1 pc
 
 **Airventure** has the same "look and feel" as [**Handheld Edition**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) does.<br>
 However, it gives Wi-Fi feature that [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) lacks of<br>
-at cost of reduced operating time from fully charged battery and no storage space for aircrafts database.
+at cost of reduced [operating time from fully charged battery](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#battery-life) and no storage space for aircrafts database.
 
 <br>
 
