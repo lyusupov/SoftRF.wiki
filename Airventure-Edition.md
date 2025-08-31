@@ -182,6 +182,9 @@ Number|Part|Qty|Picture|Source
 
 2. Open up [**Meshtastic Flasher**](https://flasher.meshtastic.org) website in either **Chrome** or **Edge** browser ;
 
+> [!IMPORTANT]  
+> Once you install SoftRF over Meshtastic, please, be aware that further [SoftRF WebUI OTA firmware update method](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-%28Web-method%29#esp32) may not work. Next time you'll decide to update the **Airventure** - you should use the Web Flasher method again.
+
 <!-- 3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ; -->
 
 3. Select `ThinkNode M5` target and custom firmware file as follows :
