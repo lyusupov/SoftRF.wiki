@@ -25,7 +25,7 @@
 
 <br>
 
-**Handheld Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+**Handheld Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight product form factor.
 
 The **Handheld** is a synergy of two leading edge technologies in one miniature unit:
 1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
@@ -33,7 +33,7 @@ The **Handheld** is a synergy of two leading edge technologies in one miniature 
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Handheld** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M1**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
+The **Handheld** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M1**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
 
 **ThinkNode M1** is:
 * a multipurpose ,
@@ -41,7 +41,7 @@ The **Handheld** is based on third-party's hardware - [**Elecrow&#174; ThinkNode
 * low power ,
 * lightweight
 
-\- LoRaWAN GNSS assets tracker board.<br>
+\- LoRaWAN GNSS assets tracker product.<br>
 <br>
 The **ThinkNode M1** is an example of cutting edge technology. It contains:
 * Nordic nRF52840 Low Power MCU ;
@@ -134,7 +134,7 @@ Author of SoftRF firmware:
 * reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M1 in the firmware at any time.
 
 For the time being ( Apr'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M1 product. However things my change over the time...<br>
-If you have issues with bringing up your new Elecrow&#174; ThinkNode M1 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new Elecrow&#174; ThinkNode M1 or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
