@@ -25,11 +25,11 @@
 
 <br>
 
-**Gizmo Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+**Gizmo Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight product form factor.
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode M2**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
+The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode M2**](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/s/i/size_of_thinknode-m2_for_meshtastic_with_case_1.jpg" width="600">
 
@@ -40,7 +40,7 @@ The **Gizmo** is based upon third-party's hardware - [**Elecrow&#174; ThinkNode 
 * low power ,
 * lightweight
 
-\- LoRaWAN GNSS assets tracker board.<br>
+\- LoRaWAN GNSS assets tracker product.<br>
 <br>
 The **ThinkNode M2** is an example of cutting edge technology. It contains:
 * Espressif ESP32-S3FN8 SoC ;
@@ -114,7 +114,7 @@ Author of SoftRF firmware:
 * reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M2 in the firmware at any time.
 
 For the time being ( May'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M2 product. However things my change over the time...<br>
-If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new Elecrow&#174; ThinkNode M2 or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
