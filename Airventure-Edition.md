@@ -23,7 +23,7 @@
 
 <br>
 
-**Airventure Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
+**Airventure Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight product form factor.
 
 The **Airventure** is a synergy of two leading edge technologies in one miniature unit:
 1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
@@ -31,7 +31,7 @@ The **Airventure** is a synergy of two leading edge technologies in one miniatur
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Airventure** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M5**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
+The **Airventure** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M5**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://www.elecrow.com/media/wysiwyg/products/2025/ILM13205D/size_of_Thinknode_M5.jpg" width="600">
 
@@ -42,7 +42,7 @@ The **Airventure** is based on third-party's hardware - [**Elecrow&#174; ThinkNo
 * low power ,
 * lightweight
 
-\- LoRaWAN GNSS assets tracker board.<br>
+\- LoRaWAN GNSS assets tracker product.<br>
 <br>
 The **ThinkNode M5** is an example of cutting edge technology. It contains:
 * Espressif ESP32-S3FN8 SoC ;
@@ -155,7 +155,7 @@ Author of SoftRF firmware:
 * reserves the right to suspend or terminate support of Elecrow&#174; ThinkNode M5 in the firmware at any time.
 
 For the time being ( Aug'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M5 product. However things my change over the time...<br>
-If you have issues with bringing up your new Elecrow&#174; ThinkNode M5 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new Elecrow&#174; ThinkNode M5 or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
