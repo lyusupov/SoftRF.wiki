@@ -276,7 +276,6 @@ When unit is in **Sleep**:<br>
 
 When unit is **On**:<br>
 - press and release Function button to cycle between display view modes, or
-- press and release Function button 2 times to toggle display backlight On/Off, or
 - press and keep holding Function button for 2-3 seconds to put the unit into **Sleep**.
 
 ### Page button
