@@ -78,7 +78,7 @@ No "bells and whistles" so far.
 **Elecrow&#174; ThinkNode M1** has the following certificates of compliance :
 
 * (EU) CE : [VERIFICATION OF CONFORMITY](https://www.elecrow.com/download/product/ILM13205D/CE_Report.zip)
-* (US) FCC ID : [2BDNATNMSELE](https://device.report/fccid/2BDNATNMSELE) , [REPORT](https://www.elecrow.com/download/product/ILM13205D/FCC_Report.zip)
+* (US) FCC ID : [2BDNA-TNMS-ELE](https://device.report/fccid/2BDNATNMSELE) , [REPORT](https://www.elecrow.com/download/product/ILM13205D/FCC_Report.zip)
 
 It means that this device is approved by corresponding agencies for:
 - land use and
