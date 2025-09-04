@@ -3,6 +3,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#compatibility-3)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#certificates)
 * [Handheld vs Badge](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#handheld-vs-badge)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#screen-pages)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#disclaimer)
@@ -71,6 +72,17 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Certificates
+
+**Elecrow&#174; ThinkNode M1** has the following certificates of compliance :
+
+* (EU) CE : [VERIFICATION OF CONFORMITY](https://www.elecrow.com/download/product/ILM13205D/CE_Report.zip)
+* (US) FCC ID : [2BDNATNMSELE](https://device.report/fccid/2BDNATNMSELE) , [REPORT](https://www.elecrow.com/download/product/ILM13205D/FCC_Report.zip)
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware.
 
 ## Handheld vs Badge
 
