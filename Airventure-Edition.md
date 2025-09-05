@@ -91,11 +91,11 @@ SoC|Nordic nRF52840|Espressif ESP32-S3|Espressif ESP32-S3
 QSPI flash storage|2 MB||
 sub-1GHz radio|Semtech SX1262|Semtech SX1262|Semtech SX1262
 sub-1GHz antenna|external, RP-SMA|external, RP-SMA|external, PCB
-Wi-Fi||2.4 GHz 802.11bgn|2.4 GHz 802.11bgn
+Wi-Fi||2.4 GHz<br>802.11bgn|2.4 GHz<br>802.11bgn
 Bluetooth|5 LE|5 LE|5 LE
 Battery|Li-Ion 1200 mAh|Li-Ion 1200 mAh|Li-Ion 1000 mAh
 GNSS receiver|HZM AT6558|HZM AT6558|
-Display|1.54" e-Paper with backlight|1.54" e-Paper with backlight|1.3" OLED
+Display|1.54" e-Paper<br>with backlight|1.54" e-Paper<br>with backlight|1.3" OLED
 USB|2.0 device|CH340K<br>USB to UART|CH340K<br>USB to UART
 LED|red, blue|red, blue|red
 Buzzer|1 pc|1 pc|1 pc
