@@ -99,6 +99,9 @@ Display|1.54" e-Paper<br>with backlight|1.54" e-Paper<br>with backlight|1.3" OLE
 USB|2.0 device|CH340K<br>USB to UART|CH340K<br>USB to UART
 LED|red, blue|red, blue|red
 Buzzer|1 pc|1 pc|1 pc
+Certificates|[FCC&nbsp;CE](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#certificates)|pending|
+
+<br>
 
 ### Exterior
 
