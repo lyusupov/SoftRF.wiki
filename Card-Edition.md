@@ -127,7 +127,7 @@ Battery|Li-Ion 850 mAh|Li-Ion 700 mAh
 GNSS receiver|HZM AT6558|Airoha AG3335
 Display|1.54" e-Paper with backlight&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 USB|2.0 device|2.0 device
-LED|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|green<br>red <sup>3</sup>
+LED|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|green<br><!--red <sup>3</sup>-->
 Buttons|2 pcs.|1 pc.
 Buzzer||1 pc.
 Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|QMA6100P accelerometer<br>light<br>temperature
@@ -138,7 +138,7 @@ Weight (g)|74|32&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/document
 Thickness (mm)|24.3|6.5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <sup>2</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) ;<br>
-<sup>3</sup> - recent [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) may have red LED as well
+<!--<sup>3</sup> - recent [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) may have red LED as well-->
 
 <br>
 
@@ -159,14 +159,14 @@ If you have issues with bringing up your new T1000-E or just not happy with the 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>4</sup><br>tracker|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store&nbsp;1](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)&nbsp;[2](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html)
+1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>4</sup><br>tracker<br>**for Meshtastic**|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store&nbsp;1](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)<!--&nbsp;[2](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html)-->
 
 > [!IMPORTANT]
 > <sup>4</sup> - Seeed Studio SenseCAP T1000-A, -B, -C and -D products are using different hardware and therefore NOT supported by SoftRF project !<br>
-> Please, double check that you are ordering right **T1000-E** model.
+> Please, double check that you are ordering right **T1000-E for Meshtastic** model.
 
-> [!NOTE]  
-> Effective from Spring of year 2025, Seeed Studio has started to ship [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product. This device basically uses the same hardware as "Meshtastic" variant. <!--_(plus one red LED)_--> It is expected to work with SoftRF as well.
+<!-- > [!NOTE]  
+> Effective from Spring of year 2025, Seeed Studio has started to ship [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product. This device basically uses the same hardware as "Meshtastic" variant. --><!--_(plus one red LED)_--><!--It is expected to work with SoftRF as well.-->
 
 <br>
 
@@ -226,8 +226,8 @@ If you are an application developer and you think about to add the **Card** conf
 Green LED indicates unit power on status.<br>
 Flashing green LED indicates low battery charge level.
 
-> [!NOTE]  
-> Recent Seeed Studio [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product has an extra [red LED to indicate charging status](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/#led).
+<!-- > [!NOTE]  
+> Recent Seeed Studio [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product has an extra [red LED to indicate charging status](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/#led).-->
 
 ## Buzzer
 
@@ -327,8 +327,8 @@ A tool like that can help to realize when charging process is complete.
 
 <img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">
 
-> [!NOTE]  
-> Recent Seeed Studio [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product has an extra [red LED to indicate charging status](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/#led)  when the device is connected to a charger while in **Sleep** state.
+<!-- > [!NOTE]  
+> Recent Seeed Studio [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product has an extra [red LED to indicate charging status](https://wiki.seeedstudio.com/get_started_with_lorawan_tracker/#led)  when the device is connected to a charger while in **Sleep** state.-->
 
 <br>
 
