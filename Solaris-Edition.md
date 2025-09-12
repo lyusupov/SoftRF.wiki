@@ -51,6 +51,8 @@ Author of SoftRF firmware:
 For the time being ( Sep'25 ) there were **no** critical hardware issues reported for current version of the ThinkNode M6 product. However things my change over the time...<br>
 If you have issues with bringing up your new Elecrow&#174; ThinkNode M6 or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
+<br>
+
 ## Bill of materials
 
 ### Required
@@ -63,13 +65,12 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
 <br>
-<br>
 
 ## Optional equipment
 
 ### SkyView
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Airventure Edition**.
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Solaris Edition**.
 
 <p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
 
