@@ -52,3 +52,7 @@ If you have issues with bringing up your new Luckfox&#174; Lyra Zero W or just n
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Luckfox&#174; Lyra Zero W|1|![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra-Zero-W/Luckfox-Lyra-Zero-W-2-550x550w.jpg)|[Luckfox&nbsp;Store](https://www.luckfox.com/Luckfox-Lyra-Zero-W)
+2|Waveshare&#174;SX1262 LoRaWAN/GNSS HAT&nbsp;<sup>2</sup>|1|![](https://www.waveshare.com/media/catalog/product/cache/1/image/800x800/9df78eab33525d08d6e5fb8d27136e95/s/x/sx1262-868-915m-lorawan-gnss-hat-1.jpg)|[Waveshare&nbsp;Store](https://www.waveshare.com/sx1262-lorawan-hat.htm?sku=24654)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
