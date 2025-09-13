@@ -46,7 +46,7 @@ Author of SoftRF firmware:
 * reserves the right to suspend or terminate support of Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT in the firmware at any time.
 
 For the time being ( Sep'25 ) there were **no** critical hardware issues reported for current version of the Lyra Zero W and LoRaWAN/GNSS HAT products. However things my change over the time...<br>
-If you have issues with bringing up your new Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT or just not happy with the product - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT or just not happy with these products - be prepared to execute your Purchase Protection plan.
 
 <br>
 
