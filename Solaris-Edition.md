@@ -8,6 +8,8 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#additional-information-on-thinknode-m6)
@@ -85,6 +87,64 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 
 If you are an application developer and you think about to add the **Solaris** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
+
+<br>
+
+## Buttons
+
+When unit is **Off**:<br>
+- press and release FUNCTION button to turn the unit **On**.
+
+When unit is **On**:<br>
+
+Button(s)|Operation
+---|---
+FUNCTION|press and keep holding FUNCTION button for 2-3 seconds to turn the unit **Off**
+RESET (once)| reboot the device
+RESET (twice)|enter into bootloader mode
+
+<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Solaris Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
 
 <br>
 
