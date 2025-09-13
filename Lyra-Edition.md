@@ -42,11 +42,11 @@ In general a lot of Chinese DIY electronics manufacturers are known to behave th
 * they may arbitrary change schematics and electronic components from one batch to the next one.
 
 Author of SoftRF firmware:
-* will reject any hardware related claims associated with Luckfox&#174; Lyra Zero W product. Ask for support from seller or manufacturer ;
-* reserves the right to suspend or terminate support of Luckfox&#174; Lyra Zero W in the firmware at any time.
+* will reject any hardware related claims associated with Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT products. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT in the firmware at any time.
 
-For the time being ( Sep'25 ) there were **no** critical hardware issues reported for current version of the Lyra Zero W product. However things my change over the time...<br>
-If you have issues with bringing up your new Luckfox&#174; Lyra Zero W or just not happy with the product - be prepared to execute your Purchase Protection plan.
+For the time being ( Sep'25 ) there were **no** critical hardware issues reported for current version of the Lyra Zero W and LoRaWAN/GNSS HAT products. However things my change over the time...<br>
+If you have issues with bringing up your new Luckfox&#174; Lyra Zero W and Waveshare&#174;SX1262 LoRaWAN/GNSS HAT or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 <br>
 
