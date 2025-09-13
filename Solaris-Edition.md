@@ -90,6 +90,36 @@ If you are an application developer and you think about to add the **Solaris** c
 
 ## Optional equipment
 
+![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_M6-08.webp)
+
+### Sensor wiring
+
+Elecrow&#174; ThinkNode M6|BMP280
+---|--- 
+3V3|<p align="center">VCC</p>
+GND|<p align="center">GND</p>
+TBD|<p align="center">SCL</p> 
+TBD|<p align="center">SDA</p> 
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
+
+<br>
+
+### Serial port
+
+There is an option to connect an external RS-232C device to UART pins of the Elecrow&#174; ThinkNode M6 MCU.
+
+Function|Pin
+---|---
+**Tx**D|TBD
+**Rx**D|TBD
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 38400 bps, 8N1<br>
+
+<br>
+
 ### SkyView
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Solaris Edition**.
