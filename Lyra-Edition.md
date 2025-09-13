@@ -8,6 +8,11 @@
 
 <br>
 
+<img src="https://www.waveshare.com/img/devkit/accBoard/SX1262-868-915M-LoRaWAN-HAT/SX1262-868-915M-LoRaWAN-HAT-details-1.jpg" width="600">
+
+<br>
+<br>
+
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
