@@ -1,7 +1,5 @@
 ![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/t/h/thinknode_m6_1_1.webp)
 
-<br>
-
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#compatibility-3)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bill-of-materials)
@@ -15,6 +13,14 @@
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#additional-information-on-thinknode-m6)
 
 <br>
+
+**Solaris Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a **IP65 weatherproof**, small size, **solar panel** form factor.
+
+**Solaris** employs a concept of "**once installed on an aircraft - it runs forever**". Data interface _( such as: air traffic and settings )_ to a user is provided by [**wireless Bluetooth LE connection**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le).
+
+The device is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.
+
+**Solaris** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M6**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (80+ USD).<br>
 
 ![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_m6_2.webp)
 
