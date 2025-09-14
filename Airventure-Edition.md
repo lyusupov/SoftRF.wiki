@@ -29,7 +29,7 @@ The **Airventure** is a synergy of two leading edge technologies in one miniatur
 1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
 2) [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) air traffic visualization engine for an e-Paper display.  
 
-It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
 The **Airventure** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M5**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).<br>
 
