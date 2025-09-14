@@ -148,9 +148,9 @@ Other option is to use a Luckfox **Lyra B** product as a substitute for genuine 
 Unlike the Raspberry product, the Luckfox one -
 * is based on a high performance Rockchip **RK3506G2** SoC ;
 * has 128 Mbytes of DDR3 RAM ;
-* has more of built-in flash memory space _(256 Mbytes)_ ;
-* micro-SD card adapter to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
-* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does _( with optional Wi-Fi USB adapter)_ . 
+* has more of built-in flash memory space _( 256 Mbytes )_ ;
+* micro-SD card adapter to store both _( voice alerts )_ WAV sample files and aircraft database files at the same time ;
+* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does _( with optional Wi-Fi USB adapter )_ . 
 
 <br>
 
