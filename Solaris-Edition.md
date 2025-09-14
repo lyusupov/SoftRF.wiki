@@ -14,7 +14,7 @@
 
 <br>
 
-**Solaris Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a **IP65 weatherproof**, small size, **solar panel** form factor.
+**Solaris Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in an **IP65 weatherproof**, small size, **solar panel** form factor.
 
 **Solaris** employs a concept of "**once installed on an aircraft - it runs forever**". Data interface _( such as: air traffic and settings )_ to a user is provided by [**wireless Bluetooth LE connection**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le).
 
