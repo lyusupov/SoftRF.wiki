@@ -3,7 +3,9 @@
 * [Display notes](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#display-notes)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
-* [Alternative hardware option](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-option)
+* [Alternative hardware options](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-options)
+    * [Espressif ESP32-S3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#espressif-esp32-s3)
+    * [Rockchip RK3506G2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#rockchip-rk3506g2)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#quick-start)
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
@@ -101,7 +103,9 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 3|Waveshare Pico UPS B|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/pico-ups-b-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_Dc64nJx)
 
-## Alternative hardware option
+## Alternative hardware options
+
+### Espressif ESP32-S3
 
 One may consider to use a Banana Pi **BPI-PicoW-S3** product as a substitute for genuine **Raspberry Pico W** one.<br>
 
@@ -125,6 +129,34 @@ Unlike the Raspberry product, the Banana one -
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 4|Banana PI BPI-PicoW-S3|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/BPI-PicoW-S3.jpg)|[AliExpress 1](https://s.click.aliexpress.com/e/_DFRHYMN)&nbsp;[2](https://s.click.aliexpress.com/e/_DBZbzr9)
+
+<br>
+
+### Rockchip RK3506G2
+
+Other option is to use a Luckfox **Lyra B** product as a substitute for genuine **Raspberry Pico W**.<br>
+
+<br>
+
+<img src="https://files.luckfox.com/wiki/img/devkit/Luckfox-Lyra-B/Luckfox-Lyra-B-details-size.jpg" width="600">
+
+<br>
+<br>
+
+**Luckfox Lyra B** has the same size and is pin-to-pin compatible with genuine **Raspberry Pico W**.<br>
+
+Unlike the Raspberry product, the Luckfox one -
+* is based on a high performance Rockchip **RK3506G2** SoC ;
+* has 128 Mbytes of DDR3 RAM ;
+* has more of built-in flash memory space _(256 Mbytes)_ ;
+* micro-SD card adapter to store both _(voice alerts)_ WAV sample files and aircraft database files at the same time ;
+* is able to operate data over Wi-Fi UDP connection just like [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) does _( with optional Wi-Fi USB adapter)_ . 
+
+<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+5|Luckfox Lyra B|1|![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra/Luckfox-Lyra-1-550x550w.jpg)|[AliExpress](https://aliexpress.com/item/1005008264476560.html)<br>[Luckfox Store](https://www.luckfox.com/Luckfox-Lyra?ci=681)
 
 <br>
 
@@ -234,4 +266,4 @@ Operating time from a full charge depends on your actual battery capacity.
 2. Waveshare Pico e-Paper 2.7 [**product info**](https://www.waveshare.com/pico-epaper-2.7.htm)
 3. Waveshare Pico e-Paper 2.7 [**wiki**](https://www.waveshare.com/wiki/Pico-ePaper-2.7)  and [**schematic**](https://www.waveshare.com/w/upload/0/08/Pico-ePaper-2.7.pdf)
 4. Banana PI BPI-PicoW-S3 [**schematic**](https://github.com/BPI-STEAM/BPI-PicoW-Doc/blob/main/sch/BPI-PicoW-V0.4.pdf)
-
+5. [Luckfox Lyra wiki](https://wiki.luckfox.com/Luckfox-Lyra/)
