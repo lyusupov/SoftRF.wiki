@@ -5,7 +5,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#bill-of-materials)
 * [Alternative hardware options](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#alternative-hardware-options)
     * [Espressif ESP32-S3](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#espressif-esp32-s3)
-    * [Rockchip RK3506G2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#rockchip-rk3506g2)
+    * [Rockchip RK3506G2](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#rockchip-rk3506g2) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#quick-start)
 * [Firmware](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#firmware)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico#settings)
@@ -166,9 +166,20 @@ Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico.-Q
 
 <br>
 
-This is an example of a good looking WebUI status page:
+This is an example of a good looking WebUI status page for **Raspberry Foundation RP2040** target
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-45.jpg)
+
+<br>
+
+And this one is for recent **Rockchip RK3506** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/581b7b44-9cca-47f5-99f4-b305df42912b" />
+
+<br>
+<br>
 
 ## Firmware
 
@@ -176,6 +187,7 @@ Firmware binaries for the **SkyView Pico** can be downloaded from these location
 * [Raspberry Pico W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2040/SkyView)
 * [Raspberry Pico 2W](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/RP2350/SkyView) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Banana BPI-PicoW-S3](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SkyView)
+* Luckfox Lyra B
 
 Please, read [**Release Notes**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/ESP32/SkyView/README.md) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) to keep track of every new update.
 
