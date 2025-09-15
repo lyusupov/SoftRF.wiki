@@ -29,36 +29,20 @@ The **Lyra** is based upon third-party's hardware
 
 ## Specifications
 
-### Connectivity
-
-Feature|Data
+Component|Data
 ---|---
+Processor(s)|3 x 32-bit Cortex A7 @ 1.2 GHz<br> 1 x 32-bit Cortex-M0
+Memory|512MB DDR3
 sub-1GHz radio|Semtech SX1262
-Bluetooth|Bluetooth 5.2 / BLE
-Wi-Fi|2.4GHz Wi-Fi 6
-
-### Memory and Storage
-
-Feature|Data
----|---
-Flash|256MB
-Memory|512MB DDR3L
-Storage|micro-SD card adapter
-
-### SoC Features
-
-Feature|Data
----|---
-Processor|Tripe-core@1.2Ghz
-
-### Interfaces & Peripherals
-
-Feature|Data
----|---
 GNSS|Quectel L76K
-Display Interface|MIPI DSI 2-lane
-GPIO|28 × Rockchip Matrix IO pins
+Wi-Fi|2.4GHz Wi-Fi 6
+Bluetooth|Bluetooth 5.2 / BLE
+MIPI Interface|Supports MIPI interface (2-lane, 22-pin)<br>with a maximum output resolution of 1280x800@60fps
 USB|Original USB OTG 2.0 × 1 HUB expanded USB HOST 2.0 × 2
+GPIO|28 × Rockchip Matrix IO pins
+Int. storage|256MB of SPI NAND FLASH
+Ext. storage|micro-SD card adapter
+Operating System|Buildroot or Ubuntu 22.04
 
 <br>
 
