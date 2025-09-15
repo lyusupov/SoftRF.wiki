@@ -99,7 +99,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-For the time being users of Lyra Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#luckfox-lyra) by themselves.
+For the time being users of Lyra Edition should [build and install the SoftRF application](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#luckfox-lyra) by themselves.
 
 ## Settings
 
