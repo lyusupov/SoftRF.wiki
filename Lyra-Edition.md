@@ -1,16 +1,65 @@
+![](https://www.luckfox.com/image/catalog/development-board/Luckfox-Lyra-Zero-W/Luckfox-Lyra-Zero-W-details-1.jpg)
 
-![](https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra-Zero-W/Luckfox-Lyra-Zero-W-1-550x550w.jpg)
-
+* [Specifications](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#specifications)
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#compatibility-3)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#required)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#settings)
 
 <br>
 
-<img src="https://www.waveshare.com/img/devkit/accBoard/SX1262-868-915M-LoRaWAN-HAT/SX1262-868-915M-LoRaWAN-HAT-details-1.jpg" width="600">
+**Lyra Edition** is a successor of SoftRF [**Raspberry Edition**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.
+
+The **Lyra** is based upon third-party's hardware
+
+1. [**Luckfox&#174; Lyra Zero W**](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#required)
+
+<img src="https://www.luckfox.com/image/cache/catalog/development-board/Luckfox-Lyra-Zero-W/Luckfox-Lyra-Zero-W-1-550x550w.jpg" width="400">
+
+2. [**Waveshare&#174;SX1262 LoRaWAN/GNSS HAT**](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#required) 
+
+<img src="https://www.waveshare.com/img/devkit/accBoard/SX1262-868-915M-LoRaWAN-HAT/SX1262-868-915M-LoRaWAN-HAT-details-1.jpg" width="400">
 
 <br>
+<br>
+
+## Specifications
+
+### Connectivity
+
+Feature|Data
+---|---
+sub-1GHz radio|Semtech SX1282
+Bluetooth|Bluetooth 5.2 / BLE
+Wi-Fi|2.4GHz Wi-Fi 6
+
+### Memory and Storage
+
+Feature|Data
+---|---
+Flash|256MB
+Memory|512MB DDR3L
+Storage|micro-SD card adapter
+
+### SoC Features
+
+Feature|Data
+---|---
+Processor|Tripe-core@1.2Ghz
+
+### Interfaces & Peripherals
+
+Feature|Data
+---|---
+GNSS|Quectel L76K
+Display Interface|MIPI DSI 2-lane
+GPIO|28 × Rockchip Matrix IO pins
+USB|Original USB OTG 2.0 × 1 HUB expanded USB HOST 2.0 × 2
+
 <br>
 
 ## Compatibility <sup>1</sup>
@@ -61,3 +110,19 @@ Number|Part|Qty|Picture|Source
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+
+## Quick start
+
+For the time being users of Lyra Edition should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#luckfox-lyra) by themselves.
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<img width="536" height="349" alt="Image" src="https://github.com/user-attachments/assets/95e527fc-9059-47f5-ad53-1498f2958385" />
+
+<br>
+
+
