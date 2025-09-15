@@ -99,7 +99,16 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
+Use Luckfox Wiki to become familiar with the product: https://wiki.luckfox.com/Luckfox-Lyra-Zero-W
+
+Wi-Fi configuration is explained on this page: https://wiki.luckfox.com/Luckfox-Lyra/Luckfox-Lyra-Zero-W/WIFI-BT
+
 For the time being users of Lyra Edition should [build and install the **SoftRF** application](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#luckfox-lyra) by themselves.
+
+Once the application has started - it's WebUI is available at TCP port 8081.<br>
+Example of such URL is: http://luckfox:8081<br>
+
+<br>
 
 ## Settings
 
