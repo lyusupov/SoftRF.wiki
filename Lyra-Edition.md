@@ -37,7 +37,7 @@ sub-1GHz radio|Semtech SX1262
 GNSS|Quectel L76K
 Wi-Fi|2.4GHz Wi-Fi 6
 Bluetooth|Bluetooth 5.2 / BLE
-MIPI Interface|Supports MIPI interface (2-lane, 22-pin)<br>with a maximum output resolution of 1280x800@60fps
+Display|MIPI interface (2-lane, 22-pin)
 USB|Original USB OTG 2.0 × 1 HUB expanded USB HOST 2.0 × 2
 GPIO|28 × Rockchip Matrix IO pins
 Int. storage|256MB of SPI NAND FLASH
