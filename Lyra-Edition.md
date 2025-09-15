@@ -33,7 +33,7 @@ The **Lyra** is based upon third-party's hardware
 
 Feature|Data
 ---|---
-sub-1GHz radio|Semtech SX1282
+sub-1GHz radio|Semtech SX1262
 Bluetooth|Bluetooth 5.2 / BLE
 Wi-Fi|2.4GHz Wi-Fi 6
 
