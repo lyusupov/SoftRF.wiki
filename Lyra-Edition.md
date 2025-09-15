@@ -105,7 +105,12 @@ For the time being users of Lyra Edition should [build and install the SoftRF fi
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
+The settings gets stored in a local **EEPROM.bin** file.<br>
+To get positive effect after applying of new settings - please, restart the **SoftRF** application manually.
+
+<!--
 <img width="536" height="349" alt="Image" src="https://github.com/user-attachments/assets/95e527fc-9059-47f5-ad53-1498f2958385" />
+-->
 
 <br>
 
