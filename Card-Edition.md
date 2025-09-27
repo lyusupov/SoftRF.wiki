@@ -384,4 +384,5 @@ Recommended connection method is Bluetooth LE.
 1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
 2. [Meshtastic T1000-E Wiki](https://meshtastic.org/docs/hardware/devices/seeed-studio/sensecap/card-tracker/)
 3. [T1000-E Tracker Teardown video](https://www.youtube.com/watch?v=MyCKTc709Jw)
+4. [one more video on YouTube](https://www.youtube.com/watch?v=Oo-MjQjfS0w)
 
