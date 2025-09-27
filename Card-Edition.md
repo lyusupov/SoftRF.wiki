@@ -383,7 +383,7 @@ Recommended connection method is Bluetooth LE.
 
 1. [Seeed Studio T1000-E Wiki](https://wiki.seeedstudio.com/t1000_e_intro/)
 2. [Meshtastic T1000-E Wiki](https://meshtastic.org/docs/hardware/devices/seeed-studio/sensecap/card-tracker/)
-3. [Seeed Studio post in X.com](https://x.com/seeedstudio/status/1855923772299284716)
+3. [Seeed Studio's post in X.com](https://x.com/seeedstudio/status/1855923772299284716)
 4. [T1000-E Tracker Teardown video](https://www.youtube.com/watch?v=MyCKTc709Jw)
 5. [winch dropchute location marker video](https://www.youtube.com/watch?v=Oo-MjQjfS0w) , [Safesky forum thread](https://forum.safesky.app/t/zichtbare-dropchute-tijdens-lieren-met-sensecap-t1000e-softrf/2122)
 
