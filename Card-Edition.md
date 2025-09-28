@@ -319,7 +319,14 @@ When battery charge level is almost "zero" - the **Card** will enter into low po
 
 * device is **ON**
 
-Use a Bluetooth LE app to monitor charging progress / battery voltage.
+Use a Bluetooth LE app, such as [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator), to monitor charging progress / battery voltage.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/6d9913b4-e072-400e-bf8c-b3a2e3b87f8e" width="400">
+
+<br>
+<br>
 
 * device is in **Sleep**
 
