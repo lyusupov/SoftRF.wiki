@@ -2,6 +2,7 @@
 
 * [Specifications](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#specifications)
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#compatibility-3)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#use-cases)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition#required)
@@ -63,6 +64,12 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Use cases
+
+Similar to that the SoftRF [**Raspberry Edition**](https://github.com/lyusupov/SoftRF/wiki/Raspberry-Edition#use-cases) has.
 
 <br>
 
