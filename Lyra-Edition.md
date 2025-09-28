@@ -117,6 +117,10 @@ Example of such URL is: http://luckfox:8081<br>
 
 <br>
 
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Lyra-1.jpg)
+
+<br>
+
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
