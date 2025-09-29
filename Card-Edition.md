@@ -413,7 +413,7 @@ Seeed Studio uses transparent plastic casing and Serial Wire Debug (SWD) 2.54 mm
 
 In case of emergency, one can
 * use a Dremel tool to remove some plastic in order to get access to the SWD pads
-* repair the bootloader by means of a DAPlink adapter
+* repair the bootloader by means of a DAPLink adapter
 * fix the plastic hole by Scotch tape
 
 <br>
