@@ -20,6 +20,7 @@
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#webtop)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#additional-information-on-t1000-e-tracker) 
+* [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#troubleshooting)
 
 <br>
 
@@ -393,4 +394,27 @@ Recommended connection method is Bluetooth LE.
 3. [Seeed Studio's post in X.com](https://x.com/seeedstudio/status/1855923772299284716)
 4. [T1000-E Tracker Teardown video](https://www.youtube.com/watch?v=MyCKTc709Jw)
 5. [winch dropchute location marker video](https://www.youtube.com/watch?v=Oo-MjQjfS0w) , [Safesky forum thread](https://forum.safesky.app/t/zichtbare-dropchute-tijdens-lieren-met-sensecap-t1000e-softrf/2122)
+
+<br>
+
+## Troubleshooting
+
+When USB bootloader located in nRF52840 MCU flash memory gets corrupt - the device appears as a 'bricked' one.
+
+Seeed Studio uses transparent plastic and Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/d30500cb-1031-4994-acc1-868da3f3034a" width="800">
+
+<br>
+<br>
+
+In emergency, one can use a Dremel tool to remove some plastic in order to get access to the SWD pads, repair bootloader by DAPlink adapter then fix the plastic hole by Scotch tape.
+
+<br>
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
 
