@@ -23,6 +23,7 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#battery-life)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#display-care)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#additional-information-on-thinknode-m1)
+* [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#troubleshooting)
 
 <br>
 
@@ -386,3 +387,20 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 3. [Datasheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
 4. [Reddit thread](https://www.reddit.com/r/meshtastic/comments/1kgo1n4/elecrow_thinknode_m1_arrived_some_impressions/)
 5. [Unboxing Elecrow ThinkNode M1 & M2 video](https://www.youtube.com/watch?v=dA7PuCYg9oc)
+
+<br>
+
+## Troubleshooting
+
+If USB bootloader located in nRF52840 MCU's internal flash memory gets corrupt - the device appears as a 'bricked' one.
+
+Elecrow gives an access to Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/8f61787c-940f-4ba0-93f8-7cfbf25609dd" width="400">
+
+<br>
+<br>
+
+In case of emergency, one can repair the bootloader by means of a DAPlink adapter.
