@@ -405,7 +405,8 @@ Seeed Studio uses transparent plastic casing and Serial Wire Debug (SWD) 2.54 mm
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/d30500cb-1031-4994-acc1-868da3f3034a" width="800">
+<img src="https://github.com/user-attachments/assets/1131ef56-f8ac-4790-8bfd-80e6a4b61b41" width="400">
+<!-- <img src="https://github.com/user-attachments/assets/d30500cb-1031-4994-acc1-868da3f3034a" width="800"> -->
 
 <br>
 <br>
