@@ -399,9 +399,9 @@ Recommended connection method is Bluetooth LE.
 
 ## Troubleshooting
 
-When USB bootloader located in nRF52840 MCU flash memory gets corrupt - the device appears as a 'bricked' one.
+If USB bootloader located in nRF52840 MCU's internal flash memory gets corrupt - the device appears as a 'bricked' one.
 
-Seeed Studio uses transparent plastic and Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
+Seeed Studio uses transparent plastic casing and Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
 
 <br>
 
@@ -410,7 +410,10 @@ Seeed Studio uses transparent plastic and Serial Wire Debug (SWD) 2.54 mm spaced
 <br>
 <br>
 
-In emergency, one can use a Dremel tool to remove some plastic in order to get access to the SWD pads, repair bootloader by DAPlink adapter then fix the plastic hole by Scotch tape.
+In case of emergency, one can
+* use a Dremel tool to remove some plastic in order to get access to the SWD pads
+* repair the bootloader by means of a DAPlink adapter
+* fix the plastic hole by Scotch tape
 
 <br>
 
