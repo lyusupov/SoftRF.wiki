@@ -403,4 +403,4 @@ Elecrow gives an access to Serial Wire Debug (SWD) 2.54 mm spaced pads on the PC
 <br>
 <br>
 
-In case of emergency, one can repair the bootloader by means of the [ST-LINK V2 adapter](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional).
+If necessary, one can repair the bootloader by means of the [ST-LINK V2 adapter](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional).
