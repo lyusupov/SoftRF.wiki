@@ -385,8 +385,9 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 1. [Elecrow&#174; ThinkNode M1 Wiki](https://www.elecrow.com/wiki/ThinkNode-M1_Transceiver_Device%28Meshtastic%29_Power_By_nRF52840.html)
 2. [User Manual](https://www.elecrow.com/download/product/CIL12901M/ThinkNode-M1_User_Manual.pdf)
 3. [Datasheet](https://www.elecrow.com/download/product/CIL12901M/ThinkNode%20M1_LoRa_Meshtastic_Transceiver_DataSheet.pdf)
-4. [Reddit thread](https://www.reddit.com/r/meshtastic/comments/1kgo1n4/elecrow_thinknode_m1_arrived_some_impressions/)
-5. [Unboxing Elecrow ThinkNode M1 & M2 video](https://www.youtube.com/watch?v=dA7PuCYg9oc)
+4. [Elecrow&#174; ThinkNode M1 on GitHub](https://github.com/Elecrow-RD/ThinkNode-M1-LoRa-Meshtastic-Transceiver-With-1.54-EPD-Screen-GPS-function-nRF52840)
+5. [Reddit thread](https://www.reddit.com/r/meshtastic/comments/1kgo1n4/elecrow_thinknode_m1_arrived_some_impressions/)
+6. [Unboxing Elecrow ThinkNode M1 & M2 video](https://www.youtube.com/watch?v=dA7PuCYg9oc)
 
 <br>
 
