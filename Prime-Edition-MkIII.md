@@ -91,7 +91,7 @@ Flash memory|4 MB|**`8 MB`**
 PSRAM|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **`Classic`** and LE|5 LE only
-sub-1GHz radio|SX1276 or SX1262|SX1262
+sub-1GHz radio|SX1276 or SX1262|SX1262 or **LR1121** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 PMU|AXP192|**`AXP2101`**
 Battery|18650 Li-Ion|18650 Li-Ion
 GNSS|Ublox NEO-6 or NEO-8|**`Ublox M10`** or Quectel L76K
@@ -137,7 +137,7 @@ If you have issues with bringing up your new T-Beam or just not happy with the b
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|[AliExpress 1](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[2](https://aliexpress.ru/item/1005005418286231.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)
+1|LilyGO&#174;<br>T-Beam Supreme<br>V3.0&nbsp;<sup>4</sup>&nbsp;<sup>5</sup>|1|<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-24.png" height="350" width="352">|with SX1262 radio:<br>[AliExpress 1](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[2](https://aliexpress.ru/item/1005005418286231.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DExCX4d)<br>[Banggood](https://www.banggood.com/custlink/G335SCvpOS)<br>[LilyGO&nbsp;Store](https://www.lilygo.cc/products/softrf-t-beamsupreme)<br>[Alibaba](https://www.alibaba.com/product-detail/LILYGO-SoftRF-T-BeamSUPREME-ESP32-S3_1600812662655.html)<br>[Taobao](https://www.taobao.com/list/item/736627056829.htm)<br>with **LR1121**![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) radio:<br>[AliExpress 1](https://s.click.aliexpress.com/e/_DEx7Lyb)&nbsp;[2](https://aliexpress.ru/item/1005005418286231.html)&nbsp;[3](https://s.click.aliexpress.com/e/_DExCX4d)<br>
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
@@ -419,7 +419,8 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
 The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) board then installing it into the **Supreme** base by yourself.
 
 > [!TIP]
-> The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+> The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
+> 868 MHz version of the product is [available on **AliExpress**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII/_edit#required) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
 
