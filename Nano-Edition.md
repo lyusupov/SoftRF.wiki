@@ -215,6 +215,6 @@ When unit is **On**:<br>
 2. [User Manual](https://cdn.shopify.com/s/files/1/0609/8324/7079/files/XR1.pdf)
 3. [ExpressLRS on GitHub](https://github.com/ExpressLRS/ExpressLRS)
 4. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
-5. [SoftRF UAV Edition thread on Ardupilot.org forum](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
+5. [SoftRF UAV Edition thread on **ArduPilot**.org forum](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
 6. [A thread on **iNav** GitHub](https://github.com/iNavFlight/inav/issues/11065)
 
