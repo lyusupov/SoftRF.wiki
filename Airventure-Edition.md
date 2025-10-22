@@ -360,4 +360,5 @@ For e-Paper display care recommendations, please, read [this page](https://githu
 
 1. [Elecrow&#174; ThinkNode M5 Wiki](https://www.elecrow.com/wiki/ThinkNode_M5_Meshtastic_LoRa_Signal_Transceiver_ESP32-S3.html)
 2. [User Manual](https://www.elecrow.com/download/product/ILM13205D/ThinkNode_M5_User_Manual.pdf)
+3. [Elecrow&#174; M5 video on YouTube](https://www.youtube.com/watch?v=wJOFrCaI7P4)
 
