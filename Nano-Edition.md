@@ -168,7 +168,7 @@ This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 <br>
 
 > [!IMPORTANT]  
-> In order to succeed, your autopilot (AP) has to be configured in [**Mission Planner**](https://github.com/ArduPilot/MissionPlanner) as explained on this page:<br>
+> In order to succeed, your autopilot (**AP**) has to be configured in [**Mission Planner**](https://github.com/ArduPilot/MissionPlanner) as explained on this page:<br>
 > [http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
 >
 > ### From AP to SoftRF
