@@ -176,7 +176,7 @@ This is an example of a good looking SoftRF **Nano Edition** WebUI status page:
 > #### Required
 >
 > `MAVLINK_MSG_ID_HEARTBEAT`<br>
-> `MAVLINK_MSG_ID_SYSTEM_TIME` - accurate GNSS time for FLARM/OGNTP/ADS-L frequency hopping<br>
+> `MAVLINK_MSG_ID_SYSTEM_TIME` - accurate GNSS time for Air V7 / ADS-L / OGNTP frequency hopping<br>
 > `MAVLINK_MSG_ID_GPS_RAW_INT` - own aircraft position<br>
 >
 > #### Recommended
