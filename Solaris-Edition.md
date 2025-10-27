@@ -1,6 +1,7 @@
 ![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/t/h/thinknode_m6_1_1.webp)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#compatibility-3)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#certificates)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required)
@@ -43,6 +44,17 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Certificates
+
+**Elecrow&#174; ThinkNode M6** has the following certificates of compliance :
+
+* (EU) CE : [VERIFICATION OF CONFORMITY](https://www.elecrow.com/download/product/LMM14106D/CE_and_FCC_Report.zip)
+* (US) FCC : [EMC TEST REPORT](https://www.elecrow.com/download/product/LMM14106D/CE_and_FCC_Report.zip)
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware.
 
 <br>
 
@@ -203,3 +215,4 @@ Function|Pin
 ## Additional information on ThinkNode M6
 
 1. [Elecrow&#174; ThinkNode M6 Wiki](https://www.elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS.html)
+2. [User Manual](https://www.elecrow.com/download/product/LMM14106D/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_User_Manual.pdf)
