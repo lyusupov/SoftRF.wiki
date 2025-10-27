@@ -45,6 +45,8 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
 
+<br>
+
 ## Certificates
 
 **Elecrow&#174; ThinkNode M6** has the following certificates of compliance :
