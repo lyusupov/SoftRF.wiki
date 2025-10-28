@@ -18,7 +18,7 @@
 
 <br>
 
-**Pocket Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight form factor.
+**Pocket Edition** is a variant of [**SoftRF**](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight form factor.
 
 The device is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.
 
@@ -71,6 +71,7 @@ Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66
 Certificates|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)|pending
 Weight (g)|32|40
 Thickness (mm)|6.5|10
+Accessories|USB cable|USB cable<br>fixed base<br>lanyard
 
 <br>
 
