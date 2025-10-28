@@ -5,8 +5,6 @@
 * [Card vs Badge](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#card-vs-badge)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bill-of-materials)
-    * [Required](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#required)
-    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#settings)
 * [Antenna](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#antenna)
@@ -28,7 +26,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#required) tracker, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
+The **Card** is based on third-party's hardware - [**Seeed SenseCAP T1000-E**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#bill-of-materials) tracker, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).<br>
 
 ![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)
 
@@ -156,8 +154,6 @@ If you have issues with bringing up your new T1000-E or just not happy with the 
 
 ## Bill of materials
 
-### Required
-
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>4</sup><br>tracker<br>**for Meshtastic**|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://s.click.aliexpress.com/e/_DCqPbi5)<br>[Seeed&nbsp;Store&nbsp;1](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)<!--&nbsp;[2](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html)-->
@@ -170,25 +166,6 @@ Number|Part|Qty|Picture|Source
 > Effective from Spring of year 2025, Seeed Studio has started to ship [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) product. This device basically uses the same hardware as "Meshtastic" variant. --><!--_(plus one red LED)_--><!--It is expected to work with SoftRF as well.-->
 
 <br>
-
-<!--
-
-### Recommended
-
-TBD
-
-Number|Part|Qty|Picture|Source
----|---|---|---|---
-2|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-3|Antenna <br>868 MHz <sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
-
-<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** ;<br>
-&nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
-
-<br>
-
--->
 
 ## Quick start
 
