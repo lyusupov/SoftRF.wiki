@@ -1,4 +1,7 @@
-![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/t/h/thinknode_m3_lorwan_tracker_with_lanyard_1.webp)
+<img src="https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/t/h/thinknode_m3_lorwan_tracker_with_lanyard_1.webp" width="800">
+
+<br>
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#compatibility-3)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#disclaimer)
@@ -21,8 +24,10 @@ The device is supposed to require minimal skills from a user to begin with and g
 
 **Pocket** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M3**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (30+ USD).<br>
 
-![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/h/a/hardware_overview_of_thinknode_m3_lorwan_tracker.webp)
 
+<img src="https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/h/a/hardware_overview_of_thinknode_m3_lorwan_tracker.webp" width="800">
+
+<br>
 <br>
 
 ## Compatibility <sup>1</sup>
@@ -42,6 +47,30 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Pocket vs Card
+
+
+Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Pocket&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2024|2025
+Manufacturer|Seeed Studio|Elecrow
+SoC|Nordic nRF52840|Nordic nRF52840
+sub-1GHz radio|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz antenna|internal, PCB|internal, PCB
+Battery|Li-Ion 700 mAh|Li-Ion 760 mAh
+GNSS receiver|Airoha AG3335|HZM AT6558
+USB|2.0 device|2.0 device
+LED(s)|green|green<br>red<br>blue
+Button(s)|1 pc.|1 pc.
+Buzzer(s)|1 pc.|1 pc.
+Sensors|QMA6100P accelerometer<br>light<br>temperature|accelerometer<br>humidity<br>temperature
+Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
+Certificates|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)|pending
+Weight (g)|32|40
+Thickness (mm)|6.5|10
 
 <br>
 
