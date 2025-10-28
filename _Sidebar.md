@@ -13,6 +13,7 @@ Hardware
 * [Handheld](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Airventure](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Solaris](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Pocket](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Lyra](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
