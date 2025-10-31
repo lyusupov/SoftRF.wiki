@@ -60,7 +60,7 @@ Manufacturer|Seeed Studio|Elecrow
 SoC|Nordic nRF52840|Nordic nRF52840
 sub-1GHz radio|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|Semtech LR1110&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 sub-1GHz antenna|internal, PCB|internal, PCB
-Battery|Li-Ion 700 mAh|Li-Ion 770 mAh
+Battery|Li-Ion 700 mAh|Li-Ion 760 mAh
 GNSS receiver|Airoha AG3335|HZM AT6558
 USB|2.0 device|2.0 device
 LED(s)|green|green<br>red<br>blue
