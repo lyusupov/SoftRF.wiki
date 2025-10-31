@@ -395,7 +395,7 @@ If necessary, one can
 
 <br>
 
-A properly set flash memory layout should look like this:
+A properly set nRF52840 internal flash memory layout should look like this:
 
 <img src="https://github.com/user-attachments/assets/5d7b442d-dfee-4a1b-b2b7-b2afcf88df80" />
 
