@@ -402,7 +402,7 @@ A properly set nRF52840 internal flash memory layout should look like this:
 <br>
 <br>
 
-## Tools
+### Tools
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
