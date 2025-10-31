@@ -395,6 +395,15 @@ If necessary, one can
 
 <br>
 
+A properly set flash memory layout should look like this:
+
+<img src="https://github.com/user-attachments/assets/5d7b442d-dfee-4a1b-b2b7-b2afcf88df80" />
+
+<br>
+<br>
+
+## Tools
+
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
