@@ -406,3 +406,7 @@ Elecrow gives an access to Serial Wire Debug (SWD) 2.54 mm spaced pads on the PC
 <br>
 
 If necessary, one can repair the bootloader by means of the [ST-LINK V2 adapter](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#optional).
+
+A properly set nRF52840 internal flash memory layout should look like this:
+
+<img src="https://github.com/user-attachments/assets/5d7b442d-dfee-4a1b-b2b7-b2afcf88df80" />
