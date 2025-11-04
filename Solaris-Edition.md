@@ -170,7 +170,9 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 
 ## Optional equipment
 
-![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_M6-08.webp)
+<!-- ![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_M6-08.webp) -->
+
+<img src="https://media-cdn.elecrow.com/media/webp_image/wysiwyg/products/2025/LMM14106D/ThinkNode_M6_with_flexible_expansion_1.webp" width="800">
 
 ### Sensor wiring
 
@@ -178,8 +180,8 @@ Elecrow&#174; ThinkNode M6|BMP280
 ---|--- 
 3V3|<p align="center">VCC</p>
 GND|<p align="center">GND</p>
-TBD|<p align="center">SCL</p> 
-TBD|<p align="center">SDA</p> 
+P0.08|<p align="center">SCL</p> 
+P1.09|<p align="center">SDA</p> 
 
 > [!WARNING]  
 > Reported pressure altitude value may deviate from true value at any time.
@@ -192,8 +194,8 @@ There is an option to connect an external RS-232C device to UART pins of the Ele
 
 Function|Pin
 ---|---
-**Tx**D|TBD
-**Rx**D|TBD
+**Tx**D|P0.24
+**Rx**D|P0.22
 
 **Signal levels**: 3.3 Volt<br>
 **Transfer settings**: 38400 bps, 8N1<br>
