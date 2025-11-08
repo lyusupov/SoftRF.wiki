@@ -22,8 +22,10 @@
 
 **ES Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device that receives air traffic information over worldwide-standard ADS-B 1090 MHz **E**xtended **S**quitter aviation data link.
 
-**ATTENTION** ! **Purpose of this SoftRF Edition is NOT for new users!** Instead, [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition),
- [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) or [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) Editions are recommended for you to begin with.<br>
+> [!IMPORTANT]  
+> **Purpose of this SoftRF Edition is NOT for new users!**<br>
+> [Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) , [Prime Mk II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ,  [Prime Mk III](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) , [Dongle](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) or [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) Editions are recommended for a novice to begin with.
+
 **ES Edition** is for those of **current** SoftRF users who already familiar with other devices and ready to spend own time and efforts to evaluate if unique 1090ES ADS-B reception feature works appropriately for his or her needs.<br>
 <br>
 The **ES** is based upon third-party's hardware - [**HackRF One**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition#required) board, which is available for purchase at more or less reasonable price.<br>
