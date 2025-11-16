@@ -18,7 +18,7 @@
 <br>
 
 > [!TIP]
-> If the **T1000-E** disk does not come up after the Meshtastic nRF52 factory erase - reconnect the USB cable twice while holding the button pressed, as explained on the Step 1
+> If the **T1000-E** disk does not come up after the Meshtastic nRF52 factory erase - reconnect the USB cable twice while holding the button pressed, as explained at the Step 1
 
 > [!IMPORTANT]  
 > This step is required to remove some data left from Meshtastic in the T1000-E device flash memory . SoftRF Bluetooth LE feature may fail to operate properly if this step is not done
@@ -41,7 +41,7 @@
 <br>
 
 * Users of **Apple macOS** may consider to [**watch this video** from Seeed Studio](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash%20bootloader.mp4).<br>
-    Use it together with the bootloader binary file been downloaded at Step 3.
+    Use it together with the bootloader binary file been downloaded at Step 4.
 
 <img src="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash-success.png" width="800" />
 
