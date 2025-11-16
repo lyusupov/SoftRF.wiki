@@ -31,11 +31,19 @@
 
 5. Download **adafruit-nrfutil** file from [**this location**](https://github.com/adafruit/Adafruit_nRF52_nrfutil/releases) and extract the ZIP ;
 
-6. Update the bootloader. Use this picture as a reference:
+6. Update the bootloader. 
+
+* Users of **Microsoft Windows** can take this picture as a reference:
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-3.jpg" width="800">
 
 <br>
+<br>
+
+* Users of **Apple macOS** may consider to [**watch this video** from Seeed Studio](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash%20bootloader.mp4).
+
+<img src="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash-success.png" width="800" />
+
 <br>
 
 > [!IMPORTANT]  
