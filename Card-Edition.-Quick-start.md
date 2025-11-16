@@ -40,7 +40,8 @@
 <br>
 <br>
 
-* Users of **Apple macOS** may consider to [**watch this video** from Seeed Studio](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash%20bootloader.mp4).
+* Users of **Apple macOS** may consider to [**watch this video** from Seeed Studio](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash%20bootloader.mp4).<br>
+    Use it together with the bootloader binary file been downloaded at Step 3.
 
 <img src="https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/flash-success.png" width="800" />
 
