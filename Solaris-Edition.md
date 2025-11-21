@@ -172,7 +172,7 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 
 <!-- ![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_M6-08.webp) -->
 
-<img src="https://media-cdn.elecrow.com/media/webp_image/wysiwyg/products/2025/LMM14106D/ThinkNode_M6_with_flexible_expansion_1.webp" width="800">
+<img src="https://media-cdn.elecrow.com/media/webp_image/wysiwyg/products/2025/LMM14106D/ThinkNode_M6_with_flexible_expansion1.webp" width="800">
 
 ### Sensor wiring
 
