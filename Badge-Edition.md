@@ -81,13 +81,13 @@ Effective from June of year 2021 the **LilyGO&#174;** manufacturer has started t
 
 In Fall of year 2025 the LilyGO company has released an improved variant of this device named **T-Echo Plus**.
 
-This is a picture of **T-Echo** and **T-Echo Plus**, side by side.
+This is a picture of **T-Echo** and **T-Echo Plus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg), side by side.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-58.jpg)
 
 <br>
 
-Model|T-Echo|T-Echo Plus
+Model|T-Echo&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|T-Echo Plus&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
 First appearance|2021|2025
 Manufacturer|LilyGO|LilyGO
