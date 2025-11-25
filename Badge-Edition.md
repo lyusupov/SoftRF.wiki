@@ -81,7 +81,7 @@ Effective from June of year 2021 the **LilyGO&#174;** manufacturer has started t
 
 In Fall of year 2025 the LilyGO company has released an improved variant of this device named **T-Echo Plus**.
 
-This is a picture of **T-Echo** and **T-Echo Plus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg), side by side.
+This is a picture of **T-Echo**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) and **T-Echo Plus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg), side by side.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-58.jpg)
 
@@ -94,15 +94,15 @@ Manufacturer|LilyGO|LilyGO
 SoC|Nordic nRF52840|Nordic nRF52840
 QSPI flash memory|2 MB|2 MB
 sub-1GHz radio|Semtech SX1262|Semtech SX1262
-sub-1GHz antenna|external, SMA|external, SMA
+sub-1GHz antenna|6 cm, external, SMA|**17 cm**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) external, SMA
 NFC antenna|internal, PCB|internal, PCB
-Battery|Li-Ion 850 mAh|Li-Ion 2400 mAh&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Battery|Li-Ion 850 mAh|Li-Ion **2400 mA**h&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 GNSS receiver|HZM AT6558|HZM AT6558
 Display|1.54" e-Paper with backlight|1.54" e-Paper with backlight
 USB|2.0 device|2.0 device
 Buzzer||1 pc.&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|touch<br>_built-in_ [Bosch BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_built-in_ Texas Instruments DRV2605<br><br><br>
-Expansion|[power and GPIO adapter&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|_built-in_ power and GPIO adapter<br>IIC port with power supply
+Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|touch<br>_built-in_ [**Bosch BHI260 IMU**](https://lilygo.cc/products/t-bhi260ap)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_built-in_ Texas Instruments DRV2605<br><br><br>
+Expansion|_optional_ [power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|_**built-in**_ [power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)<br>IIC bus port with power supply&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
