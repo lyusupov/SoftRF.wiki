@@ -106,6 +106,16 @@ Expansion|_optional_ [power and GPIO adapter](https://github.com/lyusupov/SoftRF
 Price|45+ USD|65+ USD
 
 <br>
+
+Below is a picture of electric components located inside the **T-Echo PLus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg).<br>
+
+One may see _( right side of the picture )_ that **the PCB design of this device is exactly the same** as the earlier made **T-Echo** &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) product has.<br>
+It makes **T-Echo PLus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) design being binary compatible with all the SoftRF firmware revisions targeted for a regular **T-Echo**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) .<br>
+
+**The main difference is an expansion module** _( left side of the picture )_ that is connected to the motherboard by means of:
+* an FPC cable and
+* red & black battery wires.
+
 <br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-63.jpg)
