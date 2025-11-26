@@ -251,7 +251,7 @@ The knob has two features:
 
 > [!IMPORTANT]  
 > When you've turned the device `Off`  by the knob and then turn it `On` afterwards, please, be aware that:<br>
-> 1. `real time clock` (RTC) data will be cleared. UTC time will remain unset until very first positive GNSS fix<br>
+> 1. `Real Time Clock` (RTC) data will be cleared. UTC time will remain unset until very first positive GNSS fix<br>
 > 2. expect to wait an extended time _(also known as **cold start** time)_ to get very first GNSS fix
 
 <br>
