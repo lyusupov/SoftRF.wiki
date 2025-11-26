@@ -4,6 +4,8 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#compatibility-3)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#certificates)
+* [Pocket vs Card](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#pocket-vs-card)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#quick-start)
@@ -47,6 +49,19 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Certificates
+
+**Elecrow&#174; ThinkNode M3** has the following certificates of compliance :
+
+* (EU) CE : _TBD_
+* (US) FCC ID : **2BDNA-TNM3-ELE**
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware.
 
 <br>
 
