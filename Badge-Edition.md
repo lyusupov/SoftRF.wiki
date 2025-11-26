@@ -122,6 +122,10 @@ It makes **T-Echo PLus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/
 
 <br>
 
+One can see more of **T-Echo Plus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) pictures on [**a separate wiki page**](https://github.com/lyusupov/SoftRF/wiki/T%E2%80%90Echo-Plus).
+
+<br>
+
 ## Compatibility <sup>3</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
 ---|---|---|---|---|---|---
