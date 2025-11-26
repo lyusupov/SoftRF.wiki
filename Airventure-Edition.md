@@ -166,7 +166,7 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M5 or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Elecrow&#174;<br>ThinkNode M5&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode_m5_1.jpg)|[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m5-meshtastic-lora-signal-transceiver-esp32-s3-1-54-screen-gps-function.html)
+1|Elecrow&#174;<br>ThinkNode M5&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/media/catalog/product/cache/1917af0aa5ac872287906ce8b861b1aa/f/e/feature_of_thinknode_m5_1.jpg)|[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m5-meshtastic-lora-signal-transceiver-esp32-s3-1-54-screen-gps-function.html)<br>[AliExpress](https://www.aliexpress.com/item/1005010302848822.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
