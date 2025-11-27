@@ -101,7 +101,8 @@ GNSS receiver|HZM AT6558|HZM AT6558
 Display|1.54" e-Paper with backlight|1.54" e-Paper with backlight
 USB|2.0 device|2.0 device
 Buzzer||1 pc.&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|touch<br>_built-in_ [**Bosch BHI260 IMU**](https://lilygo.cc/products/t-bhi260ap)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_built-in_ Texas Instruments DRV2605<br><br><br>
+Haptic motor||1 pc.&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) driven by<br>Texas Instruments DRV2605
+Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|touch<br>_built-in_ [**Bosch BHI260 IMU**](https://lilygo.cc/products/t-bhi260ap)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br><br><br><br>
 Expansion|_optional_ [power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|_**built-in**_ [power and GPIO adapter](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)<br>IIC bus port with power supply&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Price|45+ USD|65+ USD
 
