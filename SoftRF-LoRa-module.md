@@ -95,7 +95,7 @@ One has a chance to build the **SoftRF LoRa** board with **Semtech SX1262** radi
 The upgrade is possible by soldering an **HPDTeK HPD16A** module
 
 > [!TIP]
-> The module has been delivered from [**LilyGO Store**](https://lilygo.cc/products/t-beam-accessories) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+> The module has been delivered from [**LilyGO Store**](https://lilygo.cc/products/t-deck-accessories) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images//SoftRF-LoRa-upgrade-4.jpg)
 
