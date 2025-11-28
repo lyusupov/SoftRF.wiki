@@ -361,7 +361,16 @@ There are few options for the enclosure to choose from:
 
 <br>
 
-2) 3MF files of another 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
+2) a [shell **designed by LilyGO**](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/raw/refs/heads/master/dimensions/T-Beam-Supreme-Shell.7z)
+
+<br>
+
+<img src="https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/refs/heads/master/dimensions/images/T-Beam-Supreme-Shell.png" width="800">
+
+<br>
+<br>
+
+3) 3MF files of one more 3D printable enclosure are available [at this location](https://www.printables.com/model/565428-lilygo-ttgo-t-beam-supreme-case).
 
 <br>
 
