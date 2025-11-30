@@ -30,14 +30,34 @@ such as Pixhawk.<br>
 
 ## Settings
 
-Please, make sure your autopilot is configured in Mission Planner as explained in this page:<br>
-[http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
+> [!IMPORTANT]  
+> In order to succeed, your autopilot (**AP**) has to be configured in [**Mission Planner**](https://github.com/ArduPilot/MissionPlanner) as explained on this page:<br>
+> [http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
+>
+> ### From AP to SoftRF
+>
+> #### Required
+>
+> `MAVLINK_MSG_ID_HEARTBEAT`<br>
+> `MAVLINK_MSG_ID_SYSTEM_TIME` - accurate GNSS time for Air V7 / ADS-L / OGNTP frequency hopping<br>
+> `MAVLINK_MSG_ID_GPS_RAW_INT` - own aircraft position<br>
+>
+> #### Recommended
+>
+> `MAVLINK_MSG_ID_SYS_STATUS` - AP battery charge level<br>
+> `MAVLINK_MSG_ID_VFR_HUD` - barometric altitude<br>
+> `MAVLINK_MSG_ID_ATTITUDE` - pitch, roll, yaw<br>
+> `MAVLINK_MSG_ID_ADSB_VEHICLE` - traffic from other connected ADS-B receivers (if any)<br>
+>
+> ### From SoftRF to AP
+>
+> `MAVLINK_MSG_ID_ADSB_VEHICLE` - air traffic received by SoftRF sub-1GHz radio<br>
+> request for `MAV_DATA_STREAM_EXTENDED_STATUS`<br>
+> request for `MAV_DATA_STREAM_EXTRA3`<br>
 
-
+<br>
 
 You should also switch your SoftRF firmware operation into UAV mode:
-
-
 
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/firmware-settings-uav.jpg) 
