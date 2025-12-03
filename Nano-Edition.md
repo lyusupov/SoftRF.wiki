@@ -159,7 +159,7 @@ Apply **SoftRF.ino.bin** firmware file taken from the ZIP above ;
 >
 > <img width="600" alt="image" src="https://github.com/user-attachments/assets/0396b0a9-1775-4f66-b4a7-d4f5bdd85b42" />
 >
-> This is an example of good looking LR1121 firmware _( factory default )_ state<br>
+> This is an example of a good looking LR1121 firmware in the factory default state<br>
 > <br>
 >
 > <img width="800" alt="image" src="https://github.com/user-attachments/assets/664dd649-a1dd-4fd0-bcc6-8a05cb7f38e0" />
