@@ -153,6 +153,19 @@ Apply **SoftRF.ino.bin** firmware file taken from the ZIP above ;
 <br>
 <br>
 
+> [!WARNING]  
+> [Recent releases of ExpressLRS firmware](https://github.com/ExpressLRS/ExpressLRS/releases/tag/3.6.0) ( V3.6.0+ ) may silently install a specific "drone" code into internal firmware of LR1121 radio at first boot time.<br>
+> In order to get the device working with SoftRF - one needs to install the V3.5+ ELRS firmware first then rollback the LR1121 internal firmware as explained in these [**Release Notes**](https://github.com/ExpressLRS/ExpressLRS/releases/tag/3.6.0).<br>
+>
+> <img width="600" alt="image" src="https://github.com/user-attachments/assets/0396b0a9-1775-4f66-b4a7-d4f5bdd85b42" />
+>
+> This is an example of good looking LR1121 firmware _( factory default )_ state<br>
+> <br>
+>
+> <img width="800" alt="image" src="https://github.com/user-attachments/assets/664dd649-a1dd-4fd0-bcc6-8a05cb7f38e0" />
+
+<br>
+
 3. Move your **Nano** and autopilot into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
 
 4. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
