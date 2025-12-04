@@ -156,9 +156,10 @@ Apply **SoftRF.ino.bin** firmware file taken from the ZIP above ;
 > [!WARNING]  
 > [Recent releases of ExpressLRS firmware](https://github.com/ExpressLRS/ExpressLRS/releases/tag/3.6.0) ( V3.6.0+ ) may silently install a specific "drone" code into internal firmware of LR1121 radio at first boot time.<br>
 > In order to get the device working with SoftRF - one needs to install the **V3.5**.x ELRS firmware first then rollback the LR1121 internal firmware as explained in these [**Release Notes**](https://github.com/ExpressLRS/ExpressLRS/releases/tag/3.6.0).<br>
+> ___
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img width="700" alt="image" src="https://github.com/user-attachments/assets/0396b0a9-1775-4f66-b4a7-d4f5bdd85b42" />
 >
-> <img width="600" alt="image" src="https://github.com/user-attachments/assets/0396b0a9-1775-4f66-b4a7-d4f5bdd85b42" />
->
+> ___
 > This is an example of a good looking LR1121 firmware in the factory default state<br>
 > <br>
 >
