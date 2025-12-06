@@ -81,7 +81,7 @@ USB|2.0 device|2.0 device
 LED(s)|green|green<br>red<br>blue
 Button(s)|1 pc.|1 pc.
 Buzzer(s)|1 pc.|1 pc.
-Sensors|QMA6100P accelerometer<br>light<br>temperature|accelerometer<br>humidity<br>temperature
+Sensors|QMA6100P accelerometer<br>light<br>temperature|SC7A20H accelerometer<br>AHT20 humidity &<br>temperature
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
 Certificates|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)|[FCC](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#certificates)
 Weight (g)|32|38.5
