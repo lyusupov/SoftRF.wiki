@@ -1,0 +1,159 @@
+
+
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#compatibility-1)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#optional)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#settings)
+* [OLED](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#oled-display)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#leds)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#optional-equipment)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#additional-information)
+
+**Labubu Edition** is a successor of SoftRF [**Balkan Edition**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Labubu** is based upon third-party's hardware - [**LilyGO&#174; T3-STM32**](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#required) board, which is available for direct purchase from manufacturer at more or less reasonable price (15+ USD).
+
+<img src="https://lilygo.cc/cdn/shop/files/LILYGO-T3-STM32_1.jpg" width="600">
+
+<br>
+
+The **LilyGO&#174; T3-STM32** is an example of cutting edge technology. It contains:
+* STMicroelectronics STM32**WL55**CC Low Power System-on-Chip ;
+    * 32-bit ARM Cortex-M4 core @ 48 MHz
+    * 32-bit ARM Cortex-M0+ core @ 48 MHz
+    * 256KB Flash **with ECC**
+    * 64KB RAM
+    * Semtech **SX1262** sub-1 GHz Long Range Low Power RF Transceiver
+* 0.96 inch 128x64 SSD1315 SPI OLED display ;
+* Type-C USB power and data port ;
+* JST PH 2.0mm Li-Ion battery connector ;
+* 4.4-6V solar battery connector ;
+* micro-SD card interface
+
+<br>
+
+![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/lilygo-T3-STM32.png)
+
+<br>
+
+## Compatibility <sup>2</sup>
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V7|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>2</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.
+
+## Disclaimer
+
+SoftRF firmware for Labubu Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO&#174; T3-STM32 board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T3-STM32 in the firmware at any time.
+
+For the time being ( December '25 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T3-STM32. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T3-STM32 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LilyGO&#174; T3-STM32&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T3-STM32-LILYGO_5.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t3-stm32)
+2|Quectel L80<br>GPS module|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Uni-gnss-7.jpg" height="264" width="380">|[AliExpress](https://www.aliexpress.com/item/1005005714697574.html)
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL** .<br>
+<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+3|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+
+<sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
+<br>
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+4|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+5|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+
+<sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
+
+<br>
+
+## Quick start
+
+TBD
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+Procedure of settings change is very similar to that the [Dongle Edition has](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<br>
+
+## OLED display
+
+Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful to monitor the device status.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Balkan-8.jpg)
+
+<br>
+
+One cat use `BOOT` button to flip display screens.
+
+<br>
+
+## LEDs
+
+When unit is **On**:<br>
+
+* steady green LED indicates unit power on status ;
+* flashing green LED indicates low battery charge level.
+
+When unit is **Off**:<br>
+
+* red LED indicates charging status.
+
+<br>
+
+## Optional equipment
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-8.jpg" width="500"><br>
+
+<br>
+
+## Additional information
+
+1. [LilyGO&#174; T3-STM32 on GitHub](https://github.com/Xinyuan-LilyGO/T3-STM32)
