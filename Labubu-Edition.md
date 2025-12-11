@@ -77,7 +77,7 @@ sub-1GHz antenna|external, SMA|external, SMA
 GNSS|ext. U-blox 7|ext. Quectel L80
 Display|ext. 0.96" OLED|**built-in** 0.96" OLED&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|STM32L052K8U3<br>USB to UART<br>USB to SWD|CH9102<br>USB to UART<br><br>
-Card interface||micro-SD&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Card interface||SPI micro-SD&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Battery|ext. Li 3V (AA size)|ext. Li-Ion 3.7V
 Button(s)|2 pcs.|2 pcs.
 Sensors|IIS2MDCTR magnetometer<br>light<br>AHT20 temperature and humidity|
