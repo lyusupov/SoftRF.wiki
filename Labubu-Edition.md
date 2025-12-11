@@ -13,6 +13,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#settings)
 * [OLED](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#oled-display)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#leds)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#additional-information)
 
@@ -171,6 +172,16 @@ When unit is **On**:<br>
 When unit is **Off**:<br>
 
 * red LED indicates charging status.
+
+<br>
+
+## Enclosure
+
+LilyGO&#174; T3-STM32 is a member of **T3 family** of LilyGO products.<br>
+It means that the STM32 board has almost the same dimensions and components layout as other members of **T3 family** do.<br>
+Highly likely that an enclosure for ESP32 version of T3 will fit to the STM32 one.<br>
+
+One can find a 3D printable enclosure for the **T3 family** by doing a web search: https://www.google.com/search?q=LilyGO+T3+case
 
 <br>
 
