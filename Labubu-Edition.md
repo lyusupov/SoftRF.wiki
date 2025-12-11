@@ -1,8 +1,9 @@
-
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Labubu-1.jpg)
 
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#compatibility-1)
+* [Labubu vs Balkan](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#labubu-vs-balkan)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#required)
@@ -61,6 +62,29 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Labubu vs Balkan
+
+Edition|[Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)|Labubu&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2022|2025
+Manufacturer|Olimex|LilyGO
+SoC|STM32WL**E5**CC|STM32WL**55**CC
+sub-1GHz radio|Semtech SX1262|Semtech SX1262
+sub-1GHz antenna|external, SMA|external, SMA
+GNSS|ext. U-blox 7|ext. Quectel L80
+Display|ext. 0.96" OLED|**built-in** 0.96" OLED&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+USB|STM32L052K8U3<br>USB to UART<br>USB to SWD|CH9102<br>USB to UART<br><br>
+Card interface||micro-SD&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Battery|ext. Li 3V (AA size)|ext. Li-Ion 3.7V
+Button(s)|2 pcs.|2 pcs.
+Sensors|IIS2MDCTR magnetometer<br>light<br>AHT20 temperature and humidity|
+Certificates|[CE](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#certificates)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
+Price|25+ EUR|15+ USD
+
+<br>
 
 ## Disclaimer
 
