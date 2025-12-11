@@ -8,7 +8,7 @@
 
 ![](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/dfu-mode2.gif)
 
-In case of troubles with use of the animated picture - watch [**this video on YouTube**](https://www.youtube.com/watch?v=eFL0ff76Os4) on how to enter the Device Firmware Upgrade (DFU) mode.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In case of troubles with use of the animated picture - watch [**this video on YouTube**](https://www.youtube.com/watch?v=eFL0ff76Os4) on how to enter the Device Firmware Upgrade (DFU) mode.
 
 2. Download a release of Meshtastic firmware for nRF52840 ( file name **firmware-nrf52840-X.X.X.XXXXXXX.zip** ) from [this location](https://github.com/meshtastic/firmware/releases) then extract **Meshtastic_nRF52_factory_erase_v3_S140_7.3.0.uf2** from the ZIP ;
 
