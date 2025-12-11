@@ -8,6 +8,8 @@
 
 ![](https://files.seeedstudio.com/wiki/SenseCAP/Meshtastic/dfu-mode2.gif)
 
+In case of troubles with use of the animated picture - watch [**this video on YouTube**](https://www.youtube.com/watch?v=eFL0ff76Os4) on how to enter the Device Firmware Upgrade (DFU) mode.
+
 2. Download a release of Meshtastic firmware for nRF52840 ( file name **firmware-nrf52840-X.X.X.XXXXXXX.zip** ) from [this location](https://github.com/meshtastic/firmware/releases) then extract **Meshtastic_nRF52_factory_erase_v3_S140_7.3.0.uf2** from the ZIP ;
 
 3. Drag the **Meshtastic_nRF52_factory_erase_v3_S140_7.3.0.uf2** file by your pointing device (mouse, trackball,...) , then drop it into **T1000-E** disk. Wait until the file transfer is complete ;
