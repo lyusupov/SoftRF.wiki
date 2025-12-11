@@ -9,6 +9,9 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#optional)
+* [Wiring](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#wiring)
+    * [GNSS](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#gnss)
+    * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#sensor)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#settings)
 * [OLED](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#oled-display)
@@ -134,6 +137,35 @@ Number|Part|Qty|Picture|Source
 
 <sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
+
+<br>
+
+## Wiring
+
+### GNSS
+
+LilyGO&#174; T3-STM32|GNSS module
+---|---
+GND|<p align="center">GND</p>
+3V3|<p align="center">VCC</p>
+PA2|<p align="center">RXD</p>
+PA3|<p align="center">TXD</p>
+PB5|<p align="center">PPS</p>
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 9600 bps, 8N1<br>
+
+### Sensor
+
+LilyGO&#174; T3-STM32|BMP280 module
+---|--- 
+3V3|<p align="center">VCC</p>
+GND|<p align="center">GND</p>
+PB8|<p align="center">SCL</p> 
+PB7|<p align="center">SDA</p> 
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
 
 <br>
 
