@@ -181,3 +181,5 @@ When unit is **Off**:<br>
 ## Additional information
 
 1. [LilyGO&#174; T3-STM32 on GitHub](https://github.com/Xinyuan-LilyGO/T3-STM32)
+2. [LilyGO&#174; T3-STM32 schematic](https://github.com/Xinyuan-LilyGO/T3-STM32/blob/master/hardware/T3_STM32%20V1.0%2024-07-30.pdf)
+
