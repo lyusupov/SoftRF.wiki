@@ -16,6 +16,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#settings)
 * [OLED](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#oled-display)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#leds)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#battery-life)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition#additional-information)
@@ -74,17 +75,17 @@ No "bells and whistles" so far.
 Edition|[Balkan](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)|Labubu&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
 First appearance|2022|2025
-Manufacturer|Olimex|LilyGO
+Manufacturer|Olimex|LilyGO&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 SoC|STM32WL**E5**CC|STM32WL**55**CC
 sub-1GHz radio|Semtech SX1262|Semtech SX1262
 sub-1GHz antenna|external, SMA|external, SMA
 GNSS|ext. U-blox 7|ext. Quectel L80
-Display|ext. 0.96" OLED|**built-in** 0.96" OLED&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Display|ext. 0.96" I<sup>2</sup>C OLED|**built-in** 0.96" **SPI** OLED&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|STM32L052K8U3<br>USB to UART<br>USB to SWD|CH9102<br>USB to UART<br><br>
 Card interface||SPI micro-SD&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 Battery|ext. Li 3V (AA size)|ext. Li-Ion 3.7V
 Button(s)|2 pcs.|2 pcs.
-Sensors|IIS2MDCTR magnetometer<br>light<br>AHT20 temperature and humidity|
+Sensors|IIS2MDCTR magnetometer<br>light<br>AHT20 temperature and humidity|ext. I<sup>2</sup>C Bosch BMP280<br><br><br>
 Certificates|[CE](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition#certificates)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 Price|25+ EUR|15+ USD
 
@@ -120,6 +121,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 3|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DksASpH)
 4|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+5|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
@@ -129,11 +131,11 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-5|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
-6|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
-7|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
-8|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
-9|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
+6|868 MHz SMA dipole antenna&nbsp;<sup>5</sup>|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/ant_868_1.jpg)|[AliExpress](https://www.aliexpress.com/item/32811191641.html)
+7|micro SD card|1|<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">|[AliExpress](https://s.click.aliexpress.com/e/_DEFhJuh)
+8|LilyGO&#174; T-Dongle|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-3.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_AEPlEb)
+9|MAX3232 RS232<br>TTL adapter|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/max3232.jpg" height="260" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32968604067.html)
+10|Bluetooth<br>HC-05|1|<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/hc05.jpg" width="300">|[AliExpress](https://www.aliexpress.com/item/-/32995406065.html)
 
 <sup>5</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** .<br>
@@ -204,6 +206,18 @@ When unit is **On**:<br>
 When unit is **Off**:<br>
 
 * red LED indicates charging status.
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">45 mA</p>
+
+Operating time from a full charge depends on your actual battery capacity.
 
 <br>
 
