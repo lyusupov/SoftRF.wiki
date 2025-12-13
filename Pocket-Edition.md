@@ -17,6 +17,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#additional-information-on-thinknode-m3)
+* [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#troubleshooting)
 
 <br>
 
@@ -233,3 +234,10 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 
 1. [Elecrow&#174; ThinkNode M3 Wiki](https://www.elecrow.com/wiki/ThinkNode_M3_LoRaWan_Tracker_With_GPSWiFiBLE_function_For_Indoor_and_Outdoor_Positioning.html)
 2. [User Manual](https://www.elecrow.com/download/product/ILM13803D/ThinkNode_M3_User_Manual.pdf)
+
+<br>
+
+## Troubleshooting
+
+If you were unfortunate to receive the ThinkNode M3 with **USB magnetic lock issue** - you can watch this video on how to apply a fix by reverting polarity of one of the cable's magnets:  https://www.youtube.com/watch?v=Pyd5iXhsMMQ
+
