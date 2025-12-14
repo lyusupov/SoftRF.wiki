@@ -23,7 +23,7 @@ This device is supposed to require minimal skills from a user to begin with and 
 
 **Solaris** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M6**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (80+ USD).<br>
 
-![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_m6_2.webp)
+![](https://media-cdn.elecrow.com/media/webp_image/wysiwyg/products/2025/LMM14606D/interface_overview_of_thinknode_m6.webp)
 
 <br>
 
