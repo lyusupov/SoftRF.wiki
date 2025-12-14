@@ -52,7 +52,7 @@ No "bells and whistles" so far.
 **Elecrow&#174; ThinkNode M6** has the following certificates of compliance :
 
 * (EU) CE : [VERIFICATION OF CONFORMITY](https://www.elecrow.com/download/product/LMM14106D/CE_and_FCC_Report.zip)
-* (US) FCC ID : **2BDNA-TNM6-ELE** , [EMC TEST REPORT](https://www.elecrow.com/download/product/LMM14106D/CE_and_FCC_Report.zip)
+* (US) FCC ID : [**2BDNA-TNM6-ELE**](https://www.fccinsights.com/shenzhen-elecrow-limited/2BDNA-TNM6-ELE) , [EMC TEST REPORT](https://www.elecrow.com/download/product/LMM14106D/CE_and_FCC_Report.zip)
 
 It means that this device is approved by corresponding agencies for:
 - land use and
