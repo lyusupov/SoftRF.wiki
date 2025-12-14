@@ -5,6 +5,8 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
@@ -87,6 +89,16 @@ Number|Part|Qty|Picture|Source
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+### Recommended
+
+TBD
+
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+3|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 <br>
 
