@@ -258,3 +258,9 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 
 If you were unfortunate to receive the ThinkNode M3 with **USB magnetic lock issue** - you can watch this video on how to apply a fix by reverting polarity of one of the cable's magnets:  https://www.youtube.com/watch?v=Pyd5iXhsMMQ
 
+> [!CAUTION]
+> Downside of this workaround is that **the USB cable becomes permissible to a reverse polarity connection**.<br>
+> When you are going to connect this device to a PC - make sure that the USB magnetic lock is attached as shown on the picture:
+
+<img src="https://github.com/user-attachments/assets/36d2e8b5-ec0f-4453-b836-f6d3106f60bf" width="400">
+
