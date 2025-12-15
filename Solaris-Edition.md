@@ -94,7 +94,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-2|SP11 male connector|1|![](https://github.com/user-attachments/assets/44f5767a-7881-4ada-a61c-8a6d1bf9612f)|TBD
+2|SP11 male connector|2|![](https://github.com/user-attachments/assets/44f5767a-7881-4ada-a61c-8a6d1bf9612f)|TBD
 
 ### Optional
 
