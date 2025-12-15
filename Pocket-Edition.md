@@ -98,7 +98,7 @@ Accessories|USB cable|USB cable<br>fixed base<br>lanyard
 
 * M3 has more of LEDs
 * has nice "fixed base" clip
-* Elecrow ThinkNode M3 comes with pre-installed Adafruit bootloader that uses most widely used Nordic SoftDevice 6.1.1. It makes [**a lot easier to install SoftRF firmware on the M3**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) rather than Seeed T1000-E - no extra steps necessary, just drag and drop a UF2 file and that's it. 
+* Elecrow ThinkNode M3 comes with pre-installed Adafruit bootloader and most widely used Nordic SoftDevice 6.1.1. It makes [**a lot easier to install SoftRF firmware on the M3**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) rather than Seeed T1000-E - no extra steps necessary, just drag and drop a UF2 file and that's it. 
 
 <br>
 
