@@ -110,6 +110,11 @@ TBD
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Solaris-1.jpg" width="600">
+
+<br>
+<br>
+
 Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
 
 Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
