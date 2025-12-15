@@ -68,6 +68,11 @@ It means that this device is approved by corresponding agencies for:
 
 ## Pocket vs Card
 
+This is a picture of SoftRF [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) and **Pocket** Editions, side by side.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Pocket-2.jpg)
+
+<br>
 
 Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Pocket&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
@@ -126,6 +131,11 @@ TBD
 ## Settings
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Pocket-1.jpg" width="600">
+
+<br>
+<br>
 
 Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
 
