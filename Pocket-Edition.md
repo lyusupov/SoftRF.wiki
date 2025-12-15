@@ -187,6 +187,14 @@ When unit is **On**:<br>
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
 
 <br>
+<br>
+
+Press and keep holding the button for more than 20 seconds to enter [**Adafruit bootloader USB Mass Storage mode**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#nrf52840).
+
+When unit is in **Adafruit bootloader USB Mass Storage mode**:<br>
+- press, keep holding for more than 10 seconds then release the button to leave the **Adafruit bootloader USB Mass Storage mode**.
+
+<br>
 
 ## Bluetooth LE
 
