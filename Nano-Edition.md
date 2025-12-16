@@ -138,9 +138,6 @@ MAVLink 1.0|57600
 1. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32C3/SoftRF) and unzip the archive ; <br>
 <!--For the time being users of **Nano Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.-->
 
-> [!IMPORTANT]  
-> **Nano Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
-
 2. **RadioMaster&#174; XR1** comes with pre-installed [**ExpressLRS**](https://github.com/ExpressLRS/ExpressLRS) firmware.<br>
 One can use ExpressLRS WebUI to make a backup and install SoftRF firmware afterwards.<br>
 Apply **SoftRF.ino.bin** firmware file taken from the ZIP above ;
