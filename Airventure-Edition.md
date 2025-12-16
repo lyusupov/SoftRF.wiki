@@ -177,9 +177,7 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 > [!TIP]  
-> For the time being users of **Airventure Edition** should [build and install the SoftRF firmware](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
-
-<!--**Airventure Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.-->
+> **Airventure Edition** is currently supported by recent [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
 
 1. Connect the **Airventure** device to a PC with bundled Type-C USB cable. Power it up by button press ;
 
@@ -188,30 +186,30 @@ Number|Part|Qty|Picture|Source
 > [!IMPORTANT]  
 > Once you install SoftRF over Meshtastic, please, be aware that further [SoftRF WebUI OTA firmware update method](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-%28Web-method%29#esp32) may not work. Next time you'll decide to update the **Airventure** - you should use the Web Flasher method again.
 
-<!-- 3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ; -->
+3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ;
 
-3. Select `ThinkNode M5` target and custom firmware file as follows :
+4. Select `ThinkNode M5` target and custom firmware file as follows :
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-2.jpg" width="800">
 
 <br>
 <br>
 
-4. Complete the firmware installation procedure ;
+5. Complete the firmware installation procedure ;
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Gizmo-5.jpg" width="800">
 
 <br>
 
-5. Move your **Airventure** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby ;
+6. Move your **Airventure** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby ;
 
-6. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
+7. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
 **SSID**: SoftRF-XXXXXX<br>
 **Key**: 12345678<br>
 
-7. Use a browser and proceed to this URL: _http://192.168.1.1_ ;
+8. Use a browser and proceed to this URL: _http://192.168.1.1_ ;
 
-8. A page like this should come up:<br>
+9. A page like this should come up:<br>
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-20.jpg)
 
