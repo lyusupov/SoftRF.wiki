@@ -176,9 +176,6 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-> [!TIP]  
-> **Airventure Edition** is currently supported by recent [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
-
 1. Connect the **Airventure** device to a PC with bundled Type-C USB cable. Power it up by button press ;
 
 2. Open up [**Meshtastic Flasher**](https://flasher.meshtastic.org) website in either **Chrome** or **Edge** browser ;
@@ -187,6 +184,9 @@ Number|Part|Qty|Picture|Source
 > Once you install SoftRF over Meshtastic, please, be aware that further [SoftRF WebUI OTA firmware update method](https://github.com/lyusupov/SoftRF/wiki/Firmware-update-%28Web-method%29#esp32) may not work. Next time you'll decide to update the **Airventure** - you should use the Web Flasher method again.
 
 3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ;
+
+> [!TIP]  
+> **Airventure Edition** is currently supported by recent [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
 
 4. Select `ThinkNode M5` target and custom firmware file as follows :
 
