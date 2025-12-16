@@ -182,9 +182,6 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-> [!IMPORTANT]  
-> **Handheld Edition** is currently supported by recent [**Release 1.7.1**](https://github.com/lyusupov/SoftRF/releases/tag/1.7.1) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
-
 1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
 2. use [instructions for Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Handheld** device.<br>
 
