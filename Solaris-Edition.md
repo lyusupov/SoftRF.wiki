@@ -11,6 +11,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le)
+* [Charging](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#additional-information-on-thinknode-m6)
@@ -184,6 +185,27 @@ This is a list of mobile applications that are known good to operate with the **
 * [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Charging
+
+* device is **ON**
+
+Use a Bluetooth LE app, such as [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator), to monitor charging progress / battery voltage.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/6d9913b4-e072-400e-bf8c-b3a2e3b87f8e" width="400">
+
+<br>
+<br>
+
+* device is in **Sleep**
+
+A tool like that can help to realize when charging process is complete.
+
+<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">
 
 <br>
 
