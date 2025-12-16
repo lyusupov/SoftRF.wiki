@@ -135,7 +135,13 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+> [!IMPORTANT]  
+> **Pocket Edition** is currently supported by recent [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+
+1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
+2. use [instructions for Card Edition](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Pocket** device.<br> Begin from **Step 9**.
+
+<br>
 
 ## Settings
 
