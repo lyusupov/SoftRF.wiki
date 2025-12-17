@@ -273,7 +273,7 @@ Function|Pin
 
 ## Troubleshooting
 
-1. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection (38400, 8N1).<br>
+1. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection ( **38400, 8N1** ).<br>
    This is how a good boot log looks like:
 
 <img width="800" src="https://github.com/user-attachments/assets/73b19d51-af9f-4add-9463-47c1ef180031" />
