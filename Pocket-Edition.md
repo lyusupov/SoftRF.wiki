@@ -293,6 +293,8 @@ A tool like that can help to realize when charging process is complete.
 
 ## Troubleshooting
 
+1. USB cable magnet does not stick to the device
+
 If you were unfortunate to receive the ThinkNode M3 with **USB magnetic lock issue** - you can watch this video on how to apply a fix by reverting polarity of one of the cable's magnets:  https://www.youtube.com/watch?v=Pyd5iXhsMMQ
 
 > [!CAUTION]
@@ -300,4 +302,9 @@ If you were unfortunate to receive the ThinkNode M3 with **USB magnetic lock iss
 > When you are going to connect this device to a PC - make sure that the USB magnetic lock is attached as shown on the picture:
 
 <img src="https://github.com/user-attachments/assets/36d2e8b5-ec0f-4453-b836-f6d3106f60bf" width="400">
+
+2. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection.<br>
+   This is how a good boot log looks like:
+
+<img width="800" src="https://github.com/user-attachments/assets/8dcfb408-6685-4e6b-8f49-fddc2e5ab381" />
 
