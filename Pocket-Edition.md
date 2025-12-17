@@ -303,7 +303,7 @@ If you were unfortunate to receive the ThinkNode M3 with **USB magnetic lock iss
 
 <img src="https://github.com/user-attachments/assets/36d2e8b5-ec0f-4453-b836-f6d3106f60bf" width="400">
 
-2. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection.<br>
+2. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection (38400, 8N1).<br>
    This is how a good boot log looks like:
 
 <img width="800" src="https://github.com/user-attachments/assets/8dcfb408-6685-4e6b-8f49-fddc2e5ab381" />
