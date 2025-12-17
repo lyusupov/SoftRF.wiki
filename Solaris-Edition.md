@@ -15,6 +15,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#additional-information-on-thinknode-m6)
+* [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#troubleshooting)
 
 <br>
 
@@ -267,3 +268,14 @@ Function|Pin
 
 1. [Elecrow&#174; ThinkNode M6 Wiki](https://www.elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS.html)
 2. [User Manual](https://www.elecrow.com/download/product/LMM14106D/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_User_Manual.pdf)
+
+<br>
+
+## Troubleshooting
+
+1. If you are in doubts that your device powers up properly - you can monitor the boot sequence over USB cable connection.<br>
+   This is how a good boot log looks like:
+
+<img width="800" src="https://github.com/user-attachments/assets/73b19d51-af9f-4add-9463-47c1ef180031" />
+
+
