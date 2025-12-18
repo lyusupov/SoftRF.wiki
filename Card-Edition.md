@@ -376,9 +376,17 @@ Recommended connection method is Bluetooth LE.
 
 ## Troubleshooting
 
-If USB bootloader located in nRF52840 MCU's internal flash memory gets corrupt - the device appears as a 'bricked' one.
+1. If you are in doubts that your device powers up properly - you can monitor the boot sequence over [USB cable connection](https://googlechromelabs.github.io/serial-terminal/) ( **38400, 8N1** ).<br>
+   This is how a good boot log looks like:
 
-Seeed Studio uses transparent plastic casing and Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
+<img width="800" src="https://github.com/user-attachments/assets/1e807165-9dbd-4475-beb3-2cc0236d91fe" />
+
+<br>
+<br>
+
+2. If USB bootloader located in nRF52840 MCU's internal flash memory gets corrupt - the device appears as a 'bricked' one.
+
+   Seeed Studio uses transparent plastic casing and Serial Wire Debug (SWD) 2.54 mm spaced pads on the PCB.
 
 <br>
 
