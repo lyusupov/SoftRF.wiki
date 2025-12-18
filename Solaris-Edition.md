@@ -23,6 +23,8 @@
 
 **Solaris** employs a concept of "**once installed on an aircraft - it runs forever**". Air traffic data gets delivered to a user by means of a [**wireless Bluetooth LE connection**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le). Device settings are accessible by the Bluetooth LE as well. A data transfer over [**wired connection is also available**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#serial-port) as an alternative method.
 
+There is an option to [**connect an external air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition/_edit#sensor-wiring) by means of I<sup>2</sup>C bus.
+
 This device is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.
 
 **Solaris** is based on third-party's hardware - [**Elecrow&#174; ThinkNode M6**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (80+ USD).<br>
