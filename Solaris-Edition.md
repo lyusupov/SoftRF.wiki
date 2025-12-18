@@ -240,10 +240,12 @@ P1.09|<p align="center">SDA</p>
 
 There is an option to connect an external RS-232C device to UART pins of the Elecrow&#174; ThinkNode M6 MCU.
 
-Function|Pin
----|---
-**Tx**D|P0.24
-**Rx**D|P0.22
+Function|Elecrow&#174; TN-M6|RS-232 adapter
+---|---|--
+**Tx**D|<p align="center">P0.24</p>|<p align="center">**Rx**D</p>
+**Rx**D|<p align="center">P0.22</p>|<p align="center">**Tx**D</p>
+Power|<p align="center">3V3</p>|<p align="center">VCC</p>
+Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 **Signal levels**: 3.3 Volt<br>
 **Transfer settings**: 38400 bps, 8N1<br>
