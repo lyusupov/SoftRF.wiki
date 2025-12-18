@@ -429,7 +429,7 @@ The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** 
 
 > [!TIP]
 > The item pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
-> 868 MHz version of the product is [available on **AliExpress**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII/_edit#required) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+> 868 MHz version of the product is [available on **AliExpress**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#required) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
 
