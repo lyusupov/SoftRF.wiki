@@ -173,7 +173,7 @@ Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Editio
 
 ## Settings
 
-[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-6.jpg)
 
@@ -376,7 +376,7 @@ Recommended connection method is Bluetooth LE.
 
 ## Troubleshooting
 
-1. If you are in doubts that your device powers up properly - you can monitor the boot sequence over [USB cable connection](https://googlechromelabs.github.io/serial-terminal/) ( **38400, 8N1** ).<br>
+1. If you are in doubts that your device powers up properly - you can monitor the boot sequence with [USB cable connection](https://googlechromelabs.github.io/serial-terminal/) ( **38400, 8N1** ).<br>
    This is how a good boot log looks like:
 
 <img width="800" src="https://github.com/user-attachments/assets/1e807165-9dbd-4475-beb3-2cc0236d91fe" />
