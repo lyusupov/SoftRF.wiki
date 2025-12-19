@@ -120,7 +120,7 @@ Number|Part|Qty|Picture|Source
 
 ## Settings
 
-[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600"](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Solaris-1.jpg" width="600">
 
