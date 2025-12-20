@@ -89,7 +89,7 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M6 or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Elecrow&#174;<br>ThinkNode M6&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_m6_1.webp)|[Elecrow&nbsp;Store](https://www.elecrow.com/thinknode-m6-outdoor-solar-power-for-meshtastic-powered-by-nrf52840-supports-gps.html)
+1|Elecrow&#174;<br>ThinkNode M6&nbsp;<sup>2</sup>|1|![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_m6_1.webp)|[Elecrow&nbsp;Store<br>1](https://www.elecrow.com/thinknode-m6-outdoor-solar-power-for-meshtastic-powered-by-nrf52840-supports-gps.html)&nbsp;[2](https://www.elecrow.com/thinknode-m6-outdoor-solar-power-for-lora-powered-by-nrf52840-supports-gps.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
