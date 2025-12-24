@@ -11,6 +11,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le)
+* [Device Id](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#device-id)
 * [Charging](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#skyview)
@@ -194,6 +195,17 @@ This is a list of mobile applications that are known good to operate with the **
 * [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Device Id
+
+When a user wants to register a SoftRF device in OGN or other aircrafts database - it's Id can be obtained with assistance of **SoftRF Tool** application.
+
+Protocol|Id
+---|---
+OGNTP<br>Legacy<br>P3I<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
+FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86de369a54c9)
 
 <br>
 
