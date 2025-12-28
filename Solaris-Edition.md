@@ -9,6 +9,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#settings)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#leds)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#device-id)
@@ -139,6 +140,13 @@ If you are an application developer and you think about to add the **Solaris** c
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
 
 <br>
+
+## LEDs
+
+Red LED indicates unit power on status.<br>
+Flashing red LED indicates low battery charge level.
+
+Blue LED has no function at this time.
 
 ## Buttons
 
