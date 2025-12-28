@@ -292,6 +292,7 @@ Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 1. [Elecrow&#174; ThinkNode M6 Wiki](https://www.elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS.html)
 2. [User Manual](https://www.elecrow.com/download/product/LMM14106D/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_User_Manual.pdf)
+3. [Elecrow&#174; ThinkNode M6 on GitHub](https://github.com/Elecrow-RD/ThinkNode-M6-Outdoor-Solar-Power-for-LoRa)
 
 <br>
 
