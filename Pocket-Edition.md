@@ -16,7 +16,8 @@
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#bluetooth-le)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#device-id)
-* [Charging](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#charging)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#battery-life)
+    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#additional-information-on-thinknode-m3)
@@ -259,7 +260,23 @@ FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86d
 
 <br>
 
-## Charging
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">TBD</p>
+Sleep&nbsp;<sup>3</sup>|<p align="center"><1 mA</p>
+
+<sup>3</sup> - the value may vary depending on hardware revision and firmware version
+
+Operating time from a full charge depends on your actual battery capacity.
+
+When battery charge level is getting low - the green LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the **Pocket** will enter into low power (`deep sleep`) mode.
+
+### Charging
 
 * device is **ON**
 
