@@ -269,7 +269,7 @@ Mode|Average current
 Active|<p align="center">TBD</p>
 Sleep&nbsp;<sup>3</sup>|<p align="center"><1 mA</p>
 
-<sup>3</sup> - the value may vary depending on hardware revision and firmware version
+<sup>3</sup> - the value may vary for different hardware revisions and firmware versions
 
 Operating time from a full charge depends on your actual battery capacity.
 
