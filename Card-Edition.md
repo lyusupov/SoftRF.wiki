@@ -114,7 +114,7 @@ This is a picture of [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-E
 
 <br>
 
-Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card
 ---|---|---
 First appearance|2021|2024
 Manufacturer|LilyGO|Seeed Studio
@@ -171,6 +171,15 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Card** device.<br>
+
+<br>
+
+> [!TIP]
+> If you are not certain that you can manage to install the SoftRF firmware into the **Card Edition** successfully - you may consider to try another SoftRF device. The [**Pocket Edition**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is very similar to the **Card** one but needs much lesser of user experience to succeed.
+
+[<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Pocket-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)
+
+<br>
 
 ## Settings
 
