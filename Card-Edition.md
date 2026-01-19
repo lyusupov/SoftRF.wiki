@@ -175,7 +175,7 @@ Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Editio
 <br>
 
 > [!TIP]
-> If you are not certain that you can manage to install the SoftRF firmware into the **Card Edition** successfully - you may consider to try another SoftRF device. The [**Pocket Edition**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is very similar to the **Card** one but needs much lesser of user experience to succeed.
+> If you are not certain that you can manage to install the SoftRF firmware into your **Card Edition** successfully - you may consider to try another SoftRF device. The [**Pocket Edition**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is very similar to the **Card** one but needs much lesser of user experience to succeed.
 
 [<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Pocket-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)
 
