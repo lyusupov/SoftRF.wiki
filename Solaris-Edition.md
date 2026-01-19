@@ -13,7 +13,8 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#buttons)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#bluetooth-le)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#device-id)
-* [Charging](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#charging)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#battery-life)
+    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#skyview)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition#additional-information-on-thinknode-m6)
@@ -217,7 +218,20 @@ FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86d
 
 <br>
 
-## Charging
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">70 mA</p>
+
+Operating time from a full charge depends on your actual battery capacity.
+
+When battery charge level is getting low - the red LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the **Solaris** will enter into low power (`deep sleep`) mode.
+
+### Charging
 
 * device is **ON**
 
