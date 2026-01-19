@@ -242,7 +242,7 @@ A tool like that can help to realize when charging process is complete.
 
 <!-- ![](https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS/thinknode_M6-08.webp) -->
 
-<img src="https://media-cdn.elecrow.com/media/webp_image/wysiwyg/products/2025/LMM14606D/ThinkNode_M6_with_flexible_expansion_1.webp" width="800">
+<img src="https://www.elecrow.com/wiki/assets/images/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports/image35.webp" width="800">
 
 ### Sensor wiring
 
