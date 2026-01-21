@@ -276,7 +276,7 @@ one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
 
 <br>
 
-[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
 
 <p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
