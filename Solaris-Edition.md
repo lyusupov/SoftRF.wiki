@@ -288,6 +288,12 @@ Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 <br>
 
+Use the [**SoftRF Configuration Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) to alter direction of data output.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-51.jpg)
+
+<br>
+
 ### SkyView
 
 [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Solaris Edition**.
