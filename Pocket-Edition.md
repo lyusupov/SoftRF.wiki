@@ -61,8 +61,8 @@ No "bells and whistles" so far.
 
 **Elecrow&#174; ThinkNode M3** has the following certificates of compliance :
 
-* (EU) CE : _TBD_
-* (US) FCC ID : **2BDNA-TNM3-ELE**
+* (EU) CE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; : [**CE RED**](https://www.elecrow.com/download/product/ILO13903D/ThinkNode-M3%C2%A0CE-RED_Cert.pdf)
+* (US) FCC ID : [**2BDNA-TNM3-ELE**](https://www.elecrow.com/download/product/ILO13903D/ThinkNode_M3_FCC.pdf)
 
 It means that this device is approved by corresponding agencies for:
 - land use and
@@ -93,7 +93,7 @@ Button(s)|1 pc.|1 pc.
 Buzzer(s)|1 pc.|1 pc.
 Sensors|QMA6100P accelerometer<br>light<br>temperature|SC7A20H accelerometer<br>AHT20 humidity &<br>temperature
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
-Certificates|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)|[FCC](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#certificates), CE
+Certificates|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#certificates)|[FCC, CE](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition#certificates)
 Weight (g)|32|38.5
 Thickness (mm)|6.5|10
 Accessories|USB cable|USB cable<br>fixed base<br>lanyard
