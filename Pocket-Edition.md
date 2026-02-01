@@ -128,7 +128,7 @@ If you have issues with bringing up your new Elecrow&#174; ThinkNode M3 or just 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Elecrow&#174;<br>ThinkNode M3&nbsp;<sup>2</sup>|1|![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/p/a/package_list_of_thinknode_m3_tracker_1.webp)|[Elecrow&nbsp;Store<br>1](https://www.elecrow.com/thinknode-m3-lorawan-tracker-with-gps-wifi-ble-function-for-indoor-and-outdoor-positioning.html)&nbsp;[2](https://www.elecrow.com/thinknode-m3-meshtastic-tracker-with-gps-wifi-ble-function-for-indoor-and-outdoor-positioning.html)
+1|Elecrow&#174;<br>ThinkNode M3&nbsp;<sup>2</sup>|1|![](https://media-cdn.elecrow.com/media/webp_image/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/p/a/package_list_of_thinknode_m3_tracker_1.webp)|[Elecrow&nbsp;Store<br>1](https://www.elecrow.com/thinknode-m3-lorawan-tracker-with-gps-wifi-ble-function-for-indoor-and-outdoor-positioning.html)&nbsp;[2](https://www.elecrow.com/thinknode-m3-meshtastic-tracker-with-gps-wifi-ble-function-for-indoor-and-outdoor-positioning.html)<br>[AliExpress<br>1](https://www.aliexpress.com/item/1005011623966939.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
