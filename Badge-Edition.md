@@ -113,6 +113,9 @@ Below is a picture of electric components located inside the **T-Echo PLus**&nbs
 One may see _( right side of the picture )_ that **the PCB design of this device is exactly the same** as the earlier made **T-Echo** &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) product has.<br>
 It makes **T-Echo PLus**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) design being binary compatible with all the SoftRF firmware revisions targeted for a regular **T-Echo**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) .<br>
 
+> [!TIP]  
+> **LilyGO&#174; T-Echo Plus** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is the best supported by recent SoftRF [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) .
+
 **The main difference is an expansion module** _( left side of the picture )_ that is connected to the motherboard by means of:
 * an FPC cable and
 * red & black battery wires.
@@ -300,6 +303,9 @@ Number|Part|Qty|Picture|Source
 
 Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Badge** device.<br>
 One may also consider to [**watch this video**](https://www.youtube.com/watch?v=vQITpX5nyfg) on YouTube that was made by a user of the **Badge Edition**.
+
+> [!TIP]  
+> **LilyGO&#174; T-Echo Plus** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is the best supported by recent SoftRF [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) .
 
 ## Settings
 
