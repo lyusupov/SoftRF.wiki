@@ -166,6 +166,9 @@ The radio has been initialized by SoftRF firmware and is able to transmit and re
 
 A user has now chance to build the **SoftRF LoRa** board with **Semtech LR2021** radio ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
+For the moment I've ran out of spare **SoftRF LoRa** PCBs.<br>
+I didn't want to wait for a new batch and decided to speed up development by using a prototype board at this time.
+
 <br>
 
 <img src="https://github.com/user-attachments/assets/eb574eab-f9fe-4293-9dca-e702337986f7" width="500">
