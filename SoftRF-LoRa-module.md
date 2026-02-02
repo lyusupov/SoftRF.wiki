@@ -4,7 +4,10 @@
 * [BOM](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#bill-of-materials)
 * [Errata](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#errata)
 * [Upgrade with **Semtech SX1262** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-semtech-sx1262-radio)
-* [Upgrade with most recent **Semtech LR1121** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-most-recent-semtech-lr1121-radio) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Upgrade with **Semtech LR1121** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-semtech-lr1121-radio) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Upgrade with most recent **Semtech LR2021** radio](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#upgrade-with-most-recent-semtech-lr2021-radio) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<br>
 
 This module is designed to be pin-to-pin compatible with Nordic NRF905-based one.<br>
 Physical dimensions are very close.
@@ -103,9 +106,9 @@ This module is mostly pin compatible with HopeRF RFM95-868 one listed in the BoM
 
 <br>
 
-# Upgrade with most recent **Semtech LR1121** radio
+# Upgrade with **Semtech LR1121** radio
 
-A user has now chance to build the **SoftRF LoRa** board with **Semtech LR1121** radio ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+One has a chance to build the **SoftRF LoRa** board with **Semtech LR1121** radio ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
@@ -114,7 +117,7 @@ A user has now chance to build the **SoftRF LoRa** board with **Semtech LR1121**
 <br>
 <br>
 
-The upgrade is possible by soldering this new **LilyGO T-LR1121** module _( also known as [**HPDTeK HPD-16E**](https://www.hpdtek.cn/productinfo/3501934.html) )_
+The upgrade is possible by soldering a **LilyGO T-LR1121** module _( also known as [**HPDTeK HPD-16E**](https://www.hpdtek.cn/productinfo/3501934.html) )_
 
 > [!TIP]
 > The modules pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
@@ -156,6 +159,41 @@ The radio has been initialized by SoftRF firmware and is able to transmit and re
 
 <br>
 <br>
+<br>
+<br>
+
+# Upgrade with most recent **Semtech LR2021** radio
+
+A user has now chance to build the **SoftRF LoRa** board with **Semtech LR2021** radio ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/eb574eab-f9fe-4293-9dca-e702337986f7" width="500">
+
+<br>
+<br>
+
+The upgrade is possible by soldering this new **LilyGO T-LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) module
+
+> [!TIP]
+> The module pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/638819bd-cfa0-420f-a393-723e0921a9f0" width="800">
+
+<br>
+<br>
+
+The radio has been initialized by SoftRF firmware and is able to transmit and receive.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/5b8dedbe-df73-4d14-aaab-8fda42f401c1" />
+
+<br>
+<br>
+
 
 
 
