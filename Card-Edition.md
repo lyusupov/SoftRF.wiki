@@ -157,7 +157,7 @@ If you have issues with bringing up your new T1000-E or just not happy with the 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>4</sup><br>tracker<br>**for Meshtastic**|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://www.aliexpress.com/item/1005009792014291.html)<br>[Seeed&nbsp;Store&nbsp;1](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)<!--&nbsp;[2](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html)-->
+1|Seeed<br>SenseCAP<br>**T1000-E**&nbsp;<sup>4</sup><br>tracker<br>**for Meshtastic**|1|![](https://www.cnx-software.com/wp-content/uploads/2024/09/T1000-E-Tracker.jpg)|[AliExpress&nbsp;1](https://s.click.aliexpress.com/e/_DEkUvtj)&nbsp;[2](https://www.aliexpress.com/item/1005008285553299.html)<br>[Seeed&nbsp;Store&nbsp;1](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html)<!--&nbsp;[2](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html)-->
 
 > [!IMPORTANT]
 > <sup>4</sup> - Seeed Studio SenseCAP T1000-A, -B, -C and -D products are using different hardware and therefore NOT supported by SoftRF project !<br>
