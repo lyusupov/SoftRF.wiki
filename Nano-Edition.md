@@ -248,7 +248,7 @@ When unit is **On**:<br>
 3. [ExpressLRS on GitHub](https://github.com/ExpressLRS/ExpressLRS)
 4. [Oscar Liang article](https://oscarliang.com/radiomaster-xr1-xr2-xr3-xr4-elrs-receivers/)
 5. [SoftRF UAV Edition thread on **ArduPilot**.org forum](https://discuss.ardupilot.org/t/diy-flarm-ogn-fanet-receiver-for-displaying-gliders-and-motorplanes-in-mission-planner/39341)
-6. [A thread on **iNav** GitHub](https://github.com/iNavFlight/inav/issues/11065)
+6. [A thread on **iNav** GitHub](https://github.com/iNavFlight/inav/issues/11065) &nbsp; , &nbsp; [**SoftR**F & iNav video on YouTube](https://www.youtube.com/watch?v=Ypb1H49XuPY)
 <!-- 7. [Reverse engineered schematic of RadioMaster XR1](https://github.com/sanko0112/Racelink/tree/main/Radiomaster_XR1_Shematic) -->
 
 
