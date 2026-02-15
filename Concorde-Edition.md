@@ -54,7 +54,7 @@ The product specs say that
 <br>
 <br>
 
-This display brightness value of 500 nits ( cd/m² ) is less than typical 1000+ nits of luminosity necessary to counter against direct sun light.
+This display brightness value of 500 nits ( cd/m² ) is less than typical 1000+ nits of luminance necessary to counter against direct sun light.
 
 <br>
 
