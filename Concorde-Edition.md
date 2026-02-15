@@ -21,7 +21,7 @@ The **Concorde** is a synergy of two leading edge technologies in one portable u
 
 It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display-P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price (100+ USD).<br>
+The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price (100+ USD).<br>
 <img src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_1.jpg" width="600">
 
 ## Compatibility <sup>1</sup>
@@ -53,11 +53,11 @@ In general a lot of Chinese DIY electronics manufacturers are known to behave th
 * they may arbitrary change schematics and electronic components from one batch to the next one.
 
 Author of SoftRF firmware:
-* will reject any hardware related claims associated with LilyGO&#174; T-Display-P4 AMOLED product. Ask for support from seller or manufacturer ;
-* reserves the right to suspend or terminate support of LilyGO&#174; T-Display-P4 AMOLED in the firmware at any time.
+* will reject any hardware related claims associated with LilyGO&#174; T-Display P4 AMOLED product. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of LilyGO&#174; T-Display P4 AMOLED in the firmware at any time.
 
-For the time being ( Feb'26 ) there were **no** critical hardware issues reported for current version of the T-Display-P4 product. However things my change over the time...<br>
-If you have issues with bringing up your new LilyGO&#174; T-Display-P4 AMOLED or just not happy with the product - be prepared to execute your Purchase Protection plan.
+For the time being ( Feb'26 ) there were **no** critical hardware issues reported for current version of the T-Display P4 product. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T-Display P4 AMOLED or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 <br>
 
@@ -67,14 +67,14 @@ If you have issues with bringing up your new LilyGO&#174; T-Display-P4 AMOLED or
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Display-P4<br>AMOLED&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)
+1|LilyGO&#174;<br>T-Display P4<br>AMOLED&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
 ### Recommended
 
-The following USB 2.0 to TTL UART serial converter and DuPont 4 pin 1 mm to 2.54 mm adapter cable are in use **to install or upgrade firmware** of the LilyGO&#174; T-Display-P4 **network** (Wi-Fi and Bluetooth) **co-processor** ( Espressif **ESP32-C6** ).
+The following USB 2.0 to TTL UART serial converter and DuPont 4 pin 1 mm to 2.54 mm adapter cable are in use **to install or upgrade firmware** of the LilyGO&#174; T-Display P4 **network** (Wi-Fi and Bluetooth) **co-processor** ( Espressif **ESP32-C6** ).
 
 <br>
 
