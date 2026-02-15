@@ -74,7 +74,7 @@ Number|Part|Qty|Picture|Source
 
 ### Recommended
 
-The following USB 2.0 to TTL UART serial converter and DuPont 4pin 1mm to 2.54mm adapter cable are in use to install or upgrade firmware of the LilyGO&#174; T-Display-P4 network (Wi-Fi and Bluetooth) co-processor ( Espressif ESP32-C6 ).
+The following USB 2.0 to TTL UART serial converter and DuPont 4pin 1mm to 2.54mm adapter cable are in use **to install or upgrade firmware** of the LilyGO&#174; T-Display-P4 **network** (Wi-Fi and Bluetooth) **co-processor** ( Espressif **ESP32-C6** ).
 
 <br>
 
