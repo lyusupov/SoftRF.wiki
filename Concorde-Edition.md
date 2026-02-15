@@ -3,6 +3,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#compatibility-3)
+* [Display brightness](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#display-brightness)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required)
@@ -41,6 +42,19 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Display brightness
+
+The product specs say that
+
+<img width="600" src="https://github.com/user-attachments/assets/3dae6ed5-c680-4056-855c-fb7c3fc9aff9" />
+
+<br>
+<br>
+
+This display brightness value of 500 nits ( cd/m² ) is less than typical 1000+ nits of luminosity necessary to counter against direct sun light.
 
 <br>
 
