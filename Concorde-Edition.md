@@ -6,6 +6,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
@@ -71,12 +72,21 @@ Number|Part|Qty|Picture|Source
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
+### Recommended
+
+The following USB 2.0 to TTL UART serial converter and DuPont 4pin 1mm to 2.54mm adapter cable are in use to install or upgrade firmware of the LilyGO&#174;<br>T-Display-P4 network (Wi-Fi and Bluetooth) co-processor ( Espressif ESP32-C6 ).
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+2|CP2102 USB 2.0 to TTL UART serial converter|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/cp2102.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_okiKpoe)
+3|DuPont 4pin 1mm to 2.54mm adapter cable|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/4ph1mm254mm.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_DksASpH)
+
 ### Optional
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-2|SMA female to MMCX male adapter|1|![](https://github.com/user-attachments/assets/a8e0803a-d0bf-4e94-a735-42c7c97c545d)|[AliExpress](https://www.aliexpress.com/item/1005003394135716.html)<br>
-3|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+4|SMA female to MMCX male adapter|1|![](https://github.com/user-attachments/assets/a8e0803a-d0bf-4e94-a735-42c7c97c545d)|[AliExpress](https://www.aliexpress.com/item/1005003394135716.html)<br>
+5|Antenna <br>868 MHz <sup>3</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
