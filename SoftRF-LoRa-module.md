@@ -188,7 +188,13 @@ The upgrade is possible by soldering this new **LilyGO T-LR2021** ![](https://gi
 <br>
 <br>
 
-The radio has been initialized by SoftRF firmware and is able to transmit and receive.
+The radio has been initialized by SoftRF firmware and is able to transmit and receive.<br>
+These protocols are known to work good with the LR2021 module:
+* OGNTP
+* Legacy (AIR V7)
+* FANET
+* P3I (PilotAware)
+* EASA ADS-L
 
 <br>
 
@@ -196,6 +202,18 @@ The radio has been initialized by SoftRF firmware and is able to transmit and re
 
 <br>
 <br>
+
+I was also validated that **the LR2021 radio can receive ADS-B @ 1090 MHz**.
+
+<br>
+
+<img width="539" src="https://github.com/user-attachments/assets/f5d6a723-af60-46a3-bb2d-3220516e1744" />
+
+<br>
+<br>
+
+![Image](https://github.com/user-attachments/assets/61b2a63b-ff61-4e03-9cdd-c0544f11603d)
+
 
 
 
