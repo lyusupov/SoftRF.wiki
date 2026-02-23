@@ -142,7 +142,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 > [!IMPORTANT]  
 > Access to **Concorde** AMOLED UI settings is currently provided over **Bluetooth** or Serial interfaces only.<br>
 > Make sure that [**Bluetooth feature is enabled**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-10) in your device settings.<br>
-> Please, use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) apps to alter the e-Paper UI settings.
+> Please, use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) apps to alter the AMOLED UI settings.
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
@@ -151,7 +151,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 <br>
 <br>
 
-e-Paper UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+AMOLED UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
 
 If you are an application developer and you think about to add the **Concorde** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
