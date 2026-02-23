@@ -146,6 +146,6 @@ If you are an application developer and you think about to add the **Concorde** 
 
 ## Additional information on T-Display P4
 
-1. [Electron&#174; T-Display P4 on GitHub](https://github.com/Xinyuan-LilyGO/T-Display-P4)
+1. [LilyGO&#174; T-Display P4 on GitHub](https://github.com/Xinyuan-LilyGO/T-Display-P4)
 
 
