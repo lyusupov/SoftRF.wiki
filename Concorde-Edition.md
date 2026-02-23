@@ -131,7 +131,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Airventure-3.jpg" width="600">
+<img src="https://github.com/user-attachments/assets/21d0ee90-eed0-4a92-8acf-5285059ae2d4" width="600">
 
 <br>
 <br>
