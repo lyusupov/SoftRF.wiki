@@ -60,7 +60,7 @@ The product specs say that
 
 This display brightness value of 500 nits ( cd/m² ) is less than typical 1000+ nits of luminance necessary to counter against direct sun light.
 
-If your use case requires strong resistance to sun light - think about other SoftRF solutions, such as
+If your use case requires strong resistance to the sun light - think about other SoftRF solutions, such as
 * [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) or [**Airventure**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or [**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
 
