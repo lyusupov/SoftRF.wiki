@@ -73,6 +73,11 @@ The SoftRF operates with both variants of  LilyGO&#174; T-Display P4 - AMOLED (l
 
 <br>
 
+TFT variant is a little bit less expensive than AMOLED one.<br>
+However, an "eye" of frontal camera installed in the TFT variant gives some obstruction to visibility of data representation on the screen.
+
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for Concorde Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
