@@ -11,6 +11,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
 <br>
 
@@ -120,5 +121,31 @@ TBD
 
 ## Settings
 
+Access to Basic (radio) settings is provided over either Wi-Fi ( WebUI ) or Bluetooth.<br>
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+> [!IMPORTANT]  
+> Access to **Concorde** AMOLED UI settings is currently provided over **Bluetooth** or Serial interfaces only.<br>
+> Make sure that [**Bluetooth feature is enabled**](https://github.com/lyusupov/SoftRF/wiki/Settings#built-in-bluetooth-10) in your device settings.<br>
+> Please, use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) apps to alter the e-Paper UI settings.
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Airventure-3.jpg" width="600">
+
+<br>
+<br>
+
+e-Paper UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+
+If you are an application developer and you think about to add the **Concorde** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+<br>
+
+## Additional information on T-Display P4
+
+1. [Electron&#174; T-Display P4 on GitHub](https://github.com/Xinyuan-LilyGO/T-Display-P4)
+
 
