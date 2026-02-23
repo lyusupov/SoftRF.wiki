@@ -1,5 +1,6 @@
-![Image](https://github.com/user-attachments/assets/13f91147-709e-4176-990c-7b03d3a2ca2a)
+<img src="https://github.com/user-attachments/assets/7cc81eee-0940-497c-b4f2-1635fe507958" width="600">
 
+<br>
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#compatibility-3)
@@ -11,6 +12,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
 <br>
@@ -60,6 +62,14 @@ This display brightness value of 500 nits ( cd/m² ) is less than typical 1000+ 
 If your use case requires strong resistance to sun light - think about other SoftRF solutions, such as
 * [**Badge Edition**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) , [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) or [**Airventure**](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or [**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
+
+<br>
+
+## AMOLED vs TFT
+
+The SoftRF operates with both variants of  LilyGO&#174; T-Display P4 - AMOLED (left) and TFT (right).
+
+![](https://github.com/user-attachments/assets/13f91147-709e-4176-990c-7b03d3a2ca2a)
 
 <br>
 
@@ -142,6 +152,17 @@ If you are an application developer and you think about to add the **Concorde** 
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
 * [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
 
+<br>
+
+## Screen pages
+
+You've been able to see a **Radar** screen layout on top of this Wiki page.
+
+And this is how a **Status** page looks like.
+
+<img src="https://github.com/user-attachments/assets/43461273-dd5b-4280-882b-e9e93bd265e2" width="400">
+
+<br>
 <br>
 
 ## Additional information on T-Display P4
