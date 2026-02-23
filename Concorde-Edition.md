@@ -5,6 +5,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#compatibility-3)
 * [Display brightness](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#display-brightness)
+* [AMOLED vs TFT](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#amoled-vs-tft)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required)
