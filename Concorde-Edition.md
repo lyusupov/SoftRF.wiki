@@ -76,7 +76,7 @@ The SoftRF operates with both variants of  LilyGO&#174; T-Display P4 - AMOLED (l
 
 TFT variant is a little bit less expensive than AMOLED one.<br>
 However, an "eye" of frontal camera installed in the TFT variant gives some obstruction to visibility of data representation on the screen.<br>
-TFT technology takes more (in average) of energy from battery even display picture is dark. AMOLED power consumptions depends heavily on how bright is a picture shown on the display.
+TFT technology takes more (in average) of energy from battery source even when display picture is dark. AMOLED power consumptions depends heavily on how bright is a picture shown on the display at this particular moment.
 
 <br>
 
