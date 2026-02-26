@@ -14,6 +14,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
 <br>
@@ -170,6 +171,19 @@ And this is how a **Status** page looks like.
 <img src="https://github.com/user-attachments/assets/43461273-dd5b-4280-882b-e9e93bd265e2" width="400">
 
 <br>
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|AMOLED|TFT
+---|---|---
+Active<br>Wi-Fi ON|<p align="center">250 mA</p>|<p align="center">380 mA</p>
+Off|<p align="center">0 mA</p>|<p align="center">0 mA</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
+
 <br>
 
 ## Additional information on T-Display P4
