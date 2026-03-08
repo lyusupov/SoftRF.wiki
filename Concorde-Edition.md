@@ -179,7 +179,7 @@ Current consumption from 3.7 Volt battery:
 
 Mode|AMOLED|TFT
 ---|---|---
-Active<!--<br>Wi-Fi ON-->|<p align="center">250 mA</p>|<p align="center">380 mA</p>
+Active<!--<br>Wi-Fi ON-->|<p align="center">270 mA</p>|<p align="center">380 mA</p>
 Off|<p align="center">0 mA</p>|<p align="center">0 mA</p> 
 
 Operating time from a full charge depends on your actual battery capacity.
