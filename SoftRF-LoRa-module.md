@@ -202,9 +202,16 @@ These protocols are known to work good with the LR2021 module:
 
 <br>
 <br>
+<br>
+<br>
 
 I was also validated that **the LR2021 radio can receive ADS-B @ 1090 MHz**.
 
+<br>
+
+<img width="721" src="https://github.com/user-attachments/assets/b9808cc4-7520-4d61-a379-d2aeada57a8f" />
+
+<br>
 <br>
 
 <img width="539" src="https://github.com/user-attachments/assets/f5d6a723-af60-46a3-bb2d-3220516e1744" />
