@@ -33,7 +33,7 @@ The **Nano** is based upon third-party's hardware - [**RadioMaster&#174; XR1**](
 The **RadioMaster&#174; XR1** is an example of cutting edge technology. It contains:
 * Espressif ESP32-C3 SoC ;
 * 4 MBytes of internal flash memory ;
-* Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) Long Range Low Power RF Transceiver
+* Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) Long Range Low Power RF Transceiver
 
 <br>
 
@@ -75,7 +75,7 @@ First appearance|2017|2025
 Manufacturer|you|RadioMaster
 SoC|Espressif<br>ESP8266 or ESP32|Espressif<br>ESP32-C3
 Flash memory|2 MB (ESP8266)<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>4 MB (ESP32)|4 MB
-sub-1GHz radio|Nordic nRF905<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>Semtech SX1276|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz radio|Nordic nRF905<br>&nbsp;&nbsp;&nbsp;&nbsp;or<br>Semtech SX1276|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 sub-1GHz antenna|external, SMA|external, IPEX-1 ( U.FL )
 LED|1 pc. single color|1 pc. RGB
 Buttons|2 pcs. (RST, USER)|1 pc. (BOOT)
