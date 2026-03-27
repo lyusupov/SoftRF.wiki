@@ -313,6 +313,7 @@ Use the [**SoftRF Configuration Tool**](https://github.com/lyusupov/SoftRF/wiki/
 1. [Elecrow&#174; ThinkNode M6 Wiki](https://www.elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_LoRa_Powered_By_nRF52840_Supports_GPS-868_MHz.html) <!--(https://www.elecrow.com/wiki/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_Powered_By_nRF52840_Supports_GPS.html)-->
 2. [User Manual](https://www.elecrow.com/download/product/LMM14106D/ThinkNode_M6_Outdoor_Solar_Power_for_Meshtastic_User_Manual.pdf)
 3. [Elecrow&#174; ThinkNode M6 on GitHub](https://github.com/Elecrow-RD/ThinkNode-M6-Outdoor-Solar-Power-for-LoRa)
+4. [A review of Elecrow&#174; ThinkNode M6 on CNX Software](https://www.cnx-software.com/2026/03/17/review-thinknode-m6-outdoor-solar-power-for-meshtastic/)
 
 <br>
 
