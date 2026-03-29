@@ -104,7 +104,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Display P4 AMOLED or
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Display P4<br>AMOLED&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)
+1|LilyGO&#174;<br>T-Display P4<br>AMOLED&nbsp;<sup>2</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)<br>[AliExpress](https://www.aliexpress.com/item/1005011923191044.html)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
