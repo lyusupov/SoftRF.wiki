@@ -286,6 +286,6 @@ one may consider to purchase an HC-05 Bluetooth **Classic** module as well.<br>
 
 1. [Heltec product info](https://heltec.org/project/wireless-tracker/)
 2. [Video](https://www.amazon.com/live/video/094d6ae3792f4dee88daf29bf398fd4a)
-3. Schematics: [V1.0](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker1.0/HTIT-Tracker_V0.3.pdf)&nbsp; , &nbsp;[V1.1](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker1.1/HTIT-Tracker_V0.5.pdf)&nbsp;&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+3. Schematics: [V1.0](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker1.0/HTIT-Tracker_V0.3.pdf)&nbsp; , &nbsp;[V1.1](https://resource.heltec.cn/download/Wireless_Tracker/Wireless_Tacker1.1/HTIT-Tracker_V0.5.pdf)&nbsp; , &nbsp;[V2.3](https://resource.heltec.cn/download/Wireless_Tracker_V2/Schematic/HTIT-Tracker_V2.3.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
