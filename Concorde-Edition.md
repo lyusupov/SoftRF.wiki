@@ -14,6 +14,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
+* [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
@@ -169,6 +170,28 @@ You've been able to see a **Radar** screen layout on top of this Wiki page.
 And this is how a **Status** page looks like.
 
 <img src="https://github.com/user-attachments/assets/43461273-dd5b-4280-882b-e9e93bd265e2" width="400">
+
+<br>
+<br>
+
+## Voice traffic alerts
+
+**Concorde Edition** is able to make voice traffic alerts. This device built-in speaker is in use.<br>
+Speech synthesis is made with use of pre-recorded audio files located on a micro-SD card.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">
+
+<br>
+
+Make sure that the card is empty and has been formatted properly.
+
+1. Create **Audio** folder in root directory of your card ;
+
+2. Download [this ZIP file](https://github.com/lyusupov/SoftRF/raw/master/software/data/Audio/google_speech_voices.zip) from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Audio) ;
+
+3. Extract files from the ZIP archive into the **Audio** folder .
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-15.JPG" height="420" width="600">
 
 <br>
 <br>
