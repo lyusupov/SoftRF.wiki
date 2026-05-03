@@ -15,6 +15,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
+* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
@@ -194,6 +195,28 @@ Make sure that the card is empty and has been formatted properly.
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-15.JPG" height="420" width="600">
 
 <br>
+<br>
+
+## ADS-B receiver
+
+An RTL-SDR USB dongle is a companion device for **Concorde Edition** that helps to receive ADS-B traffic at 1090 MHz.
+
+<img width="600" src="https://github.com/user-attachments/assets/05c34bb1-80f6-476a-a2a6-9356c9ab6577" />
+
+<br>
+<br>
+
+WebUI of the **Concorde** has a status line dedicated to the RTL-SDR feature.
+
+<img width="600" src="https://github.com/user-attachments/assets/dcfc5891-69e3-44fd-b6c8-0d936ceed603" />
+
+<br>
+<br>
+
+> [!IMPORTANT]  
+> 1. There is a USB Type-A port hardware design limitation of the LilyGO&#174; T-Display P4 Version 1.0 - the port can supply power to a connected USB device only when an external 5 Volt input power is fed over Type-C connector ;
+> 2. Hot plug of an RTL-SDR dongle is **not supported** at this time.
+
 <br>
 
 ## Battery life
