@@ -214,7 +214,7 @@ WebUI of the **Concorde** has a status line dedicated to the RTL-SDR feature.
 <br>
 
 > [!IMPORTANT]  
-> 1. There is a USB Type-A port hardware design limitation of the LilyGO&#174; T-Display P4 Version 1.0 - the port can supply power to a connected USB device only when an external 5 Volt input power is fed over Type-C connector ;
+> 1. There is a USB Type-A port hardware design limitation of the LilyGO&#174; T-Display P4 Version 1.0 - the port can supply power to connected USB device only when an external 5 Volt input power is fed over Type-C connector ;
 > 2. Hot plug of an RTL-SDR dongle is **not supported** at this time.
 
 <br>
