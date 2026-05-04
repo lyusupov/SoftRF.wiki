@@ -184,6 +184,10 @@ And this is how a **Status** page looks like.
 The Voice Alert engine has been inherited from SoftRF [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
 If you own the **SkyView** already - there will be no surprises.
 
+> [!TIP]
+> 1. When there are few aircrafts around - the voice alert will be issued for a one that is considered to be the most dangerous ;
+> 2. Air traffic flying further than 9 kilometers away is reported as **"9 km"** , air traffic flying higher or lower than 500 meters relative to your altitude is reported as **"500 m"**.
+
 Speech synthesis is made with use of pre-recorded audio files located on a micro-SD card.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">
