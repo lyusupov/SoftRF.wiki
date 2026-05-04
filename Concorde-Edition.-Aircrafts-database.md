@@ -31,11 +31,11 @@ Make sure that the card is empty and has been formatted properly.
 
 <!-- **ATTENTION**: Effective from October 5th of year 2022 the SoftRF Aircrafts Data file **service is temporarily not available**. -->
 
-5. Copy _ogn.cdb_ file into 'Aircrafts' folder. This is how the disk should look like:<br>
+3. Copy _ogn.cdb_ file into 'Aircrafts' folder. This is how the disk should look like:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-33.jpg)
 
-6. Make safe disconnect of the micro-SD card from the PC. <br> Plug the card into the **Concorde** and power the device on. <br> When the data is loaded properly - it is indicated by the following screen:<br>
+4. Make safe disconnect of the micro-SD card from the PC. <br> Plug the card into the **Concorde** and power the device on. <br> When the data is loaded properly - it is indicated by the following screen:<br>
 
 <img width="400" src="https://github.com/user-attachments/assets/0ba3e3ac-1885-42d7-9781-39d0a27ee639" />
 
