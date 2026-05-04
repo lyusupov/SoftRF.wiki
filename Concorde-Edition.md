@@ -182,7 +182,8 @@ And this is how a **Status** page looks like.
 
 Power on self test
 
-<img width="400" src="https://github.com/user-attachments/assets/d24351f5-4d62-49bc-adbe-458922f070c1" />
+<img width="400" src="https://github.com/user-attachments/assets/99f3ad39-982b-41ec-861a-7f2691e83f28" />
+
 
 <br>
 <br>
@@ -244,7 +245,7 @@ Make sure that the card is empty and has been formatted properly.
 
 The **Concorde Edition** is able to use a micro-SD card storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
 
-<img width="400" src="https://github.com/user-attachments/assets/0ba3e3ac-1885-42d7-9781-39d0a27ee639" />
+<img width="400" src="https://github.com/user-attachments/assets/ad248012-9c06-4257-9f40-890ca2cecdb2" />
 
 <br>
 <br>
