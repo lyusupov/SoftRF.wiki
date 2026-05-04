@@ -179,7 +179,11 @@ And this is how a **Status** page looks like.
 
 ## Voice traffic alerts
 
-**Concorde Edition** is able to make voice traffic alerts. This device built-in speaker is in use.<br>
+**Concorde Edition** is able to make voice traffic alerts by use of built-in speaker.
+
+The Voice Alert engine has been inherited from SoftRF [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
+If you own the **SkyView** already - there will be no surprises.
+
 Speech synthesis is made with use of pre-recorded audio files located on a micro-SD card.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/microSD.jpg" height="188" width="252">
