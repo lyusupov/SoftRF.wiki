@@ -176,6 +176,14 @@ And this is how a **Status** page looks like.
 
 <br>
 <br>
+<br>
+
+Power on self test
+
+<img width="400" src="https://github.com/user-attachments/assets/d24351f5-4d62-49bc-adbe-458922f070c1" />
+
+<br>
+<br>
 
 ## Voice traffic alerts
 
