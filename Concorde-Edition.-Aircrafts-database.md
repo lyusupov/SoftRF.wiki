@@ -65,4 +65,5 @@ Make sure that the card is empty and has been formatted properly.
 
 <br>
 
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-17.jpg)
+<img width="400" src="https://github.com/user-attachments/assets/ad248012-9c06-4257-9f40-890ca2cecdb2" />
+
