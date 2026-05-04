@@ -16,7 +16,7 @@
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
-* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)
+* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
