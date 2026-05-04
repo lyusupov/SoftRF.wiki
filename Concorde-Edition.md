@@ -14,6 +14,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
+* [Touch screen](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#touch-screen)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
 * [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
@@ -182,6 +183,29 @@ And this is how a **Status** page looks like.
 Power on self test
 
 <img width="400" src="https://github.com/user-attachments/assets/d24351f5-4d62-49bc-adbe-458922f070c1" />
+
+<br>
+<br>
+
+## Touch screen
+
+The SoftRF firmware provides very basic support for the **Concorde** display touch screen function.
+
+Swipe to the left or to the right makes a change of active screen page.
+
+<img width="428" src="https://github.com/user-attachments/assets/03e8bf73-fdba-43be-8c45-93677733d9c7" />
+
+<br>
+<br>
+
+Swipe up or down makes a change of Radar Screen zoom level.
+
+<img width="428" src="https://github.com/user-attachments/assets/5379e81d-0a0a-4898-93ee-2da32ac0d561" />
+
+<br>
+
+> [!IMPORTANT]  
+> White colored area in the middle of the screen is not applicable for touch or release actions. Start and end of you touch gesture beyond the white area to get positive effect necessary.
 
 <br>
 <br>
