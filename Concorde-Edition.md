@@ -15,6 +15,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
 * [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
@@ -213,6 +214,19 @@ Make sure that the card is empty and has been formatted properly.
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-15.JPG" height="420" width="600">
 
 <br>
+<br>
+
+## Aircrafts database
+
+The **Concorde Edition** is able to use a micro-SD card storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
+
+<img width="400" src="https://github.com/user-attachments/assets/0ba3e3ac-1885-42d7-9781-39d0a27ee639" />
+
+<br>
+<br>
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition.-Aircrafts-database).
+
 <br>
 
 ## ADS-B receiver
