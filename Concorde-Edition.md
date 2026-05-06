@@ -15,6 +15,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Touch screen](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#touch-screen)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#duttons)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
 * [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
@@ -209,6 +210,18 @@ Swipe up or down makes a change of Radar Screen zoom level.
 > White colored area in the middle of the screen is not applicable for touch or release actions. Start and end of you touch gesture beyond the white area to get positive effect necessary.
 
 <br>
+<br>
+
+## Buttons
+
+Hardware buttons of the LilyGO&#174; T-Display P4 are reserved for the system management purposes, such as
+* reset
+* firmware upgrade
+
+SoftRF firmware is able to sense activity of one button only. This button is marked as "**P4 B**".<br>
+Short press of the button flips pages on the screen.
+Use long press to proceed into a sleep mode.
+
 <br>
 
 ## Voice traffic alerts
