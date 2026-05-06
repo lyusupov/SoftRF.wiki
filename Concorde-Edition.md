@@ -15,10 +15,11 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#settings)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#screen-pages)
 * [Touch screen](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#touch-screen)
-* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#duttons)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#buttons)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
 * [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Ethernet](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ethernet)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 
@@ -214,13 +215,12 @@ Swipe up or down makes a change of Radar Screen zoom level.
 
 ## Buttons
 
-Hardware buttons of the LilyGO&#174; T-Display P4 are reserved for the system management purposes, such as
-* reset
+Hardware buttons of the LilyGO&#174; T-Display P4 are reserved for system management purposes, such as
+* device reset
 * firmware upgrade
 
 SoftRF firmware is able to sense activity of one button only. This button is marked as "**P4 B**".<br>
-Short press of the button flips pages on the screen.
-Use long press to proceed into a sleep mode.
+Short press of the button flips pages on the screen. Use long press to proceed into a sleep mode.
 
 <br>
 
@@ -286,6 +286,12 @@ WebUI of the **Concorde** has a status line dedicated to the RTL-SDR feature.
 > [!IMPORTANT]  
 > 1. There is a USB Type-A port hardware design limitation of the LilyGO&#174; T-Display P4 Version 1.0 - the port can supply power to connected USB device only when an external 5 Volt input power is fed over Type-C connector ;
 > 2. Hot plug of an RTL-SDR dongle is **not supported** at this time.
+
+<br>
+
+## Ethernet
+
+Wired network port _( RJ-45 )_ is not supported at this time. Use wireless _( Wi-Fi or Bluetooth )_ connection instead.
 
 <br>
 
