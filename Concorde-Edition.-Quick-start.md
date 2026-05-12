@@ -8,7 +8,7 @@
         <img width="400" src="https://github.com/user-attachments/assets/f736bf85-a5a7-4898-a733-70c6fa5ba26b" /><br>
 
 
-   * use the same online **Web flasher** tool as in `step 1` to program the Wi-Fi/Bluetooth co-processor device. 
+   * use the same online **Web flasher** tool as in `step 1` to program the Wi-Fi/Bluetooth co-processor component. 
 
 3. Move your **Concorde** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
 
