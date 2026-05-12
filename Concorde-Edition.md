@@ -143,7 +143,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition.-Quick-start) to start operating with your delivered **Concorde Edition** device.
 
 ## Settings
 
