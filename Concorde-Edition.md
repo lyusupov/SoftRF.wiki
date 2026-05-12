@@ -143,7 +143,10 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition.-Quick-start) to start operating with your delivered **Concorde Edition** device.
+> [!IMPORTANT]  
+> **Concorde Edition** is currently supported by recent [**Release 1.9**](https://github.com/lyusupov/SoftRF/releases/tag/1.9) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+
+Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition.-Quick-start) to start operating with your delivered **Concorde** device.
 
 ## Settings
 
