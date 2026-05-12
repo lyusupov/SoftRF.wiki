@@ -185,9 +185,6 @@ Number|Part|Qty|Picture|Source
 
 3. Download an appropriate version of SoftRF firmware from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/SoftRF/OTA) ;
 
-> [!TIP]  
-> **Airventure Edition** is currently supported by recent [**Release 1.8**](https://github.com/lyusupov/SoftRF/releases/tag/1.8) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
-
 4. Select `ThinkNode M5` target and custom firmware file as follows :
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Airventure-2.jpg" width="800">
