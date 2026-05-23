@@ -7,6 +7,8 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
 
 <br>
 
@@ -14,7 +16,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark III** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)
 
@@ -115,3 +117,39 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
+
+## Buttons
+
+### BOOT button function
+
+Button(s)|Function
+---|---
+BOOT|cycle between aircraft info pages in [OLED Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text) screen
+BOOT with RESET|enter into Espressif Service Mode
+BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
+
+<br>
+
+## Screen pages
+
+Even though the built-in OLED display is not bright enough to operate against direct sun light - it is still very useful as the system diagnostic tool.
+
+There are four different screens available:
+* [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>4</sup>
+
+<sup>4</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
+
+One can use [BOOT button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#boot-button-function) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages).
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
+:---:|:---:|:---:
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
+
+<br>
