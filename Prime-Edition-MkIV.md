@@ -9,6 +9,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
 
 <br>
 
@@ -153,3 +154,9 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
 
 <br>
+
+## Additional information on T-Beam 1W board
+
+1. [LilyGO&#174; product info](https://lilygo.cc/en-us/products/t-beam-1w)
+2. Schematics: [V1.1](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/T-Beam_1W_V1.1.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
