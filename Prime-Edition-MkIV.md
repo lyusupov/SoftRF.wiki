@@ -2,6 +2,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-out-remark)
+* [Prime Mark IV vs Mark III and II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#prime-mark-iv-vs-mark-iii-and-ii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
