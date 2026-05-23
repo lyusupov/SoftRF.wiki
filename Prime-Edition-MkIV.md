@@ -1,7 +1,11 @@
 
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#compatibility-1)
-
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-out-remark)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
+    * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
 
 <br>
 
@@ -35,3 +39,44 @@ and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.<br>
 <sup>2</sup> - Reception of traffic 'downlink' frames only.
+
+## ADS-B Out remark
+
+No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
+It was shown to public by our own "proof-of-concept" study for :
+- 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
+- 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
+
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
+Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
+
+## Disclaimer
+
+SoftRF firmware for Prime Edition Mark IV is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Beam 1W in the firmware at any time.
+
+For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W board. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T-Beam 1W or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LLilyGO&#174;<br>T-Beam 1W&nbsp;<sup>3</sup>|1|![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
+
+<sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+### Recommended
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
+
