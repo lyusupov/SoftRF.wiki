@@ -77,7 +77,7 @@ PSRAM|8 MB|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **`Classic`** and LE|5 LE only|5 LE only
 sub-1GHz radio|SX1276 or SX1262|SX1262 or LR1121|SX1262 or **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-max Tx power|20 or 22 dBm|22 dBm|22 or **33 dBm** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Max. Tx power|20 or 22 dBm|22 dBm|**33 dBm** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 PMU|AXP192 or AXP2101|AXP2101|
 Battery|18650 Li-Ion|18650 Li-Ion|F550 Li-Ion
 GNSS|Ublox NEO-6 or NEO-8|**`Ublox M10`** or Quectel L76K|Quectel L76K
@@ -89,6 +89,7 @@ Magnetometer||**`QMC6310`**|
 RTC||**`PCF8563`**|
 Card||**`micro-SD`** _(SPI only)_|**`micro-SD`** _(SPI only)_
 
+<br>
 
 ## Disclaimer
 
@@ -100,6 +101,8 @@ Author of SoftRF firmware:
 
 For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W LR2021 board. However things my change over the time...<br>
 If you have issues with bringing up your new LilyGO&#174; T-Beam 1W LR2021 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+
+<br>
 
 ## Bill of materials
 
@@ -118,6 +121,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
 
+<br>
 
 ## Buttons
 
