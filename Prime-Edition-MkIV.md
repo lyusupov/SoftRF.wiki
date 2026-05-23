@@ -18,7 +18,14 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 ![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)
 
-<br>
+**LilyGO&#174; T-Beam 1W LR2021** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+* sub-1 GHz band
+* 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
+* 2.4 GHz ISM band
+* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#ads-b)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ( needs for Semtech to fix issue  https://github.com/Lora-net/usp/issues/4 )
+
+<img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
 
 ## Compatibility <sup>1</sup>
 
@@ -39,7 +46,7 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.<br>
-<sup>2</sup> - Reception of traffic 'downlink' frames only.
+<sup>2</sup> - Reception of **DF17** traffic 'downlink' frames only.
 
 ## ADS-B Out remark
 
@@ -81,7 +88,7 @@ Card||**`micro-SD`** _(SPI only)_|**`micro-SD`** _(SPI only)_
 
 ## Disclaimer
 
-SoftRF firmware for Prime Edition Mark IV is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+SoftRF firmware for **Prime Edition Mark IV** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W LR2021 board. Ask for support from seller or manufacturer ;
