@@ -13,7 +13,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark III** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark III** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
 ![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)
 
@@ -47,7 +47,7 @@ It was shown to public by our own "proof-of-concept" study for :
 - 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
 - 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
 
-However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W LR2021**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
@@ -57,11 +57,11 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 SoftRF firmware for Prime Edition Mark IV is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of LilyGO&#174; T-Beam 1W in the firmware at any time.
+- will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W LR2021 board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Beam 1W LR2021 in the firmware at any time.
 
-For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W board. However things my change over the time...<br>
-If you have issues with bringing up your new LilyGO&#174; T-Beam 1W or just not happy with the board - be prepared to execute your Purchase Protection plan.
+For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W LR2021 board. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T-Beam 1W LR2021 or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 ## Bill of materials
 
@@ -69,7 +69,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Beam 1W or just not 
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LLilyGO&#174;<br>T-Beam 1W&nbsp;<sup>3</sup>|1|![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
+1|LilyGO&#174;<br>T-Beam 1W **LR2021**&nbsp;<sup>3</sup>|1|![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
