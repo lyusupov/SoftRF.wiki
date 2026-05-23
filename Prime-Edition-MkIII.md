@@ -92,7 +92,7 @@ PSRAM|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **`Classic`** and LE|5 LE only
 sub-1GHz radio|SX1276 or SX1262|SX1262 or **LR1121** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-PMU|AXP192|**`AXP2101`**
+PMU|AXP192 or AXP2101|AXP2101
 Battery|18650 Li-Ion|18650 Li-Ion
 GNSS|Ublox NEO-6 or NEO-8|**`Ublox M10`** or Quectel L76K
 Display|optional 0.96" OLED|built-in **`1.3" OLED`**
