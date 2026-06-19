@@ -7,6 +7,8 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#recommended)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
 
 <br>
 
@@ -96,5 +98,28 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+Procedure of settings change is explained [here](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings).<br>
+Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Retro** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## Enclosure
+
+When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](http://s.click.aliexpress.com/e/BZ2bGfUG) for this purpose. Matching diameter of the tube for Ebyte E80 board is 35-40 mm.<br>
+
+This is an example of [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) - **Retro** will have a quite similar look.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/t-motion-26.jpg)
+
+<br>
 
 
