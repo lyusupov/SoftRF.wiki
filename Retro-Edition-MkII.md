@@ -79,7 +79,7 @@ If you have issues with bringing up your new Ebyte&#174; E80-900MBL-02 or just n
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Ebyte&#174; E80-900MBL-02&nbsp;<sup>2</sup>|1|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648181862.jpg)|[Ebyte&nbsp;Store](https://www.cdebyte.com/products/E80-900MBL-02)<br>[AliExpress](https://www.aliexpress.com/item/1005010455212023.html)
+1|Ebyte&#174; E80-900MBL-02&nbsp;<sup>2</sup>|1|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648181862.jpg)|[Ebyte&nbsp;Store](https://www.cdebyte.com/products/E80-900MBL-02)<br>[AliExpress](https://www.aliexpress.com/item/1005010455212023.html?gatewayAdapt=glo2rus&sku_id=12000058009180807)
 
 <sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
