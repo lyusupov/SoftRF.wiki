@@ -6,6 +6,7 @@ Hardware
 * [UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)
 * [LoRa module](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 * [Concorde](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Retro MkII](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Prime MkIV](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Prime MkIII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Prime MkII](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)
