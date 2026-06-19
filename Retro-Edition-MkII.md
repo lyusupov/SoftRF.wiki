@@ -7,6 +7,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#recommended)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
 
@@ -95,6 +96,12 @@ Number|Part|Qty|Picture|Source
 3|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
 4A|ST-LINK V2 adapter|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_9GLP8Y)
 4B|DAPLink adapter|1|![](https://github.com/user-attachments/assets/b07e0d57-67ea-446f-a84f-52ca71c1fdea)|[AliExpress](https://www.aliexpress.com/item/1005005885348084.html)
+
+<br>
+
+## Quick start
+
+TBD
 
 <br>
 
