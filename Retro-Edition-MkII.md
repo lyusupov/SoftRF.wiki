@@ -10,10 +10,8 @@
 
 <br>
 
-**Retro Edition Mark II** is a direct successor of SoftRF [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition).
+**Retro Edition Mark II** is a successor of SoftRF [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition).
 
-It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
-<br>
 The **Retro** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
 
 **Ebyte&#174; E80-900MBL-02** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
