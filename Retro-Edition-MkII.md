@@ -1,0 +1,87 @@
+
+![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#compatibility-1)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#ads-b-out-remark)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
+
+<br>
+
+**Retro Edition Mark II** is a direct successor of SoftRF [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition).
+
+It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Retro** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
+
+**Ebyte&#174; E80-900MBL-02** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+* sub-1 GHz band
+* 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
+* 2.4 GHz ISM band
+* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#ads-b)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ( needs for Semtech to fix issue  https://github.com/Lora-net/usp/issues/4 )
+
+<img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
+
+<br>
+<br>
+
+## Compatibility <sup>1</sup>
+
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V7|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">1090&nbsp;ES<br>ADS-B</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)<sup>2</sup></p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to distinguish the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.<br>
+<sup>2</sup> - Reception of **DF17** traffic 'downlink' frames only.
+
+## ADS-B Out remark
+
+No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
+It was shown to public by our own "proof-of-concept" study for :
+- 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
+- 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
+
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 10 USD for the **Ebyte&#174; E80-900MBL-02**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
+Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
+
+<br>
+
+## Disclaimer
+
+SoftRF firmware for **Retro Edition Mark II** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
+In general a lot of Chinese DIY electronics manufacturers are known to behave this way:
+* sometimes they may not apply necessary **Q.C.** before releasing of a product from factory ;
+* they may arbitrary change schematics and electronic components from one batch to the next one.
+
+Author of SoftRF firmware:
+* will reject any hardware related claims associated with Ebyte&#174; E80-900MBL-02 product. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of Ebyte&#174; E80-900MBL-02 in the firmware at any time.
+
+For the time being ( June'26 ) there were **no** critical hardware issues reported for current version of the Ebyte E80 product. However things my change over the time...<br>
+If you have issues with bringing up your new Ebyte&#174; E80-900MBL-02 or just not happy with the product - be prepared to execute your Purchase Protection plan.
+
+## Bill of materials
+
+### Required
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Ebyte&#174; E80-900MBL-02&nbsp;<sup>2</sup>|1|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648181862.jpg)|[Ebyte&nbsp;Store](https://www.cdebyte.com/products/E80-900MBL-02)<br>[AliExpress](https://www.aliexpress.com/item/1005010455212023.html)
+
+<sup>2</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
+&nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+<br>
+<br>
+
