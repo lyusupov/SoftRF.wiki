@@ -4,6 +4,8 @@
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#ads-b-out-remark)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
 
 <br>
 
