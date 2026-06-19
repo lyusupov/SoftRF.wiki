@@ -81,10 +81,14 @@ If you have issues with bringing up your new Ebyte&#174; E80-900MBL-02 or just n
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Ebyte&#174; E80-900MBL-02&nbsp;<sup>3</sup>|1|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/2026515168531089.jpg)|[Ebyte&nbsp;Store](https://www.cdebyte.com/products/E80-900MBL-02)<br>[AliExpress](https://www.aliexpress.com/item/1005010455212023.html?gatewayAdapt=glo2rus&sku_id=12000058009180807)
+1|Ebyte&#174; E80-900MBL-**02**&nbsp;<sup>3</sup>|1|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/2026515168531089.jpg)|[Ebyte&nbsp;Store](https://www.cdebyte.com/products/E80-900MBL-02)<br>[AliExpress](https://www.aliexpress.com/item/1005010455212023.html?gatewayAdapt=glo2rus&sku_id=12000058009180807)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+> [!IMPORTANT]  
+> Make sure that you are ordering **-02** variant of Ebyte&#174; E80-900MBL device.<br>
+> Earlier made **-01** variant uses previous Semtech LR1121 radio which is not able to receive ADS-B @ 1090 MHz. Driver for LR1121 radio is NOT included into SoftRF firmware for **Retro Edition MkII**.
 
 <br>
 
