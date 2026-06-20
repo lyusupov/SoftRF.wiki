@@ -3,6 +3,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#ads-b-out-remark)
+* [Comparison](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#comparison)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
@@ -61,6 +62,21 @@ However, as a certified and instrument rated pilot with 20+ years of experience,
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
+
+<br>
+
+## Comparison
+
+Edition|[Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)|[ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)|[Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Retro Mk.II&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---|---|---
+Picture|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/stm32_breadboard.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
+First appearance|2019|2022|2025|2026
+Manufacturer|you|[Great Scott Gadgets](https://greatscottgadgets.com/)|[RadioMaster RC](https://radiomasterrc.com/)|[Ebyte](https://ebyteiot.com/)
+SoC|STMicro STM32F103|NXP LPC4320|Espressif ESP32-C3|STMicro STM32F103
+sub-1GHz radio|Semtech SX1276|Maxim Integrated MAX2837|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Semtech LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+Protocols|AIR V6<br>OGNTP<br>FANET<br>P3I|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|AIR V7<br>OGNTP<br>FANET<br>P3I<br>ADS-L&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>AIR V7
+Wi-Fi|||2.4 GHz<br>802.11bgn|
+USB|2.0 device|2.0 device||CH340<br>USB to UART
 
 <br>
 
