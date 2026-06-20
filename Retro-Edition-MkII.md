@@ -108,7 +108,7 @@ The minimum list of hardware to start using the **Retro Mk.II** is:
 
 Default setting is to output air traffic in GDL90 data format over USB. One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
 
-<img width="992" height="753" alt="Image" src="https://github.com/user-attachments/assets/66fd80a7-d432-4378-a0ad-e47d7ceead13" />
+<img width="992" src="https://github.com/user-attachments/assets/66fd80a7-d432-4378-a0ad-e47d7ceead13" />
 
 <br>
 <br>
