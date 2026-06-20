@@ -73,7 +73,7 @@ Picture|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/i
 First appearance|2019|2022|2025|2026
 Manufacturer|you|[Great<br>Scott<br>Gadgets](https://greatscottgadgets.com/)|[RadioMaster<br>RC](https://radiomasterrc.com/)|[Ebyte](https://ebyteiot.com/)
 SoC|STMicro<br>STM32F103|NXP<br>LPC4320|Espressif<br>ESP32-C3|STMicro<br>STM32F103
-sub-1GHz radio|Semtech<br>SX1276|Maxim<br>Integrated<br>MAX2837|Semtech<br>LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Semtech<br>LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz radio|Semtech<br>SX1276|Maxim<br>Integrated<br>MAX2837 and<br>MAX5864|Semtech<br>LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Semtech<br>LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 Protocols|AIR V6<br>OGNTP<br>FANET<br>P3I|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|AIR V7<br>OGNTP<br>FANET<br>P3I<br>ADS-L&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>AIR V7
 Wi-Fi|||2.4 GHz<br>802.11bgn|
 USB|2.0 device|2.0 device||CH340<br>USB to UART
