@@ -9,6 +9,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
 
 <br>
@@ -122,6 +123,12 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 If you are an application developer and you think about to add the **Retro** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
 * [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+## LEDs
+
+* steady red PWR LED indicates unit power on status ;
+* blue LED1 blinks when the Retro MkII transmits a radio packet ;
+* blue LED2 blinks when device receives a radio packet.
 
 ## Enclosure
 
