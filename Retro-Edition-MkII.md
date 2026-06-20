@@ -75,7 +75,7 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 Edition|[Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)|[ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)|[Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Retro Mk.II&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---|---|---
-Picture|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/stm32_breadboard.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
+Picture|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/stm32_breadboard.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-2.jpg)
 First appearance|2019|2022|2025|2026
 Manufacturer|you|[Great<br>Scott<br>Gadgets](https://greatscottgadgets.com/)|[RadioMaster<br>RC](https://radiomasterrc.com/)|[Ebyte](https://ebyteiot.com/)
 SoC|STMicro<br>STM32F103|NXP<br>LPC4320|Espressif<br>ESP32-C3|STMicro<br>STM32F103
