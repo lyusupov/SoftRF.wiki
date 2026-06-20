@@ -71,9 +71,9 @@ Edition|[Retro](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition)|[ES](http
 ---|---|---|---|---
 Picture|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/stm32_breadboard.jpg)|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ES-1.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)|![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
 First appearance|2019|2022|2025|2026
-Manufacturer|you|[Great Scott Gadgets](https://greatscottgadgets.com/)|[RadioMaster RC](https://radiomasterrc.com/)|[Ebyte](https://ebyteiot.com/)
-SoC|STMicro STM32F103|NXP LPC4320|Espressif ESP32-C3|STMicro STM32F103
-sub-1GHz radio|Semtech SX1276|Maxim Integrated MAX2837|Semtech LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Semtech LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+Manufacturer|you|[Great<br>Scott<br>Gadgets](https://greatscottgadgets.com/)|[RadioMaster<br>RC](https://radiomasterrc.com/)|[Ebyte](https://ebyteiot.com/)
+SoC|STMicro<br>STM32F103|NXP<br>LPC4320|Espressif<br>ESP32-C3|STMicro<br>STM32F103
+sub-1GHz radio|Semtech<br>SX1276|Maxim<br>Integrated<br>MAX2837|Semtech<br>LR1121&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Semtech<br>LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 Protocols|AIR V6<br>OGNTP<br>FANET<br>P3I|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|AIR V7<br>OGNTP<br>FANET<br>P3I<br>ADS-L&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|ADS-B&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>AIR V7
 Wi-Fi|||2.4 GHz<br>802.11bgn|
 USB|2.0 device|2.0 device||CH340<br>USB to UART
