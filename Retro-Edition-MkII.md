@@ -1,9 +1,13 @@
 
-![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-2.jpg)
+
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#ads-b-out-remark)
 * [Comparison](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#comparison)
+* [Use cases](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#use-cases)
+    * [Basic](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#basic)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
@@ -21,6 +25,8 @@ The **Mark II** uses the same STMicroelectronics&#174; MCU ( STM32F103 ) that ol
 The STM32F103 microcontroller was very popular between 2010 and 2020. That's why we call the design as **Retro**.
 
 The **Retro MkII** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
+
+![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
 
 **Ebyte&#174; E80-900MBL-02** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
@@ -86,6 +92,35 @@ New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/
 * uses the same SoC as [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ;
 * it can receive ADS-B traffic @ 1090 MHz like [**ES Edition**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) does ;
 * compact enough to operate together with a UAV autopilot. This makes it a good _( ADS-B receive )_ companion device for [**Nano Edition**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)
+
+<br>
+
+## Use cases
+
+### Basic
+
+Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#e80-900mbl) to install SoftRF firmware binary into your **Retro Edition Mark II**.
+
+The minimum list of hardware to start using the **Retro Mk.II** is:
+- Ebyte E80-900MBL ;
+- USB OTG cable for your smartphone ;
+- 1090 MHz antenna 
+
+Default setting is to output air traffic in GDL90 data format over USB. One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
+
+<img width="992" height="753" alt="Image" src="https://github.com/user-attachments/assets/66fd80a7-d432-4378-a0ad-e47d7ceead13" />
+
+<br>
+<br>
+
+> [!IMPORTANT]
+> Be aware, that when a GNSS module is not connected to Ebyte E80-900MBL - the SoftRF is unable to supply GDL90 **OwnShip Location Report** message. Your EFB software should use some other GNSS source to locate itself.
+
+<br>
+
+This is an example of settings for **Avare** app
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-3.jpg)
 
 <br>
 
