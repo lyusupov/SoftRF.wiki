@@ -80,6 +80,15 @@ USB|2.0 device|2.0 device||CH340<br>USB to UART
 
 <br>
 
+### Summary
+
+New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* uses the same SoC as [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition) ;
+* it can receive ADS-B traffic @ 1090 MHz like [**ES Edition**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) does ;
+* compact enough to operate together with a UAV autopilot. This makes it a good _( ADS-B receive )_ companion device for [**Nano Edition**](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)
+
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for **Retro Edition Mark II** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
