@@ -149,8 +149,8 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://gith
 
 ### UAV
 
-Ebyte&#174; E80-900MBL-02 does not have any 5V power pins exposed to the header(s).<br>
-You need to solder the pin by yourself.
+Ebyte&#174; E80-900MBL-02 does not have any of 5V power pins exposed to the header(s).<br>
+You need to solder this pin by yourself.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-6.jpg" width="600">
 
@@ -158,7 +158,7 @@ You need to solder the pin by yourself.
 <br>
 <br>
 
-Plug a jumper between `GND` and `PC13` pins in order to enforce the **Retro Mk.II** to enter into **UAV mode** on every boot.
+Put a jumper between `GND` and `PC13` pins in order to enforce the **Retro Mk.II** device to enter into **UAV mode** on every boot.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-4.jpg" width="600">
 
@@ -168,7 +168,7 @@ Plug a jumper between `GND` and `PC13` pins in order to enforce the **Retro Mk.I
 
 Apply the following wiring scheme
 
-Autopilot<br>TELEM1|Ebyte&#174; E80-900MBL-02
+Autopilot<br>TELEM2|Ebyte&#174; E80-900MBL-02
 ---|---
 VCC|5V
 TX (OUT)|PB11
@@ -177,7 +177,7 @@ GND|GND
 
 <br>
 
-Use this picture as an example.
+One can use this picture as an example.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-5.jpg)
 
