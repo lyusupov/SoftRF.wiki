@@ -9,6 +9,7 @@
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#use-cases)
     * [Basic](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#basic)
     * [Wireless](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#wireless)
+    * [UAV](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#uav)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
@@ -144,6 +145,83 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://gith
 <p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
 <br>
+<br>
+
+### UAV
+
+Ebyte&#174; E80-900MBL-02 does not have any 5V power pin exposed to the header(s).<br>
+You need to solder the pin by yourself.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-6.jpg" width="600">
+
+<br>
+<br>
+<br>
+
+Plug a jumper between `GND` and `PC13` pins in order to enforce the **Retro Mk.II** to enter into **UAV mode** on every boot.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-4.jpg" width="600">
+
+<br>
+<br>
+<br>
+
+Apply the following wiring scheme
+
+Autopilot<br>TELEM1|Ebyte&#174; E80-900MBL-02
+---|---
+VCC|5V
+TX (OUT)|PB11
+RX (IN)|DIO7 (PB10)
+GND|GND
+
+<br>
+
+Use this picture as an example.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-5.jpg)
+
+<br>
+
+Data protocol|Baud rate
+---|---
+MAVLink 1.0|57600
+
+<br>
+
+> [!IMPORTANT]  
+> In order to succeed, your autopilot (**AP**) has to be configured in [**Mission Planner**](https://github.com/ArduPilot/MissionPlanner) as explained on this page:<br>
+> [http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station](http://ardupilot.org/copter/docs/common-ads-b-receiver.html#setup-through-the-ground-station)
+>
+> ### From AP to SoftRF
+>
+> #### Required
+>
+> `MAVLINK_MSG_ID_HEARTBEAT`<br>
+> `MAVLINK_MSG_ID_SYSTEM_TIME` - accurate GNSS time for Air V7 / ADS-L / OGNTP frequency hopping<br>
+> `MAVLINK_MSG_ID_GPS_RAW_INT` - own aircraft position<br>
+>
+> #### Recommended
+>
+> `MAVLINK_MSG_ID_SYS_STATUS` - AP battery charge level<br>
+> `MAVLINK_MSG_ID_VFR_HUD` - barometric altitude<br>
+> `MAVLINK_MSG_ID_ATTITUDE` - pitch, roll, yaw<br>
+> `MAVLINK_MSG_ID_ADSB_VEHICLE` - traffic from other connected ADS-B receivers (if any)<br>
+>
+> ### From SoftRF to AP
+>
+> `MAVLINK_MSG_ID_ADSB_VEHICLE` - air traffic received by SoftRF sub-1GHz radio<br>
+> request for `MAV_DATA_STREAM_EXTENDED_STATUS`<br>
+> request for `MAV_DATA_STREAM_EXTRA3`<br>
+
+<br>
+
+When a signal is received from local air traffic, a corresponding icon is displayed in the **Mission Planner**:
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-6.jpg" width="800">
+
+<br>
+<br>
 
 ## Disclaimer
 
@@ -206,7 +284,17 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 
 If you are an application developer and you think about to add the **Retro** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
-* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+### Default settings
+
+Protocol|Aircraft type
+---|---
+**1090ES** (ADS-B)|Glider
+
+> [!IMPORTANT]  
+> Default radio protocol setting for the **Retro Edition Mk.II** is **ADS-B**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
+
+<br>
 
 ## LEDs
 
