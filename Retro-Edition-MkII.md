@@ -149,7 +149,7 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://gith
 
 ### UAV
 
-Ebyte&#174; E80-900MBL-02 does not have any 5V power pin exposed to the header(s).<br>
+Ebyte&#174; E80-900MBL-02 does not have any 5V power pins exposed to the header(s).<br>
 You need to solder the pin by yourself.
 
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-6.jpg" width="600">
