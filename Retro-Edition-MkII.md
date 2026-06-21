@@ -18,6 +18,7 @@
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#optional-equipment)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#additional-information-on-e80-900mbl-02)
 
 <br>
 
@@ -230,3 +231,10 @@ This is an example of [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wi
 <img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-8.jpg" width="500"><br>
 
 <br>
+
+## Additional information on E80 900MBL-02
+
+1. [Ebyte&#174; E80 900MBL-02 User Manual](https://www.cdebyte.com/pdf-down.aspx?id=4396)
+2. [Ebyte&#174; E80 900MBL-02 Schematics](https://www.cdebyte.com/pdf-down.aspx?id=4397)
+3. [Ebyte&#174; E80 900MBL-02 Demo](https://www.cdebyte.com/pdf-down.aspx?id=4393)
+
