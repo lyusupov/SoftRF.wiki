@@ -8,6 +8,7 @@
 * [Comparison](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#comparison)
 * [Use cases](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#use-cases)
     * [Basic](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#basic)
+    * [Wireless](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#wireless)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required)
@@ -16,6 +17,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#optional-equipment)
 
 <br>
 
@@ -102,11 +104,13 @@ New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/
 Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#e80-900mbl) to install SoftRF firmware binary into your **Retro Edition Mark II**.
 
 The minimum list of hardware to start using the **Retro Mk.II** is:
-- Ebyte E80-900MBL ;
+- Ebyte E80-900MBL-02 ;
 - USB OTG cable for your smartphone ;
 - 1090 MHz antenna 
 
-Default setting is to output air traffic in GDL90 data format over USB. One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
+Default setting is to output air traffic over USB in Garmin GDL90 data format.
+
+One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
 
 <img width="992" src="https://github.com/user-attachments/assets/66fd80a7-d432-4378-a0ad-e47d7ceead13" />
 
@@ -118,9 +122,25 @@ Default setting is to output air traffic in GDL90 data format over USB. One can 
 
 <br>
 
-This is an example of settings for **Avare** app
+This is an example of settings for [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare)
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-3.jpg)
+
+<br>
+
+### Wireless
+
+When USB connection to EFB software is unwise or impossible - one can use this **LilyGO&#174; T-Dongle** as a bridge from USB into Wi-Fi:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-1.jpg)
+
+This Espressif ESP32-S2 SoC based device contains a Type-A connector that can operate in USB-OTG mode:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
+
+When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) firmware - it takes GDL90 messages from **Retro Mk.II** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
+
+<p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
 <br>
 
@@ -203,4 +223,10 @@ This is an example of [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wi
 
 <br>
 
+## Optional equipment
 
+### **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/WebTop-8.jpg" width="500"><br>
+
+<br>
