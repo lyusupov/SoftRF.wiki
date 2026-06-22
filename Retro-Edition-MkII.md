@@ -68,7 +68,7 @@ No "bells and whistles" so far.<br>
 > * Legacy (AIR V7)
 >
 > radio protocols only.<br>
-> Users who need other protocols should build a custom firmware from source code.
+> Users who need other protocols should [build a custom firmware from source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32).
 
 ## ADS-B Out remark
 
