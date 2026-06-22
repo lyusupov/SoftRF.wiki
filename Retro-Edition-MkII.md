@@ -61,6 +61,16 @@ and statement "**fully compatible**".<br>
 No "bells and whistles" so far.<br>
 <sup>2</sup> - Reception of **DF17** traffic 'downlink' frames only.
 
+> [!IMPORTANT]  
+> Ebyte&#174;&nbsp;E80-900MBL-02 has very limited internal flash memory space - 128K bytes only.<br>
+> Due to these constraints, release of SoftRF firmware binary for **Retro Mark II** includes
+> * 1090ES (ADS-B @ 1090 MHz) and
+> * Legacy (AIR V7)
+>
+> radio protocols only.<br>
+> Users who need other protocols should build a custom firmware from source code.
+
+
 ## ADS-B Out remark
 
 No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
@@ -280,7 +290,11 @@ Procedure of settings change is explained [here](https://github.com/lyusupov/Sof
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 > [!IMPORTANT]  
-> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+> Default build of SoftRF firmware binary for **Retro Mark II** includes
+> * 1090ES (ADS-B @ 1090 MHz) and
+> * Legacy (AIR V7)
+>
+> radio protocols only.<br>
 
 If you are an application developer and you think about to add the **Retro** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
