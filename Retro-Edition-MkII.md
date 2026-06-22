@@ -63,13 +63,12 @@ No "bells and whistles" so far.<br>
 
 > [!IMPORTANT]  
 > Ebyte&#174;&nbsp;E80-900MBL-02 has very limited internal flash memory space - 128K bytes only.<br>
-> Due to these constraints, release of SoftRF firmware binary for **Retro Mark II** includes
+> Due to this constraint, default build of SoftRF firmware binary for **Retro Mark II** includes
 > * 1090ES (ADS-B @ 1090 MHz) and
 > * Legacy (AIR V7)
 >
 > radio protocols only.<br>
 > Users who need other protocols should build a custom firmware from source code.
-
 
 ## ADS-B Out remark
 
