@@ -17,6 +17,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
+* [Power consumption](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#power-consumption)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#additional-information-on-e80-900mbl-02)
@@ -315,6 +316,10 @@ Protocol|Aircraft type
 * blue LED1 blinks when the Retro MkII transmits a radio packet ;
 * blue LED2 blinks when device receives a radio packet.
 
+## Power consumption
+
+Average current from 5 Volt source is 50 mA.
+
 ## Enclosure
 
 When a basic cover from moisture, grease and dust is sufficient for you - it is quite typical to use a [heat shrink tube](http://s.click.aliexpress.com/e/BZ2bGfUG) for this purpose. Matching diameter of the tube for Ebyte E80 board is 35-40 mm.<br>
@@ -335,7 +340,7 @@ This is an example of [**Dongle Edition**](https://github.com/lyusupov/SoftRF/wi
 
 ## Additional information on E80 900MBL-02
 
-1. [Ebyte&#174; E80 900MBL-02 User Manual](https://www.cdebyte.com/pdf-down.aspx?id=4396)
-2. [Ebyte&#174; E80 900MBL-02 Schematics](https://www.cdebyte.com/pdf-down.aspx?id=4397)
-3. [Ebyte&#174; E80 900MBL-02 Demo](https://www.cdebyte.com/pdf-down.aspx?id=4393)
-
+1. [Ebyte&#174; E80-900MBL-02 User Manual](https://www.cdebyte.com/pdf-down.aspx?id=4396)
+2. [Ebyte&#174; E80-900MBL-02 Schematics](https://www.cdebyte.com/pdf-down.aspx?id=4397)
+3. [Ebyte&#174; E80-900MBL-02 Demo](https://www.cdebyte.com/pdf-down.aspx?id=4393)
+4. [Ebyte&#174; E80-900M2212S module User Manual](https://www.cdebyte.com/pdf-down.aspx?id=4395)
