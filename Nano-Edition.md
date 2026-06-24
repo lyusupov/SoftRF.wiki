@@ -1,8 +1,7 @@
 **UPDATE**<br>
 
-The SoftRF **Nano Edition**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) described on this page  was first introduced in **2025**. The device uses Semtech LR1121 radio that is not able to receive ADS-B signals @ 1090 MHz yet.<br>
-Today, in **2026**, there is a new [**Retro Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) design available. It is  equipped with Semtech most recent **LR2021**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) radio. <br>
-The **Retro Mk.II** can serve as a complimentary ADS-B air traffic receiver.<br>
+The SoftRF **Nano Edition**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) described on this page  was first introduced in **2025**. The device operates with most of air traffic radio protocols except ADS-B @ 1090 MHz. This is a hardware limitation applied by previous Semtech LR1121 radio IC been used<br>
+Today, in **2026**, there is a new [**Retro Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) design available. It is  equipped with Semtech most recent **LR2021**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) radio. The **Retro Mk.II** can serve as a complimentary ADS-B air traffic receiver.<br>
 
 [<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII)
 
