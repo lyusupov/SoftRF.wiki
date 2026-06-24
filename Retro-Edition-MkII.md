@@ -16,6 +16,7 @@
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#recommended)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
+* [Antennas](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#antennas)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
 * [Power consumption](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#power-consumption)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#enclosure)
@@ -148,7 +149,7 @@ When USB connection to EFB software is unwise or impossible - one can use this *
 
 This Espressif ESP32-S2 SoC based device contains a Type-A connector that can operate in USB-OTG mode:
 
-![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/bom/t-dongle-2.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-8.jpg)
 
 When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) firmware - it takes GDL90 messages from **Retro Mk.II** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
 
@@ -307,6 +308,24 @@ Protocol|Aircraft type
 
 > [!IMPORTANT]  
 > Default radio protocol setting for the **Retro Edition Mk.II** is **ADS-B**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
+
+<br>
+
+## Antennas
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-9.jpg)
+
+<br>
+
+915 MHz and 2.4 GHz antennas that come with the Ebyte&#174;&nbsp;E80-900MBL-02 are quite good for their original purpose.
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-10.jpg" width="400">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-12.jpg" width="400"></p>
+
+<br>
+
+However, an ADS-B antenna _( purchased separately )_ performs much better for the 1090 MHz band.
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-11.jpg" width="400"></p>
 
 <br>
 
