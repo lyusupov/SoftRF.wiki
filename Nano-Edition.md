@@ -78,7 +78,7 @@ This is a picture of [**UAV**](https://github.com/lyusupov/SoftRF/wiki/UAV-Editi
 <br>
 <br>
 
-Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)|
+Edition|[UAV](https://github.com/lyusupov/SoftRF/wiki/UAV-Edition)|Nano&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|
 ---|---|---
 First appearance|2017|2025
 Manufacturer|you|RadioMaster
