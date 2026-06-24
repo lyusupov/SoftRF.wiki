@@ -319,7 +319,7 @@ Protocol|Aircraft type
 
 915 MHz and 2.4 GHz antennas that come with the Ebyte&#174;&nbsp;E80-900MBL-02 are quite good for their original purpose.
 
-<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-10.jpg" width="400">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-12.jpg" width="400"></p>
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-10.jpg" width="350">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-12.jpg" width="350"></p>
 
 <br>
 
