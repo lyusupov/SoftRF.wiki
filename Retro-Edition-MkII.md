@@ -34,7 +34,7 @@ The **Retro MkII** is based on third-party's hardware - [**Ebyte&#174; E80-900MB
 
 ![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
 
-**Ebyte&#174; E80-900MBL-02** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+**Ebyte&#174; E80-900MBL-02** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
 * 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
 * 2.4 GHz ISM band
