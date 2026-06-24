@@ -30,7 +30,7 @@
 The **Mark II** uses the same STMicroelectronics&#174; MCU ( STM32F103 ) that older **Retro Edition** does.
 The STM32F103 microcontroller was very popular between 2010 and 2020. That's why we call the design as **Retro**.
 
-The **Retro MkII** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (10+ USD).<br>
+The **Retro MkII** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price ( 10+ USD ).<br>
 
 ![](https://www.cdebyte.com/Uploadfiles/Picture/2026-5-15/20265151648196861.jpg)
 
@@ -66,11 +66,16 @@ No "bells and whistles" so far.<br>
 > [!IMPORTANT]  
 > Ebyte&#174;&nbsp;E80-900MBL-02 has very limited internal flash memory space - 128K bytes only.<br>
 > Due to this constraint, default build of SoftRF firmware binary for **Retro Mark II** includes
-> * 1090ES (ADS-B @ 1090 MHz) and
-> * Legacy (AIR V7)
+> * 1090ES ( ADS-B @ 1090 MHz ) and
+> * Legacy ( AIR V7 )
 >
 > radio protocols only.<br>
 > Users who need other protocols should [build a custom firmware from source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32).
+
+> [!WARNING]  
+> For the **Legacy** ( AIR V7 ) radio protocol to function properly it is required to connect the **Retro Mk.II** board with
+> * ( NMEA ) GNSS module or
+> * ( MAVLINK ) UAV autopilot
 
 ## ADS-B Out remark
 
