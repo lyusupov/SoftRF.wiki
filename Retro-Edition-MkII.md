@@ -255,11 +255,17 @@ Next boot of the **Retro Mk.II** produces the following output over USB
 
 This is an example of instructions for Raspberry Pi
 
+### Server
+
+```
+$ dump1090 --net-only --interactive
+```
+
+### Feed
+
 ```
 $ stty -F /dev/ttyUSB0 38400 raw
 $ cat /dev/ttyUSB0 | tee log.txt | nc -N localhost 30001
-
-$ dump1090 --net-only --interactive
 ```
 
 <br>
