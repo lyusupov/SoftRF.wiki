@@ -243,9 +243,9 @@ When a signal is received from local air traffic, a corresponding icon is displa
 ## Live air traffic map
 
 The **Retro Mark II** can supply data to private or public **Live Traffic** resources.<br>
-Most widely used data format for this purpose is **D0190**, also known as **AVR** or "raw ADS-B".
+Most widely used data format for this purpose is **D1090**, also known as **AVR** or "raw ADS-B".
 
-One needs to change the [device settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings) to select **D0190** as data output format.<br>
+One needs to change the [device settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings) to select **D1090** as data output format.<br>
 Next boot of the **Retro Mk.II** produces the following output over USB
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-13.jpg" width="600">
