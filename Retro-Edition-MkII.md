@@ -10,6 +10,7 @@
     * [Basic](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#basic)
     * [Wireless](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#wireless)
     * [UAV](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#uav)
+    * [Live air traffic map](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#live-air-traffic-map)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required-1)
@@ -237,6 +238,36 @@ When a signal is received from local air traffic, a corresponding icon is displa
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-6.jpg" width="800">
 
 <br>
+<br>
+
+## Live air traffic map
+
+The **Retro Mark II** can supply data to private or public **Live Traffic** resources.<br>
+Most widely used data format for this purpose is **D0190**, also known as **AVR** or "raw ADS-B".
+
+One needs to change the [device settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings) to select **D0190** as data output format.<br>
+Next boot of the **Retro Mk.II** produces the following output over USB
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-13.jpg" width="600">
+
+<br>
+<br>
+
+This is an example of instructions for Raspberry Pi
+
+```
+$ stty -F /dev/ttyUSB0 38400 raw
+$ cat /dev/ttyUSB0 | tee log.txt | nc -N localhost 30001
+
+$ dump1090 --net-only --interactive
+```
+
+<br>
+
+This is how **Live Traffic Map** looks in a web browser
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-14.jpg)
+
 <br>
 
 ## Disclaimer
