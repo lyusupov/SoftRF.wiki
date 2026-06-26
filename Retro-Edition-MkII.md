@@ -123,11 +123,14 @@ New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/
 Follow [these instructions](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#e80-900mbl) to install SoftRF firmware binary into your **Retro Edition Mark II**.
 
 The minimum list of hardware to start using the **Retro Mk.II** is:
-- Ebyte E80-900MBL-02 ;
-- USB OTG cable for your smartphone ;
-- 1090 MHz antenna 
+* Ebyte E80-900MBL-02 ;
+* USB OTG cable for your smartphone ;
+* 1090 MHz antenna 
 
-Default setting is to output air traffic over USB in Garmin GDL90 data format.
+Default setting is to output air traffic data
+* over USB
+* by Garmin GDL90 protocol
+* at 38400 bps rate ( 8N1 )
 
 One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
 
