@@ -15,7 +15,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required-1)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#recommended-1)
-* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)
+<!--* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#quick-start)-->
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings)
 * [Antennas](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#antennas)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#leds)
@@ -319,11 +319,11 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
-## Quick start
+<!--## Quick start
 
 TBD
 
-<br>
+<br>-->
 
 ## Settings
 
