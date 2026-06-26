@@ -438,4 +438,4 @@ A properly set nRF52840 internal flash memory layout should look like this:
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
 2|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
-3|DAPLink adapter|1|![](https://github.com/user-attachments/assets/b07e0d57-67ea-446f-a84f-52ca71c1fdea)|[AliExpress](https://www.aliexpress.com/item/1005005885348084.html)
+3|DAPLink adapter|1|![](https://github.com/user-attachments/assets/b07e0d57-67ea-446f-a84f-52ca71c1fdea)|[AliExpress](https://www.aliexpress.com/item/1005009290921047.html)
