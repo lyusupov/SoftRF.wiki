@@ -73,7 +73,7 @@ No "bells and whistles" so far.<br>
 > radio protocols only.<br>
 > Users who need other protocols should [build a custom firmware from source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32).
 
-> [!WARNING]  
+> [!TIP]  
 > For the **Legacy** ( AIR V7 ) radio protocol to function properly it is required to connect the **Retro Mk.II** board with
 > * ( NMEA ) GNSS module or
 > * ( MAVLINK ) UAV autopilot
@@ -129,7 +129,7 @@ The minimum list of hardware to start using the **Retro Mk.II** is:
 
 Default setting is to output air traffic data
 * over USB
-* by Garmin GDL90 protocol
+* with use of Garmin GDL90 protocol
 * at 38400 bps rate ( 8N1 )
 
 One can see GDL90 "Heartbeat" message on this screenshot right after completion of the boot sequence:
@@ -249,7 +249,7 @@ The **Retro Mark II** can supply data to private or public **Live Traffic** reso
 Most widely used data format for this purpose is **D1090**, also known as **AVR** or "raw ADS-B".
 
 One needs to change the [device settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings) to select **D1090** as data output format.<br>
-Next boot of the **Retro Mk.II** produces the following output over USB
+Next boot of the **Retro Mk.II** produces the following output over USB at 38400 bps rate ( 8N1 )
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-13.jpg" width="600">
 
