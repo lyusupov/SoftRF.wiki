@@ -74,7 +74,7 @@ No "bells and whistles" so far.<br>
 > Users who need other protocols should [build a custom firmware from source code](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#stm32).
 
 > [!TIP]  
-> For the **Legacy** ( AIR V7 ) radio protocol to function properly it is required to connect the **Retro Mk.II** board with
+> For the **Legacy** ( AIR V7 ) radio protocol to function properly it is required to [connect the **Retro Mk.II** board](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SoftRF/src/platform/iomap/Ebyte_E80_900MBL_02.h#L6-L8) with
 > * ( NMEA ) GNSS module or
 > * ( MAVLINK ) UAV autopilot
 
