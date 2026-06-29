@@ -29,7 +29,7 @@
 **Retro Edition Mark II** is a successor of SoftRF [**Retro Edition**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition).
 
 **Mark II** uses the same STMicroelectronics&#174; MCU ( STM32F103 ) that older **Retro Edition** does.
-The STM32F103 microcontroller was very popular in between 2010 and 2020. That's why we call the design as **Retro**.
+The STM32F103 microcontroller was very popular between 2010 and 2020. That's why we call this design as **Retro**.
 
 The **Retro MkII** is based on third-party's hardware - [**Ebyte&#174; E80-900MBL-02**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#required) product, which is available for direct purchase from manufacturer at more or less reasonable price ( **10**+ USD ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ).<br>
 
