@@ -251,7 +251,7 @@ Most widely used data format for this purpose is **D1090**, also known as **AVR*
 One needs to change the [device settings](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII#settings) to select **D1090** as data output format.<br>
 Next boot of the **Retro Mk.II** produces the following output over USB at 38400 bps rate ( 8N1 )
 
-<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-13.jpg" width="600">
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Retro2-13.jpg" width="800">
 
 <br>
 <br>
