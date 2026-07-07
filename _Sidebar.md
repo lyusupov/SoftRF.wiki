@@ -22,7 +22,7 @@ Hardware
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Gizmo](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition)
-* [Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [ES](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
 * [Octave](https://github.com/lyusupov/SoftRF/wiki/Octave-Concept)
 * [Duo](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition#duo-concept)
