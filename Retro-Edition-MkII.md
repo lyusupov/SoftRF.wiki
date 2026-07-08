@@ -355,8 +355,8 @@ Protocol|Aircraft type
 > Default radio protocol setting for the **Retro Edition Mk.II** is **ADS-B**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
 
 > [!WARNING]  
-> Current version of **SoftRF Tool** app is unable to apply **1090ES** (ADS-B) protocol selection.<br>
-> If you have accidentally changed the protocol to another one - you nay need to follow the [**On-line Settings method**](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings) for the **1090ES** (ADS-B) protocol selection recovery.
+> Current version of **SoftRF Tool** app is [unable to apply **1090ES** (ADS-B) protocol selection](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool#known-issues).<br>
+> If you have accidentally changed the protocol to other one - you nay need to follow the [**On-line Settings method**](https://github.com/lyusupov/SoftRF/wiki/Dongle-settings) for the **1090ES** (ADS-B) protocol selection recovery.
 
 <br>
 
