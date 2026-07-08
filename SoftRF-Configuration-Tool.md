@@ -116,6 +116,8 @@ One can try out [**SoftRF Configurator**](https://github.com/egzumer/softrf_conf
 
 3. Selection of these radio protocols
     * ADS-L
+    * 1090ES (ADS-B @ 1090 MHz)
+    * UAT (ADS-B @ 978 MHz)
     * PRoL (APRS via LoRa)
 
     is not available with the **SoftRF Tool** app. If you need them - use
