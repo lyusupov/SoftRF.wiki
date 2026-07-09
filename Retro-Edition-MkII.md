@@ -160,7 +160,21 @@ This Espressif ESP32-S2 SoC based device contains a Type-A connector that can op
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-8.jpg)
 
-When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) firmware - it takes GDL90 messages from **Retro Mk.II** over USB, then transfers the data through Wi-Fi to a connected EFB software client, such as [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
+When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) firmware - it takes GDL90 messages from **Retro Mk.II** over USB, then transfers the data through Wi-Fi to a connected EFB software client.
+
+### Network destination ports
+
+&nbsp;|NMEA|GDL90|D1090
+---|---|---|---
+UDP|10110|4000|47909
+TCP|2000||
+
+> [!IMPORTANT]  
+> The **WebTop** device can serve only one data protocol and destination port at the same time.
+
+<br>
+
+This is an example of operation together with [**Avare** application](https://play.google.com/store/apps/details?id=com.ds.avare):
 
 <p><img src="https://user-images.githubusercontent.com/5849637/167352786-9f39ece6-aa9e-42b9-a186-7bafe30af97e.jpg" width="360">&nbsp;<img src="https://user-images.githubusercontent.com/5849637/167352840-c44c72ed-8a93-411d-a958-a62e796e40a2.jpg" width="360"></p>
 
