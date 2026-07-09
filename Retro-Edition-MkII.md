@@ -167,6 +167,13 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://gith
 <br>
 <br>
 
+Here is another example of the use case with [**kwikEFIS** application](https://gitlab.com/ninelima/kwikEFIS).
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-15.jpg" width="360">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-16.jpg" width="360"></p>
+
+<br>
+<br>
+
 ### UAV
 
 Ebyte&#174; E80-900MBL-02 does not have any of 5V power pins exposed to the header(s).<br>
