@@ -17,13 +17,34 @@
 * [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ,
 * [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ,
 * [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) ,
-* [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) , ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* [**Cozy**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) . ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ,
+* [**Cozy**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) ,
+* [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) ,
+* [**Pocket**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
+* [**Solaris**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
+* [**Labubu**](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
+* [**Retro Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) .
+
+<br>
 
 The **WebTop USB** provides a Web interface and data transport to:
 * monitor status of connected SoftRF device , and
 * change settings , and
 * deliver own position and air traffic data from the SoftRF device to a smartphone/tablet by UDP over Wi-Fi.
+
+<br>
+
+### Network destination ports
+
+&nbsp;|NMEA|GDL90|D1090
+---|---|---|---
+UDP|10110|4000|47909
+TCP|2000||
+
+> [!IMPORTANT]  
+> The device can serve only one data protocol and destination port at the same time.
+
+<br>
 
 The **WebTop USB** is based upon third-party's hardware - [**LilyGO&#174; T-Dongle**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#required) product, which is available for purchase at more or less reasonable price.<br>
 
