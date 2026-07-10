@@ -7,6 +7,7 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#quick-start)
+* [Status screen](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#status-screen)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB#additional-information)
 
 <br>
@@ -121,6 +122,24 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 Use [these instructions](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB.-Quick-start) to start operating with your delivered **T-Dongle** board.
+
+<br>
+
+## Status screen
+
+### NMEA
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/WebTop-15.jpg)
+
+### GDL90
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/WebTop-16.jpg)
+
+### Dump1090
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/WebTop-17.jpg)
+
+<br>
 
 ## Additional information
 
