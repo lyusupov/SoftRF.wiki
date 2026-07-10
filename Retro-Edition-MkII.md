@@ -164,13 +164,18 @@ When **LilyGO&#174; T-Dongle** is driven by SoftRF [**WebTop USB**](https://gith
 
 ### Network destination ports
 
-&nbsp;|NMEA|GDL90|D1090
+Protocol|NMEA|GDL90|D1090
 ---|---|---|---
 UDP|10110|4000|47909
+
+### Network source port
+
+Protocol|NMEA|GDL90|D1090
+---|---|---|---
 TCP|2000||
 
 > [!IMPORTANT]  
-> The **WebTop** device can serve only one data protocol and destination port at the same time.
+> The **WebTop** device can serve only one data protocol and source / destination port at the same time.
 
 <br>
 
