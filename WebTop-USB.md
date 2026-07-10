@@ -12,18 +12,18 @@
 <br>
 
 **WebTop USB** is a Wi-Fi Wireless Access Point add-on device, which can be used in combination with certain SoftRF Editions, such as:<br>
-* [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ,
-* [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) , <!-- * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) , -->
-* [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition) ,
-* [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition) ,
-* [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition) ,
-* [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ,
-* [**Cozy**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition) ,
-* [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition) ,
-* [**Pocket**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
-* [**Solaris**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
-* [**Labubu**](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) ,
-* [**Retro Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) .
+* [**Dongle**](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+* [**Badge**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition) <!-- * [**Academy**](https://github.com/lyusupov/SoftRF/wiki/Academy-Edition) -->
+* [**Lego**](https://github.com/lyusupov/SoftRF/wiki/Lego-Edition)
+* [**ES**](https://github.com/lyusupov/SoftRF/wiki/ES-Edition)
+* [**Balkan**](https://github.com/lyusupov/SoftRF/wiki/Balkan-Edition)
+* [**Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [**Cozy**](https://github.com/lyusupov/SoftRF/wiki/Cozy-Edition)
+* [**Handheld**](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition)
+* [**Pocket**](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [**Solaris**](https://github.com/lyusupov/SoftRF/wiki/Solaris-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [**Labubu**](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [**Retro Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 <br>
 
@@ -32,7 +32,6 @@ The **WebTop USB** provides a Web interface and data transport to:
 * change settings , and
 * deliver own position and air traffic data from the SoftRF device to a smartphone/tablet by UDP over Wi-Fi.
 
-<br>
 
 ### Network destination ports
 
