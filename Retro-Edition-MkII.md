@@ -188,7 +188,17 @@ This is an example of operation together with [**Avare** application](https://pl
 <br>
 <br>
 
-Here is another example of the use case with [**kwikEFIS** application](https://gitlab.com/ninelima/kwikEFIS).
+Here is another example of the use case with [**LK8000** application](https://github.com/LK8000/LK8000).
+
+<p><img src="https://github.com/user-attachments/assets/0e6a7a3b-7ad4-4276-8bf9-bc85b9e2b7c1" width="360">&nbsp;<img src="https://github.com/user-attachments/assets/7f487e71-095a-456c-a5ca-187670928cc7" width="360"></p>
+
+<br>
+<br>
+
+<!--<img width="540" height="1200" alt="Retro2-17" src="https://github.com/user-attachments/assets/0e6a7a3b-7ad4-4276-8bf9-bc85b9e2b7c1" />
+<img width="540" height="1200" alt="Retro2-18" src="https://github.com/user-attachments/assets/7f487e71-095a-456c-a5ca-187670928cc7" />-->
+
+One more known good app is [**kwikEFIS**](https://gitlab.com/ninelima/kwikEFIS).
 
 <p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-15.jpg" width="360">&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-16.jpg" width="360"></p>
 
