@@ -40,14 +40,14 @@ Protocol|NMEA|GDL90|D1090
 ---|---|---|---
 UDP|10110|4000|47909
 
-### Network source port
+<!--### Network source port
 
 Protocol|NMEA|GDL90|D1090
 ---|---|---|---
-TCP|2000||
+TCP|2000||-->
 
 > [!IMPORTANT]  
-> The device can serve only one data protocol and source / destination port at the same time.
+> This device can serve only one data protocol <!--and source--> / destination port at the same time.
 
 <br>
 
