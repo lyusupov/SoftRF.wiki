@@ -6,6 +6,15 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 ![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)
 
+**Seed&#174; MeshTracker X1** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+* sub-1 GHz band
+* 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
+* 2.4 GHz ISM band
+* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#ads-b)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ( needs for Semtech to fix issue  https://github.com/Lora-net/usp/issues/4 )
+
+<img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
+
 ## Compatibility <sup>1</sup>
 
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
