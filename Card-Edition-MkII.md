@@ -50,6 +50,49 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 <br>
 
+## Card Mark II vs Card 
+
+
+<br>
+
+Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk II
+---|---|---
+First appearance|2024|2026
+Manufacturer|Seeed Studio|Seeed Studio
+SoC|Nordic nRF52840|Nordic nRF52840
+QSPI flash memory|_not specified_ <sup>2</sup>|8 MB
+sub-1GHz radio|Semtech LR1110|Semtech LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz antenna|internal, PCB|internal, PCB
+Battery|Li-Ion 700 mAh|Li-Ion 1100 mAh
+GNSS receiver|Airoha AG3335|Airoha AG3335
+GNSS band(s)|L1|L1&nbsp;+&nbsp;L5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+USB|2.0 device|2.0 device
+LED|green|red<br>green<br>blue
+Button(s)|1 pc.|1 pc.
+Buzzer|1 pc.|1 pc.
+Haptic||1 pc.
+Sensors|QMA6100P accelerometer<br>light<br>temperature|air pressure SPA06-003&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STMicroelectronics LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
+Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
+Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
+Weight (g)|32|45
+Thickness (mm)|6.5|8
+
+<sup>2</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
+<!--<sup>3</sup> - recent [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) may have red LED as well-->
+
+<br>
+
+## Disclaimer
+
+Source code of SoftRF firmware for Card Edition Mark II is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with Seeed SenseCAP MeshTracker X1. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of the MeshTracker X1 device in the firmware at any time.
+
+For the time being ( Jul '26 ) there were **no** critical hardware issues reported for current version of the SenseCAP MeshTracker X1. However things my change over the time...<br>
+If you have issues with bringing up your new MeshTracker X1 or just not happy with the device - be prepared to execute your Purchase Protection plan.
+
 ## Additional information on MeshTracker X1
 
 1. [Seeed Studio MeshTracker X1 Wiki](https://wiki.seeedstudio.com/meshtracker_x1_intro/)
