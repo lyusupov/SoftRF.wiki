@@ -20,6 +20,7 @@ Hardware
 * [Lyra](https://github.com/lyusupov/SoftRF/wiki/Lyra-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Labubu](https://github.com/lyusupov/SoftRF/wiki/Labubu-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Eco](https://github.com/lyusupov/SoftRF/wiki/Eco-Edition)
+* [Card MkII](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Gizmo](https://github.com/lyusupov/SoftRF/wiki/Gizmo-Edition)
 * [Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
