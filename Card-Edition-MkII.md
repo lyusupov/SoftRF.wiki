@@ -1,3 +1,11 @@
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#ads-b-out-remark)
+* [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#disclaimer)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#additional-information-on-meshtracker-x1)
+
+<br>
+
 **Card Edition Mark II** is a direct successor of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
@@ -60,7 +68,7 @@ Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](ht
 First appearance|2024|2026
 Manufacturer|Seeed Studio|Seeed Studio
 SoC|Nordic nRF52840|Nordic nRF52840
-QSPI flash memory|_not specified_ <sup>2</sup>|8 MB
+QSPI flash memory|_not specified_ <sup>3</sup>|8 MB
 sub-1GHz radio|Semtech LR1110|Semtech LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 sub-1GHz antenna|internal, PCB|internal, PCB
 Battery|Li-Ion 700 mAh|Li-Ion 1100 mAh
@@ -77,8 +85,7 @@ Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https:
 Weight (g)|32|45
 Thickness (mm)|6.5|8
 
-<sup>2</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
-<!--<sup>3</sup> - recent [SenseCAP T1000-**E for LoRaWAN**](https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-LoRaWAN-p-6408.html) may have red LED as well-->
+<sup>3</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
 
 <br>
 
