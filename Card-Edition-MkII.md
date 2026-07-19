@@ -112,6 +112,7 @@ New **Card Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/d
 * able to **receive L5** band from GNSS constellations
 * has **1.5 times** more of **battery capacity** than Classic Card does
 * built-in **air pressure sensor** and vibration motor
+* standard USB Type-C connector
 * more of LED colors
 
 <br>
