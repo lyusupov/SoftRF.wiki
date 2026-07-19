@@ -1,3 +1,7 @@
+![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)
+
+<br>
+
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#ads-b-out-remark)
 * [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
@@ -23,7 +27,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 **Card Edition Mark II** is based upon a partner's hardware - [**Seeed SenseCAP MeshTracker X1**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price.
 
-![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)
+![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/HardWareOverview.png)
 
 **Seed&#174; MeshTracker X1** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
