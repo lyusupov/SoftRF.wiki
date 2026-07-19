@@ -89,17 +89,17 @@ First appearance|2024|2026
 Manufacturer|Seeed Studio|Seeed Studio
 SoC|Nordic nRF52840|Nordic nRF52840
 QSPI flash memory|_not specified_ <sup>3</sup>|8 MB
-sub-1GHz radio|Semtech LR1110|Semtech LR2021&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz radio|Semtech LR1110|Semtech **LR2021**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 sub-1GHz antenna|internal, PCB|internal, PCB
-Battery|Li-Ion 700 mAh|Li-Ion 1100 mAh
+Battery|Li-Ion 700 mAh|Li-Ion **1100** mAh
 GNSS receiver|Airoha AG3335|Airoha AG3335
-GNSS band(s)|L1|L1&nbsp;+&nbsp;L5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+GNSS band(s)|L1|L1&nbsp;+&nbsp;**L5**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|magnet clip<br>2.0 device|Type-C<br>2.0 device
 LED|green|red<br>green<br>blue
 Button(s)|1 pc.|1 pc.
 Buzzer|1 pc.|1 pc.
 Haptic||1 pc.
-Sensors|QMA6100P accelerometer<br>light<br>temperature|air pressure SPA06-003&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STM LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
+Sensors|QMA6100P accelerometer<br>light<br>temperature|**air pressure SPA06-003**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STM LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
 Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
 Weight (g)|32|45
