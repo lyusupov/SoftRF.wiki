@@ -2,6 +2,17 @@
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#ads-b-out-remark)
 * [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
+* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
+* [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#device-id)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#skyview)
+    * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#webtop)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#additional-information-on-meshtracker-x1)
 
 <br>
@@ -79,18 +90,29 @@ sub-1GHz antenna|internal, PCB|internal, PCB
 Battery|Li-Ion 700 mAh|Li-Ion 1100 mAh
 GNSS receiver|Airoha AG3335|Airoha AG3335
 GNSS band(s)|L1|L1&nbsp;+&nbsp;L5&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-USB|2.0 device|2.0 device
+USB|magnet clip<br>2.0 device|Type-C<br>2.0 device
 LED|green|red<br>green<br>blue
 Button(s)|1 pc.|1 pc.
 Buzzer|1 pc.|1 pc.
 Haptic||1 pc.
-Sensors|QMA6100P accelerometer<br>light<br>temperature|air pressure SPA06-003&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STMicroelectronics LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
+Sensors|QMA6100P accelerometer<br>light<br>temperature|air pressure SPA06-003&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STM LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
 Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
 Weight (g)|32|45
 Thickness (mm)|6.5|8
 
 <sup>3</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
+
+<br>
+
+### Summary
+
+New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* can **receive ADS-B** traffic @ 1090 MHz
+* able to **receive L5** band from GNSS constellations
+* has **1.5 times** more of **battery capacity** than Classic Card does
+* built-in **air pressure sensor** and vibration motor
+* more of LED colors
 
 <br>
 
@@ -104,6 +126,174 @@ Author of SoftRF firmware:
 
 For the time being ( Jul '26 ) there were **no** critical hardware issues reported for current version of the SenseCAP MeshTracker X1. However things my change over the time...<br>
 If you have issues with bringing up your new MeshTracker X1 or just not happy with the device - be prepared to execute your Purchase Protection plan.
+
+<br>
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)|TBD
+
+<br>
+
+## Quick start
+
+TBD
+
+<br>
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
+
+<br>
+<br>
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+
+> [!IMPORTANT]  
+> **ADS-B** and EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+### Default settings
+
+Protocol|Aircraft type
+---|---
+FANET|Paraglider
+
+If you are an application developer and you think about to add the **Card Mk.II** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
+
+<br>
+
+## LED
+
+Green LED indicates unit power on status.<br>
+Flashing green LED indicates low battery charge level.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
+When air traffic situation needs attention from a pilot - the **Card Mk.II** makes one tone beep.
+
+## Button
+
+When unit is **Off**:<br>
+- press and release the button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press, keep holding for 2 seconds then release the button to turn the unit **Off**.
+
+> [!IMPORTANT]
+> The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Card Mk.II** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Device Id
+
+When a user wants to register a SoftRF device in OGN or other aircrafts database - it's Id can be obtained with assistance of **SoftRF Tool** application.
+
+Protocol|Id
+---|---
+OGNTP<br>Legacy<br>P3I<br>ADS-B<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
+FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86de369a54c9)
+
+<br>
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Card Edition Mark II**.<br>
+Recommended connection method is Bluetooth LE.
+
+<br>
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
+
+### WebTop
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
+
+<!--<p><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-9.jpg" height="331">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-10.jpg" height="331"></p>-->
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-11.jpg" width="400">
+
+<br>
+
+<!--## 3D Accessories
+
+[**Dock**](https://www.printables.com/model/1022239-seeed-sensecap-t1000-dock)
+
+<img src="https://media.printables.com/media/prints/1022239/images/7762626_19f091bd-6262-4e13-8153-4bc9e78278cb_6d1be72d-d107-4435-bb4f-92d4a1c183b4/thumbs/inside/1600x1200/jpg/107-img_1071.webp" width="400"><br>
+
+[**Frame**](https://www.printables.com/model/1069177-seeed-studio-sensecap-t1000-e-caseframeholder)
+
+<img src="https://media.printables.com/media/prints/1069177/images/8090302_1101bc2e-ac13-4d12-83ac-f5b691d1e70f_da571c39-673b-4f28-8851-255492afb4ba/thumbs/inside/1600x1200/jpg/p_20241111_124313.webp" width="400"><br>
+
+[**Holster**](https://www.printables.com/model/1070854-holster-for-seeed-studio-t1000-e-meshtastic-tracke)
+
+<img src="https://media.printables.com/media/prints/1070854/images/8102520_36e1eb5f-c692-4ce8-817c-b074fe51f542_5787b8db-163a-4535-a59f-abc128feba6d/thumbs/inside/1600x1200/jpg/img_5162.webp" width="400">
+
+<br>-->
 
 ## Additional information on MeshTracker X1
 
