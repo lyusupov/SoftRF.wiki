@@ -76,7 +76,7 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 ## Card Mark II vs Card 
 
 
-This is a picture of **Card Mk.II**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) _( left )_ and [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( right )_ Editions, side by side.
+This is a <sub>_( reposted )_</sub> picture of **Card Mk.II**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) _( left )_ and [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( right )_ Editions, side by side.
 
 <img width="700" src="https://github.com/user-attachments/assets/2b8fd929-ed6c-445a-a305-84161d7ba1c5" />
 
