@@ -107,7 +107,7 @@ Thickness (mm)|6.5|8
 
 ### Summary
 
-New **Retro Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+New **Card Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * can **receive ADS-B** traffic @ 1090 MHz
 * able to **receive L5** band from GNSS constellations
 * has **1.5 times** more of **battery capacity** than Classic Card does
