@@ -17,7 +17,8 @@
 
 3. Drag the **Meshtastic_nRF52_factory_erase_v3_S140_7.3.0.uf2** file by your pointing device (mouse, trackball,...) , then drop it into **X1** disk. Wait until the file transfer is complete ;
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-2.jpg" width="800">
+<!--<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-2.jpg" width="800">-->
+<img width="800" src="https://github.com/user-attachments/assets/b86eea31-fcf9-42b8-b445-860d2e892b28" />
 
 <br>
 <br>
@@ -40,7 +41,8 @@
 
 * Users of **Microsoft Windows** can take this picture as a reference:
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-3.jpg" width="800">
+<!--<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-3.jpg" width="800">-->
+<img width="800" src="https://github.com/user-attachments/assets/5896a151-92f4-474f-93d3-616bd3e1f223" />
 
 <br>
 <br>
@@ -57,14 +59,16 @@
 
 7. Inspect that the update gives positive effect necessary:
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-4.jpg" width="800">
+<!--<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-4.jpg" width="800">-->
+<img width="800" src="https://github.com/user-attachments/assets/07fe6d25-b46c-411f-ac93-36ddc46682d7" />
 
 <br>
 <br>
 
 8. Follow [regular instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install SoftRF firmware binary into your **Card Edition MK.II** ;
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-5.jpg" width="800">
+<!--<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-5.jpg" width="800">-->
+<img width="800" src="https://github.com/user-attachments/assets/d262998d-14e0-44eb-8ba4-967ce2cce218" />
 
 <br>
 <br>
