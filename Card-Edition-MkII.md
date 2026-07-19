@@ -140,7 +140,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-Mark-II.-Quick-start) to start operating with your delivered **Card Mk.II** device.<br>
 
 <br>
 
