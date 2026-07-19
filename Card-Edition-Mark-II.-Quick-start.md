@@ -4,10 +4,13 @@
 
 ## Installation
 
-1. Connect the USB cable to your PC, press and hold the device button, then **quickly** connect the charging cable twice, the green LED will be solid, and a virtual disk with **X1** volume name should appear in your "File manager" afterwards ;
+1. Try to enter DFU mode manually: press and hold the device button, then **quickly** connect the charging cable twice, the white LED will be solid, and a virtual disk with **X1** volume name should appear in your "File manager" afterwards ;
 
-![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/DFUEnterManually.gif)
+<img width="852" height="640" alt="DFUEnterManually (3)" src="https://github.com/user-attachments/assets/313bd57c-f431-4dce-aa35-3fb5a7dfe8e7" />
 
+
+<!--![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/DFUEnterManually.gif)
+<img src="https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/DFUEnterManually.gif" />-->
 <!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In case of troubles with use of the animated picture - watch [**this video on YouTube**](https://www.youtube.com/watch?v=eFL0ff76Os4) on how to enter<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;the Device Firmware Upgrade (DFU) mode.-->
 
 2. Download a release of Meshtastic firmware for nRF52840 ( file name **firmware-nrf52840-X.X.X.XXXXXXX.zip** ) from [this location](https://github.com/meshtastic/firmware/releases) then extract **Meshtastic_nRF52_factory_erase_v3_S140_7.3.0.uf2** from the ZIP ;
