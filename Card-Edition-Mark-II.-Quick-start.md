@@ -1,3 +1,7 @@
+> [!IMPORTANT]  
+> For the time being, users of **Card Edition Mark II** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
+> <br>
+
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#installation)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#bluetooth-le)
 * [Restore Meshtastic](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#restore-meshtastic)
