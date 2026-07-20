@@ -150,6 +150,13 @@ This is an example of settings for [**Avare** application](https://play.google.c
 
 <br>
 
+[**LK800** app](https://github.com/LK8000/LK8000) can also receive GDL90 air traffic from a USB source. Recommended version of the app is [**7.6.5**](https://github.com/LK8000/LK8000/releases/tag/7.6.5).
+
+<img width="538" src="https://github.com/user-attachments/assets/32c0e8af-2541-41f8-a7a6-941b1d251b8f" />
+
+<br>
+<br>
+
 ### Wireless
 
 When USB connection to EFB software is unwise or impossible - one can use this **LilyGO&#174; T-Dongle** as a bridge from USB into Wi-Fi:
