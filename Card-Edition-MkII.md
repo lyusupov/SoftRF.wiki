@@ -4,6 +4,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#ads-b-out-remark)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#certificates)
 * [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials)
@@ -73,6 +74,21 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 <br>
 
+## Certificates
+
+**Seed&#174; MeshTracker X1** has the following certificates of compliance :
+
+* (EU) CE : VERIFICATION OF CONFORMITY<!--](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)-->
+* (US) FCC ID : [Z4T-TRACKER-X1](https://fcc.report/FCC-ID/Z4T-TRACKER-X1)
+
+<img width="500" src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/4/-/4-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg" />
+
+It means that this device is approved by corresponding agencies for:
+- land use and
+- with genuine factory firmware.
+
+<br>
+
 ## Card Mark II vs Card 
 
 
@@ -138,7 +154,7 @@ If you have issues with bringing up your new MeshTracker X1 or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)|TBD
+1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/3/-/3-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg)|[Seeed&nbsp;Store](https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html)
 
 <br>
 
