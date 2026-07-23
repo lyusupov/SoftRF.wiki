@@ -1,3 +1,14 @@
+**UPDATE**<br>
+
+The SoftRF **Card Edition** device described on this page  was first introduced in **2024**.<br>
+Today, in **2026**, there is a new [**Card Edition Mark II**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII) design available. It is way more advanced than the the previous one.<br>
+
+[<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card2-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII)
+
+Below is a complete description of older SoftRF **Card Edition** design which is still available on the market.
+
+***
+
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-1.jpg)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#compatibility-1)
