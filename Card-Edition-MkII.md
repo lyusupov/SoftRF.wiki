@@ -117,7 +117,7 @@ Buzzer|1 pc.|1 pc.
 Haptic||1 pc.
 Sensors|QMA6100P accelerometer<br>light<br>temperature|**air pressure SPA06-003**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STM LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
-Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
+Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|[FCC&nbsp;CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#certificates)
 Weight (g)|32|45
 Thickness (mm)|6.5|8
 
