@@ -178,7 +178,9 @@ Procedure of settings change is explained [on this page](https://github.com/lyus
 Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
 
 > [!IMPORTANT]  
-> **ADS-B** and EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+> **ADS-B** and EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use
+> * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
+> * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
 ### Default settings
 
