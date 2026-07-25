@@ -1,7 +1,7 @@
 **UPDATE**<br>
 
 The SoftRF **Prime MkII** device described on this page  was first introduced in **2018**.<br>
-Today, in **2026**, there is a new [**Prime MkIII**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) design available. It is way more advanced than the the previous one.<br>
+Today, in **2026**, there is a new [**Prime MkIII**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) design available. It is way more advanced than the previous one.<br>
 
 [<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII)
 
