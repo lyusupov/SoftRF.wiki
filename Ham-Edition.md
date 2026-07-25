@@ -221,7 +221,7 @@ When unit is **Off**:<br>
 
 When unit is **On**:<br>
 - press and release Power button to scroll onto next OLED information page, or
-- press and keep holding Power button _(until the the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
+- press and keep holding Power button _(until the OFF message will appear on the OLED)_ to turn the unit **Off**, then release the button.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
