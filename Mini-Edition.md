@@ -1,7 +1,7 @@
 **UPDATE**<br>
 
 The SoftRF **Mini** device described on this page  was first introduced in **2020**.<br>
-Today, in **2026**, there is a new SoftRF [**Midi**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) design available. It uses most recent hardware from the same **Heltec** brand. However, [the design](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) is way more advanced than the the previous one.<br>
+Today, in **2026**, there is a new SoftRF [**Midi**](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) design available. It uses most recent hardware from the same **Heltec** brand. However, [the design](https://github.com/lyusupov/SoftRF/wiki/Midi-Edition) is way more advanced than the previous one.<br>
 
 Below is a complete description of older SoftRF **Mini** design which is still available on the market.
 
