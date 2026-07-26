@@ -2,7 +2,7 @@
 <img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-Impulse-Plus_5.jpg" />
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#compatibility-1)
-* [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#card-mark-ii-vs-card)
+* [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#stylus-vs-bracelet)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#settings)
@@ -116,7 +116,7 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 > * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
 > * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
-If you are an application developer and you think about to add the **Card** configuration menu into your software, please, use:
+If you are an application developer and you think about to add the **Stylus** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
 
 <br>
