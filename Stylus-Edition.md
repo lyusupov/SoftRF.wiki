@@ -5,6 +5,9 @@
 * [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#card-mark-ii-vs-card)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#buttons)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages)
 
 <br>
 
@@ -76,7 +79,7 @@ Author of SoftRF firmware:
 - will reject any hardware related claims associated with LilyGO&#174; T-Impulse Plus product. Ask for support from seller or manufacturer ;
 - reserves the right to suspend or terminate support of LilyGO&#174; T-Impulse Plus in the firmware at any time.
 
-<!-- For the time being ( jul '26 ) there were **no** critical hardware issues reported for current version of the T-Impulse Plus product. However things my change over the time...<br> -->
+For the time being ( Jul '26 ) there were **no** critical hardware issues reported for current version of the T-Impulse Plus product. However things my change over the time...<br>
 If you have issues with bringing up your new LilyGO&#174; T-Impulse Plus or just not happy with the device - be prepared to execute your Purchase Protection plan.
 
 <br>
@@ -94,3 +97,51 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
 <br>
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use
+> * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
+> * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Card** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
+
+<br>
+
+## Buttons
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" height="635" width="600">
+
+### Touch button function
+
+When unit is **Off**:<br>
+- touch and release Touch button to turn the unit **On**.
+
+When unit is **On**:<br>
+- touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#screen-pages) available, or
+- touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
+
+### Reset button function
+
+- press and release Reset button one time to restart the SoftRF unit.
+
+### Boot button function
+
+- press and keep holding Reset button, then
+- press and keep holding Boot button, then
+- release Reset button, then
+- release Boot button, to enter the device into (firmware) service mode.
+
+<br>
+
+## Screen pages
+
+<img src="https://user-images.githubusercontent.com/5849637/121484632-135e5400-c9d8-11eb-80e7-fb70bc3a43e6.jpg" width="600">
