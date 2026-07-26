@@ -203,7 +203,7 @@ When a user wants to register a SoftRF device in OGN or other aircrafts database
 
 Protocol|Id
 ---|---
-OGNTP<br>Legacy<br>P3I<br>ADS-B<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
+OGNTP<br>Legacy<br>P3I<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
 FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86de369a54c9)
 
 <br>
