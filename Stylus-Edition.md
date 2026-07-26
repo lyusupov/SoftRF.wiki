@@ -4,6 +4,7 @@
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#compatibility-1)
 * [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#card-mark-ii-vs-card)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials)
 
 <br>
 
@@ -14,6 +15,19 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 **Stylus Edition** is based on third-party's hardware - [**LilyGO&#174; T-Impulse Plus**](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
 
 <img width="600" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Impulse-Plus_2.jpg" />
+
+The **T-Impulse Plus** is an example of cutting edge technology. It contains
+* Nordic nRF52840 Low Power MCU
+* Semtech SX1262 Long Range Low Power RF Transceiver **with TCXO** clock source
+* Ublox MIA-M10Q GNSS Receiver
+* 0.49" I<sup>2</sup>C OLED display
+* Zetta ZD25WQ32B 4 Mbytes QSPI flash memory storage
+* TDK InvenSense ICM-20948 Inertial Measurement Unit
+
+<img width="600" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Impulse-Plus_1.jpg" />
+
+<br>
+<br>
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -35,6 +49,25 @@ No "bells and whistles" so far.
 
 <br>
 
+## Stylus vs Bracelet
+
+
+Edition|[Bracelet](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition)|Stylus&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2021|2026
+Manufacturer|LilyGO|LilyGO
+SoC|STMicroelectronics<br>STM32L073Z|Nordic&nbsp;Semi<br>nRF52840
+sub-1GHz radio|Semtech SX1276|Semtech SX1262
+sub-1GHz antenna|internal, PCB|external, SMA
+Display|0.49" OLED 64x32|0.49" OLED 64x32
+Battery|Li-Ion 250 mAh|Li-Ion 200 mAh
+GNSS receiver|Sony CXD5603GF|Ublox MIA-M10Q&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+USB|2.0 device|2.0 device
+Sensors|TDK InvenSense ICM-20948 IMU|TDK InvenSense ICM-20948 IMU
+QSPI flash memory|&nbsp;|4 MB
+
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for Stylus Edition is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
@@ -45,6 +78,8 @@ Author of SoftRF firmware:
 
 <!-- For the time being ( jul '26 ) there were **no** critical hardware issues reported for current version of the T-Impulse Plus product. However things my change over the time...<br> -->
 If you have issues with bringing up your new LilyGO&#174; T-Impulse Plus or just not happy with the device - be prepared to execute your Purchase Protection plan.
+
+<br>
 
 ## Bill of materials
 
