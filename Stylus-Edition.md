@@ -8,6 +8,10 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bluetooth-le)
+* [Device Id](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#device-id)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#skyview)
 
 <br>
 
@@ -146,3 +150,79 @@ When unit is **On**:<br>
 ## Screen pages
 
 <img src="https://user-images.githubusercontent.com/5849637/121484632-135e5400-c9d8-11eb-80e7-fb70bc3a43e6.jpg" width="600">
+
+<br>
+<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Stylus Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Device Id
+
+When a user wants to register a SoftRF device in OGN or other aircrafts database - it's Id can be obtained with assistance of **SoftRF Tool** application.
+
+Protocol|Id
+---|---
+OGNTP<br>Legacy<br>P3I<br>ADS-B<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
+FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86de369a54c9)
+
+<br>
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Stylus Edition**.<br>
+Recommended connection method is Bluetooth LE.
+
+<br>
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
