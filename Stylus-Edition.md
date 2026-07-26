@@ -62,6 +62,7 @@ Manufacturer|LilyGO|LilyGO
 SoC|STMicroelectronics<br>STM32L073Z|Nordic&nbsp;Semi<br>nRF52840
 sub-1GHz radio|Semtech SX1276|Semtech SX1262
 sub-1GHz antenna|internal, PCB|external, SMA
+Bluetooth||5 LE
 Display|0.49" OLED 64x32|0.49" OLED 64x32
 Battery|Li-Ion 250 mAh|Li-Ion 200 mAh
 GNSS receiver|Sony CXD5603GF|Ublox MIA-M10Q&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
