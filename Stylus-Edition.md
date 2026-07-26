@@ -131,7 +131,7 @@ When unit is **Off**:<br>
 - touch and release Touch button to turn the unit **On**.
 
 When unit is **On**:<br>
-- touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Bracelet-Edition#screen-pages) available, or
+- touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages) available, or
 - touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
 
 ### Reset button function
