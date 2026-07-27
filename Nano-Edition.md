@@ -5,6 +5,8 @@ Today, in **2026**, there is a new [**Retro Mk.II**](https://github.com/lyusupov
 
 [<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-banner.jpg">](https://github.com/lyusupov/SoftRF/wiki/Retro-Edition-MkII)
 
+Below is a complete description of SoftRF **Nano Edition**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) design which is still available on the market.
+
 ***
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Nano-1.jpg)
