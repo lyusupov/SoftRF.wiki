@@ -67,7 +67,7 @@ First appearance|2021|2026
 Manufacturer|LilyGO|LilyGO
 SoC|STMicroelectronics<br>STM32L073Z|Nordic&nbsp;Semi<br>nRF52840
 sub-1GHz radio|Semtech SX1276|Semtech SX1262
-sub-1GHz antenna|internal, PCB|external, SMA
+sub-1GHz antenna|internal, PCB|external, spring
 Bluetooth||5 LE
 Display|0.49" OLED 64x32|0.49" OLED 64x32
 Battery|Li-Ion 250 mAh|Li-Ion 200 mAh
