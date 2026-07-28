@@ -97,7 +97,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Impulse Plus or just
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Impulse Plus&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Impulse-Plus_3.jpg)|[Seeed&nbsp;Store](https://lilygo.cc/products/t-lmpulse-plus)
+1|LilyGO&#174;<br>T-Impulse Plus&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Impulse-Plus_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-lmpulse-plus)
 
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
