@@ -135,6 +135,12 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 > * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
 > * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
+### Default settings
+
+Protocol|Aircraft type
+---|---
+FANET|Paraglider
+
 If you are an application developer and you think about to add the **Stylus** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
 
