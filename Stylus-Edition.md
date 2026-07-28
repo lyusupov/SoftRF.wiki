@@ -21,7 +21,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Stylus Edition** is based on third-party's hardware - [**LilyGO&#174; T-Impulse Plus**](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
+**Stylus Edition** is based on a partner's hardware - [**LilyGO&#174; T-Impulse Plus**](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
 
 <img width="600" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Impulse-Plus_2.jpg" />
 
