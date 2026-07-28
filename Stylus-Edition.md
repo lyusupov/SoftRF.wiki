@@ -28,7 +28,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 The **T-Impulse Plus** is an example of cutting edge technology. It contains
 * Nordic nRF52840 Low Power MCU
 * Semtech SX1262 Long Range Low Power RF Transceiver **with TCXO** clock source
-* Ublox MIA-M10Q GNSS Receiver
+* u-blox MIA-M10Q GNSS Receiver
 * 0.49" I<sup>2</sup>C OLED display
 * Zetta ZD25WQ32B 4 Mbytes QSPI flash memory storage
 * TDK InvenSense ICM-20948 Inertial Measurement Unit
@@ -71,7 +71,7 @@ sub-1GHz antenna|internal, PCB|external, SMA
 Bluetooth||5 LE
 Display|0.49" OLED 64x32|0.49" OLED 64x32
 Battery|Li-Ion 250 mAh|Li-Ion 200 mAh
-GNSS receiver|Sony CXD5603GF|Ublox MIA-M10Q&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+GNSS receiver|Sony CXD5603GF|u-blox MIA-M10Q&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|2.0 device|2.0 device
 Sensors|TDK InvenSense ICM-20948 IMU|TDK InvenSense ICM-20948 IMU
 QSPI flash memory|&nbsp;|4 MB
