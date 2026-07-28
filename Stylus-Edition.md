@@ -5,6 +5,7 @@
 * [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#stylus-vs-bracelet)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages)
@@ -101,6 +102,17 @@ Number|Part|Qty|Picture|Source
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **433 MHz** - **CN** .<br>
+<br>
+
+## Quick start
+
+> [!IMPORTANT]  
+> For the time being, users of **Stylus Edition** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
+> <br>
+
+1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
+2. use [instructions for Card Edition](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Stylus** device.<br> Begin with **Step 9**.
+
 <br>
 
 ## Settings
