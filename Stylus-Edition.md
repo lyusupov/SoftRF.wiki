@@ -75,6 +75,7 @@ GNSS receiver|Sony CXD5603GF|u-blox MIA-M10Q&nbsp;![](https://github.com/lyusupo
 USB|2.0 device|2.0 device
 Sensors|TDK InvenSense ICM-20948 IMU|TDK InvenSense ICM-20948 IMU
 QSPI flash memory|&nbsp;|4 MB
+Haptic||vibration&nbsp;motor
 
 <br>
 
