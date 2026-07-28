@@ -149,14 +149,15 @@ When unit is **On**:<br>
 
 ### Reset button function
 
-- press and release Reset button one time to restart the SoftRF unit.
+- press and release Reset button one time to restart the SoftRF unit, or
+- press and release Reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
 
-### Boot button function
+<!--### Boot button function
 
 - press and keep holding Reset button, then
 - press and keep holding Boot button, then
 - release Reset button, then
-- release Boot button, to enter the device into (firmware) service mode.
+- release Boot button, to enter the device into (firmware) service mode.-->
 
 <br>
 
