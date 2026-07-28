@@ -13,6 +13,7 @@
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#device-id)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#skyview)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#additional-information-on-t-impulse-plus-product)
 
 <br>
 
@@ -238,3 +239,11 @@ Recommended connection method is Bluetooth LE.
 <p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
 <br>
+
+## Additional information on T-Impulse Plus product
+
+1. [LilyGO&#174; product info](https://lilygo.cc/products/t-lmpulse-plus)
+2. LilyGO&#174; **T-Impulse Plus** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus)
+3. [Schematics](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus/blob/main/project/T-Impulse-Plus_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+
