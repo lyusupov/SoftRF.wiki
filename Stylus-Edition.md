@@ -76,6 +76,14 @@ Sensors|TDK InvenSense ICM-20948 IMU|TDK InvenSense ICM-20948 IMU
 QSPI flash memory|&nbsp;|4 MB
 Haptic||vibration&nbsp;motor
 
+### Summary
+
+New **Stylus Edition** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* has more effective sub-1GHz antenna type
+* uses Bluetooth LE for wireless communication with smartphone/tablet
+* 10th generation of u-blox GNSS chip&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* built-in vibration motor and 4 Mbytes of memory storage
+
 <br>
 
 ## Disclaimer
