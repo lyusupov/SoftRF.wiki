@@ -10,6 +10,9 @@
 
    * use the same online **Web flasher** tool as in `step 1` to program the Wi-Fi/Bluetooth co-processor component. 
 
+> [!TIP]
+> In case of troubles, please, read [**Flashing the ESP32-C6 Network-Adapter Firmware**](https://github.com/Xinyuan-LilyGO/T-Display-P4#flashing-the-esp32-c6-network-adapter-firmware) instructions from LilyGO manufacturer.
+
 3. Move your **Concorde** into an area of good GPS/GLONASS/BeiDou/Galileo reception, turn on and leave nearby.
 
 4. Connect your Tablet/Cellphone to SoftRF Wi-Fi Access Point.<br> 
