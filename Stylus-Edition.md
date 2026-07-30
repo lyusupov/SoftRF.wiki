@@ -79,10 +79,10 @@ Haptic||vibration&nbsp;motor
 ### Summary
 
 New **Stylus Edition** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* has more effective sub-1GHz antenna type
-* uses Bluetooth LE for wireless communication with smartphone/tablet
-* 10th generation of u-blox GNSS chip&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* built-in vibration motor and 4 Mbytes of memory storage
+* has **more effective** sub-1GHz **antenna** type
+* uses **Bluetooth LE** for wireless communication with smartphone / tablet
+* **10**-th generation&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) of **u-blox GNSS** chip
+* built-in **vibration** motor and **4 Mbytes** of memory storage
 
 <br>
 
