@@ -157,7 +157,7 @@ This is an example of settings for [**Avare** application](https://play.google.c
 <br>
 <br>
 
-Most recent versions of **XCSoar** app can read GDL90 data as well.
+Most recent versions of **XCSoar** app can read Garmin GDL90 data as well.
 
 <img width="500" src="https://github.com/user-attachments/assets/ee78b7bc-963e-4096-acd4-85f6b58e3065" />
 
