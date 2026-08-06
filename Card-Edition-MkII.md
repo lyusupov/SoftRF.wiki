@@ -1,0 +1,243 @@
+<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-ECHO-CARD_8.jpg" />
+
+<br>
+
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
+* [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
+* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#skyview)
+    * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#webtop)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#additional-information-on-t-echo-card-product)
+
+<br>
+
+**Card Edition Mark II** is a successor of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
+
+It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+
+**Card Edition Mark II** is based on third-party's hardware - [**LilyGO T-Echo Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).
+
+<img width="800" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-CHO.png" />
+
+<br>
+<br>
+
+## Compatibility <sup>1</sup>
+
+Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
+---|---|---|---|---|---|---
+Radio|FLARM AIR V7|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">OGNTP</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">P3I</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
+Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+&nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
+<!-- &nbsp;|<p align="center">MAVLINK</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p> -->
+
+<sup>1</sup> - it is necessary for a reader to feel the difference between statement "**compatible**"
+and statement "**fully compatible**".<br>
+&nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
+No "bells and whistles" so far.<br>
+
+<br>
+
+## Card Mark II vs Card 
+
+Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk II&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2024|2026
+Manufacturer|Seeed Studio|LilyGO
+SoC|Nordic nRF52840|Nordic nRF52840
+QSPI flash memory|_not specified_ <sup>3</sup>|4 MB
+sub-1GHz radio|Semtech LR1110|Semtech SX1262
+sub-1GHz antenna|internal, PCB|internal, spring
+Battery|Li-Ion 700 mAh|Li-Ion 800 mAh
+GNSS receiver|Airoha AG3335|HZM AT6558
+Display||0.42" OLED 72x40
+USB|2.0 device|2.0 device
+LED|green|3 pcs. RGB
+Button(s)|1 pc.|3 pcs.
+Buzzer|1 pc.|1 pc.
+Sensors|QMA6100P accelerometer<br>light<br>temperature|TDK InvenSense ICM-20948 IMU
+Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
+Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
+Weight (g)|32|TBD
+Thickness (mm)|6.5|9.5
+
+<sup>3</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
+
+<br>
+
+## Disclaimer
+
+Source code of SoftRF firmware for Card Edition Mark II is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Author of SoftRF firmware:
+- will reject any hardware related claims associated with LilyGO T-Echo Card. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of the LilyGO T-Echo Card device in the firmware at any time.
+
+For the time being ( Jul '26 ) there were **no** critical hardware issues reported for current version of the LilyGO T-Echo Card. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO T-Echo Card or just not happy with the device - be prepared to execute your Purchase Protection plan.
+
+<br>
+
+## Bill of materials
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|--- 
+1|LilyGO<br>T-Echo<br>**Card**|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ECHO-CARD_5.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-echo-card)
+
+<br>
+
+## Quick start
+
+> [!IMPORTANT]  
+> For the time being, users of **Card Edition Mk.II** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.
+
+1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
+2. use [instructions for Card Edition](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Card Mk.II** device.<br> Begin with **Step 9**.
+
+<br>
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
+
+<br>
+<br>
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+
+> [!IMPORTANT]  
+> **ADS-B** and EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use
+> * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
+> * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+### Default settings
+
+Protocol|Aircraft type
+---|---
+FANET|Paraglider
+
+If you are an application developer and you think about to add the **Card Mk.II** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
+
+<br>
+
+## LED
+
+Green LED indicates unit power on status.<br>
+Flashing green LED indicates low battery charge level.
+
+## Buzzer
+
+The buzzer makes a four-tone sound at boot time to indicate completion of initialization sequence.
+
+It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
+
+When air traffic situation needs attention from a pilot - the **Card Mk.II** makes one tone beep.
+
+## Button
+
+When unit is **Off**:<br>
+- press and release the button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press, keep holding for 2 seconds then release the button to turn the unit **Off**.
+
+> [!IMPORTANT]
+> The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Card Mk.II** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+
+Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Optional equipment
+
+### SkyView
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Card Edition Mark II**.<br>
+Recommended connection method is Bluetooth LE.
+
+<br>
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
+
+<br>
+
+### WebTop
+
+**SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
+
+<!--<p><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-9.jpg" height="331">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-10.jpg" height="331"></p>-->
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-11.jpg" width="400">
+
+<br>
+
+## Additional information on T-Echo Card product
+
+1. [LilyGO&#174; product info](https://lilygo.cc/products/t-echo-card)
+2. LilyGO&#174; **T-Echo Card** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo-Card)
+3. [Schematics](https://github.com/Xinyuan-LilyGO/T-Echo-Card/blob/main/project/T-Echo-Lite-Card_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
