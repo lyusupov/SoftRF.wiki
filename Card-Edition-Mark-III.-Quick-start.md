@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> For the time being, users of **Card Edition Mark II** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
+> For the time being, users of **Card Edition Mark III** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
 > <br>
 
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#installation)
@@ -69,7 +69,7 @@
 <br>
 <br>
 
-8. Follow [regular instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install SoftRF firmware binary into your **Card Edition MK.II** ;
+8. Follow [regular instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install SoftRF firmware binary into your **Card Edition Mk.III** ;
 
 <!--<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card-5.jpg" width="800">-->
 <img width="800" src="https://github.com/user-attachments/assets/d262998d-14e0-44eb-8ba4-967ce2cce218" />
@@ -81,11 +81,11 @@
 
 <br>
 
-10. Move your **Card Mk.II** into an area of good GPS/GLONASS reception and wait few minutes until it will pick satellites up. The device will start to transmit as soon as it gets a GNSS fix. A pick of very first GNSS fix is accompanied by playing a short melody ;
+10. Move your **Card Mk.III** into an area of good GPS/GLONASS reception and wait few minutes until it will pick satellites up. The device will start to transmit as soon as it gets a GNSS fix. A pick of very first GNSS fix is accompanied by playing a short melody ;
 
 <br>
 
-11. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card Mk.II**:
+11. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card Mk.III**:
 
 <img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
 
@@ -157,7 +157,7 @@
 <br>
 
 > [!IMPORTANT]  
-> Default radio [protocol setting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#default-settings) for the **Card Edition Mark II** is **FANET**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
+> Default radio [protocol setting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#default-settings) for the **Card Edition Mark III** is **FANET**.<br>However, most of other SoftRF devices use **OGNTP** protocol as the default one.<br>Devices can "see" each other when they operate on the same radio protocol only !
 
 <br>
 
