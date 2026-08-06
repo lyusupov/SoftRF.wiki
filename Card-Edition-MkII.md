@@ -62,16 +62,18 @@ QSPI flash memory|_not specified_ <sup>3</sup>|4 MB
 sub-1GHz radio|Semtech LR1110|Semtech SX1262
 sub-1GHz antenna|internal, PCB|internal, spring
 Battery|Li-Ion 700 mAh|Li-Ion 800 mAh
+Solar Panel||0.25W, 5V&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 GNSS receiver|Airoha AG3335|HZM AT6558
-Display||0.42" OLED 72x40
+Display||0.42" OLED 72x40&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|2.0 device|2.0 device
 LED|green|3 pcs. RGB
 Button(s)|1 pc.|3 pcs.
 Buzzer|1 pc.|1 pc.
+Audio||MAX98357 I2S DAC/AMP<br>1W speaker<br>MP34DT05  MEMS mic
 Sensors|QMA6100P accelerometer<br>light<br>temperature|TDK InvenSense ICM-20948 IMU
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
-Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|TBD
-Weight (g)|32|TBD
+Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|pending
+Weight (g)|32|53
 Thickness (mm)|6.5|9.5
 
 <sup>3</sup> - QSPI flash memory is not reported in the Seeed T1000-E specs. However, some of the hardware revisions [may (or may not) have this feature](https://github.com/Seeed-Studio/Adafruit_nRF52_Arduino/blob/1.1.10/variants/Seeed_Tracker_T1000_E_LoRaWAN/variant.h#L69-L80) available ;<br>
