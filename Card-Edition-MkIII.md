@@ -2,31 +2,31 @@
 
 <br>
 
-* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
-* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#ads-b-out-remark)
-* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#certificates)
-* [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
-* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#disclaimer)
-* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials)
-* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#quick-start)
-* [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
-* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
-* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
-* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
-* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
-* [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#device-id)
-* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
-    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#skyview)
-    * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#webtop)
-* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#additional-information-on-meshtracker-x1)
+* [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#compatibility-1)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#ads-b-out-remark)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#certificates)
+* [Card Mark III vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#card-mark-iii-vs-card)
+* [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#disclaimer)
+* [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bill-of-materials)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#settings)
+* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#led)
+* [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#buzzer)
+* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#button)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
+* [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
+    * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
+    * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#additional-information-on-meshtracker-x1)
 
 <br>
 
-**Card Edition Mark II** is a direct successor of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
+**Card Edition Mark III** is a direct successor of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg).
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Card Edition Mark II** is based on third-party's hardware - [**Seeed SenseCAP MeshTracker X1**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
+**Card Edition Mark III** is based on third-party's hardware - [**Seeed SenseCAP MeshTracker X1**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
 
 <img width="800" src="https://github.com/user-attachments/assets/be6f471a-1dc9-428b-84e3-a81b67e528ff" />
 
@@ -89,17 +89,17 @@ It means that this device is approved by corresponding agencies for:
 
 <br>
 
-## Card Mark II vs Card 
+## Card Mark III vs Card 
 
 
-This is a <sub>_( reposted )_</sub> picture of **Card Mk.II**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) _( left )_ and [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( right )_ Editions, side by side.
+This is a <sub>_( reposted )_</sub> picture of **Card Mk.III**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) _( left )_ and [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( right )_ Editions, side by side.
 
 <img width="700" src="https://github.com/user-attachments/assets/2b8fd929-ed6c-445a-a305-84161d7ba1c5" />
 
 <br>
 <br>
 
-Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk II&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk III&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
 First appearance|2024|2026
 Manufacturer|Seeed Studio|Seeed Studio
@@ -117,7 +117,7 @@ Buzzer|1 pc.|1 pc.
 Haptic||1 pc.
 Sensors|QMA6100P accelerometer<br>light<br>temperature|**air pressure SPA06-003**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ STM LSM6D IMU<br>_optional_ Bosch BMM350 magnetometer
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
-Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|[FCC&nbsp;CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#certificates)
+Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|[FCC&nbsp;CE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#certificates)
 Weight (g)|32|45
 Thickness (mm)|6.5|8
 
@@ -127,7 +127,7 @@ Thickness (mm)|6.5|8
 
 ### Summary
 
-New **Card Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+New **Card Edition Mark III** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * can **receive ADS-B** traffic @ 1090 MHz
 * able to **receive L5** band from GNSS constellations
 * has **1.5 times** more of **battery capacity** than Classic Card does
@@ -139,7 +139,7 @@ New **Card Edition Mark II** ![](https://github.com/lyusupov/SoftRF/raw/master/d
 
 ## Disclaimer
 
-Source code of SoftRF firmware for Card Edition Mark II is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Source code of SoftRF firmware for Card Edition Mark III is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 Author of SoftRF firmware:
 - will reject any hardware related claims associated with Seeed SenseCAP MeshTracker X1. Ask for support from seller or manufacturer ;
@@ -160,7 +160,7 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-Mark-II.-Quick-start) to start operating with your delivered **Card Mk.II** device.<br>
+Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-Mark-III.-Quick-start) to start operating with your delivered **Card Mk.III** device.<br>
 
 <br>
 
@@ -191,7 +191,7 @@ Protocol|Aircraft type
 ---|---
 FANET|Paraglider
 
-If you are an application developer and you think about to add the **Card Mk.II** configuration menu into your software, please, use:
+If you are an application developer and you think about to add the **Card Mk.III** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) 
 
 <br>
@@ -207,7 +207,7 @@ The buzzer makes a four-tone sound at boot time to indicate completion of initia
 
 It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
 
-When air traffic situation needs attention from a pilot - the **Card Mk.II** makes one tone beep.
+When air traffic situation needs attention from a pilot - the **Card Mk.III** makes one tone beep.
 
 ## Button
 
@@ -247,7 +247,7 @@ These Bluetooth LE services are available:
 <br>
 <br>
 
-This is a list of mobile applications that are known good to operate with the **Card Mk.II** over Bluetooth LE:
+This is a list of mobile applications that are known good to operate with the **Card Mk.III** over Bluetooth LE:
 * [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
@@ -278,7 +278,7 @@ FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86d
 
 ### SkyView
 
-[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Card Edition Mark II**.<br>
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Card Edition Mark III**.<br>
 Recommended connection method is Bluetooth LE.
 
 <br>
