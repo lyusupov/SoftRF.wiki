@@ -25,9 +25,20 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 **Card Edition Mark II** is based on third-party's hardware - [**LilyGO T-Echo Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).
 
-<img width="800" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-CHO.png" />
+<img width="600" src="https://img.tindie.com/images/resize/gtNq9v50P-ayaFmLIY9Mo2yzAig=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2009.jpg" />
 
-<br>
+The **T-Echo Card** is an example of cutting edge technology. It contains
+* Nordic nRF52840 Low Power MCU
+* Semtech SX1262 Long Range Low Power RF Transceiver **with TCXO** clock source
+* Quectel L76K GNSS Receiver
+* 0.42" I<sup>2</sup>C OLED display
+* Zetta ZD25WQ32B 4 Mbytes QSPI flash memory storage
+* TDK InvenSense ICM-20948 Inertial Measurement Unit
+
+<!--<img width="800" src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-CHO.png" />-->
+
+<img width="800" src="https://img.tindie.com/images/resize/nCJuNCCbZoshI8Y9HQ_Gj03CUzA=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-T-Echo%20Card.jpg" />
+
 <br>
 
 ## Compatibility <sup>1</sup>
