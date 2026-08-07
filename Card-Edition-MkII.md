@@ -155,6 +155,8 @@ When air traffic situation needs attention from a pilot - the **Card Mk.II** mak
 
 ## Buttons
 
+### User button function
+
 When unit is **Off**:<br>
 - press and release the button to turn the unit **On**.
 
@@ -164,6 +166,11 @@ When unit is **On**:<br>
 
 > [!IMPORTANT]
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
+
+### Reset button function
+
+- press and release Reset button one time to restart the SoftRF unit, or
+- press and release Reset button 2 times to proceed into [firmware download mode](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840).
 
 <br>
 
