@@ -1,6 +1,5 @@
-<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-ECHO-CARD_8.jpg" />
-
-<br>
+<!--<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-ECHO-CARD_8.jpg" />-->
+<img width="600" src="https://img.tindie.com/images/resize/mVa0Li0uYeTfmlXGjrvmbJC0iNQ=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2005.jpg" />
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
 * [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
@@ -10,7 +9,8 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
-* [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#skyview)
@@ -69,7 +69,7 @@ USB|2.0 device|2.0 device
 LED|green|3 pcs. RGB
 Button(s)|1 pc.|3 pcs.
 Buzzer|1 pc.|1 pc.
-Audio||MAX98357 I2S DAC/AMP<br>1W speaker<br>MP34DT05  MEMS mic
+Audio||MAX98357 I2S DAC/AMP<br>1W speaker<br>MP34DT05  MEMS microphone
 Sensors|QMA6100P accelerometer<br>light<br>temperature|TDK InvenSense ICM-20948 IMU
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
 Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|pending
@@ -97,7 +97,7 @@ If you have issues with bringing up your new LilyGO T-Echo Card or just not happ
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO<br>T-Echo<br>**Card**|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ECHO-CARD_5.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-echo-card)
+1|LilyGO<br>T-Echo<br>**Card**|1|![](https://img.tindie.com/images/resize/wibmy1YaN9WIDhVkvvMNlSV96II=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2014.jpg)<!--(https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ECHO-CARD_5.jpg)-->|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-echo-card)
 
 <br>
 
@@ -153,16 +153,26 @@ It plays a short melody at very first GNSS fix. A positive GNSS fix is required 
 
 When air traffic situation needs attention from a pilot - the **Card Mk.II** makes one tone beep.
 
-## Button
+## Buttons
 
 When unit is **Off**:<br>
 - press and release the button to turn the unit **On**.
 
 When unit is **On**:<br>
+- press and release button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages) available, or
 - press, keep holding for 2 seconds then release the button to turn the unit **Off**.
 
 > [!IMPORTANT]
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
+
+<br>
+
+## Screen pages
+
+<img src="https://user-images.githubusercontent.com/5849637/121484632-135e5400-c9d8-11eb-80e7-fb70bc3a43e6.jpg" width="600">
+
+<br>
+<br>
 
 ## Bluetooth LE
 
