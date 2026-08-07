@@ -9,7 +9,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
 * [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
-* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#button)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
