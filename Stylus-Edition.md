@@ -158,9 +158,11 @@ If you are an application developer and you think about to add the **Stylus** co
 
 ## Buttons
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" height="635" width="600">
-
 ### Touch button function
+
+Watch this LilyGO&#174; **T-Impulse Plus** [Video on YouTube](https://www.youtube.com/watch?v=1MDTfxwB4cw) to see location of the touch sensor.
+
+<br>
 
 When unit is **Off**:<br>
 - touch and release Touch button to turn the unit **On**.
@@ -168,6 +170,8 @@ When unit is **Off**:<br>
 When unit is **On**:<br>
 - touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages) available, or
 - touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" height="635" width="600">
 
 ### Reset button function
 
@@ -255,7 +259,8 @@ Recommended connection method is Bluetooth LE.
 ## Additional information on T-Impulse Plus product
 
 1. [LilyGO&#174; product info](https://lilygo.cc/products/t-lmpulse-plus)
-2. LilyGO&#174; **T-Impulse Plus** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus)
-3. [Schematics](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus/blob/main/project/T-Impulse-Plus_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2. LilyGO&#174; **T-Impulse Plus** [Video on YouTube](https://www.youtube.com/watch?v=1MDTfxwB4cw)
+3. LilyGO&#174; **T-Impulse Plus** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus)
+4. [Schematics](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus/blob/main/project/T-Impulse-Plus_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 
