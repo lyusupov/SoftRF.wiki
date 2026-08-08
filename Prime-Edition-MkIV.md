@@ -1,4 +1,4 @@
-
+![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_8.jpg?width=600)
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-out-remark)
@@ -19,7 +19,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 **Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
 
-![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)
+<!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)-->
+![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)
 
 **LilyGO&#174; T-Beam 1W LR2021** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
@@ -29,6 +30,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 * FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) ( needs for Semtech to fix issue  https://github.com/Lora-net/usp/issues/4 )
 
 <img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
+
+![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_5.jpg?width=600)
 
 ## Compatibility <sup>1</sup>
 
@@ -110,7 +113,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Beam 1W LR2021 or ju
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam 1W **LR2021**&nbsp;<sup>3</sup>|1|![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
+1|LilyGO&#174;<br>T-Beam 1W **LR2021**&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM-1W_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
