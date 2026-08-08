@@ -7,8 +7,11 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
+* [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
 
 <br>
@@ -128,6 +131,16 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+## Quick start
+
+TBD
+
+## Settings
+
+Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<br>
+
 ## Buttons
 
 ### BOOT button function
@@ -161,6 +174,20 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
 :---:|:---:|:---:
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
+
+<br>
+
+## Optional equipment
+
+[**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) is a DIY companion device for **SoftRF Prime Mark IV**.
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-29-holder.jpg" height="296" width="243"></p>
+
+<br>
+
+[**SkyView Pico**](https://github.com/lyusupov/SoftRF/wiki/SkyView-Pico)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+<p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
 <br>
 
