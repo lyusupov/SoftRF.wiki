@@ -77,6 +77,7 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 T-Beam|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|[Supreme](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|1W ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---|---
 First appearance|2018|2023|2025/26
+Manufacturer|LilyGO|LilyGO|LilyGO
 SoC|ESP32|ESP32-**S3**|ESP32-**S3**
 LF clock source||**`32K XTAL`**|
 Flash memory|4 MB|8 MB|**`16 MB`**
