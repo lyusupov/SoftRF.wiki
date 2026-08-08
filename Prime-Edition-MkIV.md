@@ -133,7 +133,12 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
-TBD
+> [!IMPORTANT]  
+> For the time being, users of **Prime Edition Mk.IV** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
+
+Use [instructions for **Prime Edition Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Quick-start) to start operating with your delivered **Prime Mk.IV** device.<br> 
+
+<br>
 
 ## Settings
 
