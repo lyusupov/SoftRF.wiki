@@ -122,6 +122,12 @@ Number|Part|Qty|Picture|Source
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
+> [!IMPORTANT]  
+> Make sure that you are ordering **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) variant of LilyGO&#174; T-Beam 1W device.<br>
+> Earlier made **SX1262** or **LR1121** variants use previous Semtech radios which are not able to receive ADS-B @ 1090 MHz.
+
+<br>
+
 ### Recommended
 
 Number|Part|Qty|Picture|Source
