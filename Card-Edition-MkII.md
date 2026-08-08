@@ -269,5 +269,6 @@ Recommended connection method is Bluetooth LE.
 ## Additional information on T-Echo Card product
 
 1. [LilyGO&#174; product info](https://lilygo.cc/products/t-echo-card)
-2. LilyGO&#174; **T-Echo Card** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo-Card)
-3. [Schematics](https://github.com/Xinyuan-LilyGO/T-Echo-Card/blob/main/project/T-Echo-Lite-Card_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2. LilyGO&#174; **T-Echo Card** [Video on YouTube](https://www.youtube.com/watch?v=ttLyKe1P4TI)
+3. LilyGO&#174; **T-Echo Card** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Echo-Card)
+4. [Schematics](https://github.com/Xinyuan-LilyGO/T-Echo-Card/blob/main/project/T-Echo-Lite-Card_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
