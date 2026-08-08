@@ -157,6 +157,21 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 ## Buttons
 
+<img width="516" height="357" alt="image" src="https://github.com/user-attachments/assets/9a5a678f-7a82-4865-a998-d0f747d9be3c" />
+
+### USER button function
+
+When unit is in **Sleep**:<br>
+- press, wait then release USER button to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and release USER button to scroll onto next OLED information page, or
+- press and keep holding USER button _(until the OFF message will appear on the OLED)_ to put the unit into **Sleep**, then release the button.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
+
+<br>
+
 ### BOOT button function
 
 Button(s)|Function
