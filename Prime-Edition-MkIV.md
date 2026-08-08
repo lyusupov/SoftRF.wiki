@@ -70,6 +70,8 @@ However, as a certified and instrument rated pilot with 20+ years of experience,
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
 
+<br>
+
 ## Prime Mark IV vs Mark III and II
 
 <br>
