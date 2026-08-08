@@ -31,7 +31,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 <img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
 
-![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_5.jpg?width=600)
+<!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_5.jpg?width=600)-->
+![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM-1W_2.jpg?width=600)
 
 ## Compatibility <sup>1</sup>
 
@@ -122,7 +123,8 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1000002017540.html)
+2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|TBD
+3|NP-F550 battery|1|![](https://ae-pic-a1.aliexpress-media.com/kf/S7ac643fe1a12467bb727971b6aec2eb8F.jpg_640x640.jpg)|[AliExpress](https://www.aliexpress.com/item/1005007778449134.html)
 
 <br>
 
