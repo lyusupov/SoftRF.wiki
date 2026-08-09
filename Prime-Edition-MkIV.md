@@ -7,10 +7,13 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
+    * [Optional](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#settings)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
+* [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
+* [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#serial-port)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
 
@@ -140,6 +143,14 @@ Number|Part|Qty|Picture|Source
 
 <br>
 
+### Optional
+
+Number|Part|Qty|Picture|Source
+---|---|---|---|---
+4|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+
+<br>
+
 ## Quick start
 
 > [!IMPORTANT]  
@@ -203,6 +214,50 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-5.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-6.jpg)|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-2.jpg)
 :---:|:---:|:---:
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)||
+
+<br>
+
+## Sensor
+
+One can solder an external [I<sup>2</sup>C air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional) as follows:
+
+### Sensor wiring
+
+LilyGO&#174; T-Beam 1W LR2021|BMP280
+---|--- 
+3V3|<p align="center">VCC</p>
+GND|<p align="center">GND</p>
+SCL|<p align="center">SCL</p> 
+SDA|<p align="center">SDA</p> 
+
+The sensor is to be detected at boot time:
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/ham-15.jpg)
+
+<br>
+
+One more OLED screen page is available when the sensor is active:
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-7.jpg)
+
+> [!WARNING]  
+> Reported pressure altitude value may deviate from true value at any time.
+
+<br>
+
+## Serial port
+
+There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W LR2021 MCU.
+
+Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
+---|---|--
+**Tx**D|<p align="center">TXD</p>|<p align="center">**Rx**D</p>
+**Rx**D|<p align="center">RXD</p>|<p align="center">**Tx**D</p>
+Power|<p align="center">3V3</p>|<p align="center">VCC</p>
+Ground|<p align="center">GND</p>|<p align="center">GND</p>
+
+**Signal levels**: 3.3 Volt<br>
+**Transfer settings**: 38400 bps, 8N1<br>
 
 <br>
 
