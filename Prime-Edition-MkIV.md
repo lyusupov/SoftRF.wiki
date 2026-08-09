@@ -10,6 +10,7 @@
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#settings)
+* [Antennas](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#antennas)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
 * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
@@ -163,6 +164,26 @@ Use [instructions for **Prime Edition Mk.III**](https://github.com/lyusupov/Soft
 ## Settings
 
 Description of Web UI settings is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).
+
+<br>
+
+## Antennas
+
+<img width="800" src="https://github.com/user-attachments/assets/bc10b770-94a1-4500-9ffe-63e4af6f07b4" />
+
+<br>
+<br>
+
+868 MHz antenna that comes with the LilyGO&#174; T-Beam 1W LR2021 is quite useful for it's original purpose.
+
+<img width="400" src="https://github.com/user-attachments/assets/9f649977-da9c-4bb0-9195-860d8c1efc3f" />
+
+<br>
+<br>
+
+However, an ADS-B antenna _( purchased separately )_ performs much better for the 1090 MHz band.
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Retro2-11.jpg" width="400"></p>
 
 <br>
 
