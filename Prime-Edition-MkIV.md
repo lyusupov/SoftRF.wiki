@@ -170,7 +170,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 <img width="516" height="357" alt="image" src="https://github.com/user-attachments/assets/9a5a678f-7a82-4865-a998-d0f747d9be3c" />
 
-### USER button function
+<!--### USER button function
 
 When unit is in **Sleep**:<br>
 - press, wait then release USER button to turn the unit **On**.
@@ -181,13 +181,14 @@ When unit is **On**:<br>
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg)
 
-<br>
+<br>-->
 
 ### BOOT button function
 
 Button(s)|Function
 ---|---
-BOOT|cycle between aircraft info pages in [OLED Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text) screen
+press and release BOOT|cycle between aircraft info pages in [OLED Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV.-Screen-pages#text) screen
+press BOOT, keep holding then release|put the unit into **Sleep**<br><br><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg" width="200">
 BOOT with RESET|enter into Espressif Service Mode
 BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
 
