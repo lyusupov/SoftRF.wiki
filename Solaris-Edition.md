@@ -201,6 +201,7 @@ This is a list of mobile applications that are known good to operate with the **
 * [FlySkyHy](https://flyskyhy.com/)
 * [XCTrack](https://xctrack.org/)
 * [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+* [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
 
