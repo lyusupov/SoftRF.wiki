@@ -14,6 +14,7 @@
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#buzzer)
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
+* [Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#air-pressure-sensor)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
@@ -261,6 +262,18 @@ This is a list of mobile applications that are known good to operate with the **
 * [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Air pressure sensor
+
+SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [International Standard Atmosphere (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
+
+The values from Goermicro SPA06 air pressure sensor are in use for:
+1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>4</sup>
+2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Card MkIII**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc...
+
+<sup>4</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
 <br>
 
