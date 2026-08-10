@@ -117,6 +117,9 @@ Number|Part|Qty|Picture|Source
 > [!IMPORTANT]  
 > For the time being, users of **Card Edition Mk.II** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.
 
+> [!TIP]  
+> One can try a **Beta** version of the Card Mk.II firmware binary [**from this location**](https://github.com/user-attachments/files/30888705/SoftRF_TEcho_Card_12.zip).
+
 1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
 2. use [instructions for Card Edition](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Card Mk.II** device.<br> Begin with **Step 9**.
 
@@ -153,8 +156,8 @@ If you are an application developer and you think about to add the **Card Mk.II*
 
 ## LED
 
-Green LED indicates unit power on status.<br>
-Flashing green LED indicates low battery charge level.
+<!--Green LED indicates unit power on status.<br>
+Flashing green LED indicates low battery charge level.-->TBD
 
 ## Buzzer
 
