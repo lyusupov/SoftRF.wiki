@@ -367,7 +367,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|TBD <!--[AliExpress](https://www.aliexpress.com/item/1000002017540.html)-->
+2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1005010562378335.html)
 3|Test Stand PCB Clip 2.54mm Spacing|1|![](https://ae04.alicdn.com/kf/S63719ca0867849e3a39b7fb300ea9d91U.jpg)|[AliExpress](https://s.click.aliexpress.com/e/_opokCJY)
 4-A|DAPLink adapter|1|![](https://github.com/user-attachments/assets/b07e0d57-67ea-446f-a84f-52ca71c1fdea)|[AliExpress](https://www.aliexpress.com/item/1005009290921047.html) <!--(https://www.aliexpress.com/item/1005005885348084.html)-->
 4-B|ST-LINK V2 adapter|1|![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/t-watch-lora-2.jpg)|[AliExpress](https://www.aliexpress.com/item/1005008965346915.html) <!--(https://s.click.aliexpress.com/e/_9GLP8Y)-->
