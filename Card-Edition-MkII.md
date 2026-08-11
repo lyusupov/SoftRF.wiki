@@ -7,7 +7,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
-* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#led)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
@@ -154,9 +154,9 @@ If you are an application developer and you think about to add the **Card Mk.II*
 
 <br>
 
-## LED
+## LEDs
 
-Green LED indicates unit power on status.<br>
+Green LED **A** indicates unit power on status.<br>
 <!--Flashing green LED indicates low battery charge level.-->
 
 <br>
