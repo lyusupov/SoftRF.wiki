@@ -108,7 +108,7 @@ If you have issues with bringing up your new LilyGO T-Echo Card or just not happ
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO<br>T-Echo<br>**Card**|1|![](https://img.tindie.com/images/resize/wibmy1YaN9WIDhVkvvMNlSV96II=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2014.jpg)<!--(https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ECHO-CARD_5.jpg)-->|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-echo-card)
+1|LilyGO<br>T-Echo<br>**Card**|1|![](https://img.tindie.com/images/resize/wibmy1YaN9WIDhVkvvMNlSV96II=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2014.jpg)<!--(https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-ECHO-CARD_5.jpg)-->|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-echo-card)<br>[AliExpress](https://www.aliexpress.com/item/1005012889890391.html)
 
 <br>
 
