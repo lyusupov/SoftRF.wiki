@@ -271,7 +271,7 @@ SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_
 
 The values from Goermicro SPA06 air pressure sensor are in use for:
 1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>4</sup>
-2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Card MkIII**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc...
+2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Card Mark III**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc...
 
 <sup>4</sup> - some of the radio protocols do not support climb/descent rate reporting.<br>
 
