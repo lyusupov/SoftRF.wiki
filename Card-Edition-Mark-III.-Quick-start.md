@@ -91,7 +91,8 @@
 
 11. Use [**SoftRF Tool**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) to connect with the **Card Mk.III**:
 
-<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
+<!--<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />-->
+<img width="538" height="661" src="https://github.com/user-attachments/assets/9304bdec-0022-41ab-b758-71facd057ba8" />
 
 <br>
 <br>
