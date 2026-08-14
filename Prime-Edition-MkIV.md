@@ -15,6 +15,7 @@
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
 * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#serial-port)
+* [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
 
@@ -280,6 +281,16 @@ Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 **Signal levels**: 3.3 Volt<br>
 **Transfer settings**: 38400 bps, 8N1<br>
+
+<br>
+
+## Enclosure
+
+3MF / STL files of a 3D printable enclosure are available [at this location](https://www.printables.com/model/1509835-t-beam-1w-enclosure).
+
+<br>
+
+<img src="https://media.printables.com/media/prints/1aeaf394-367c-4d17-907f-3f9fc2e6102f/images/11376716_b501a616-3955-4c27-be67-75b740a2c2b3_52d94af8-9c7a-44f8-82dc-b18bee05e050/thumbs/inside/1600x1200/jpg/tbeam_3d_components.webp" width="800">
 
 <br>
 
