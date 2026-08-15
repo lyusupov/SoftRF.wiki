@@ -1,7 +1,8 @@
-!<!--[](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)-->
-<img width="540" src="https://github.com/user-attachments/assets/507117cb-0dff-4f2d-99fa-6a10f7c6d225" />
+<!--[](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)-->
+<!--<img width="540" src="https://github.com/user-attachments/assets/507117cb-0dff-4f2d-99fa-6a10f7c6d225" />-->
+<img width="600" src="https://i.imgur.com/qnjRIPD.jpeg" />
 
-
+<br>
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#compatibility-1)
@@ -157,7 +158,7 @@ If you have issues with bringing up your new MeshTracker X1 or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://pbs.twimg.com/media/HN0oNXUbIAA6cR_.jpg)<!--(https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/3/-/3-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg)-->|[Seeed&nbsp;Store](https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html)
+1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://i.imgur.com/uEdT5Vy.jpeg)<!--(https://pbs.twimg.com/media/HN0oNXUbIAA6cR_.jpg)(https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/3/-/3-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg)-->|[Seeed&nbsp;Store](https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html)
 
 <br>
 
