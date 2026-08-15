@@ -1,4 +1,6 @@
-![](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)
+!<!--[](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)-->
+<img width="540" src="https://github.com/user-attachments/assets/507117cb-0dff-4f2d-99fa-6a10f7c6d225" />
+
 
 <br>
 
