@@ -2,8 +2,10 @@
 > For the time being, users of **Card Edition Mark III** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
 > <br>
 
+<!--
 > [!TIP]  
 > One can try a **Beta** version of the Card Mk.III firmware binary [**from this location**](https://github.com/user-attachments/files/30921174/SoftRF_TEcho_Card_14.zip).
+-->
 
 
 * [Installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start#installation)
