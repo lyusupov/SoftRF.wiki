@@ -115,10 +115,15 @@ Number|Part|Qty|Picture|Source
 ## Quick start
 
 > [!IMPORTANT]  
+> **Card Edition Mk.II** is currently supported by recent [**Maintenance Update 1.9.2**](https://github.com/lyusupov/SoftRF/releases/tag/1.9.2) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+
+<!--
+> [!IMPORTANT]  
 > For the time being, users of **Card Edition Mk.II** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.
 
 > [!TIP]  
 > One can try a **Beta** version of the Card Mk.II firmware binary [**from this location**](https://github.com/user-attachments/files/30921174/SoftRF_TEcho_Card_14.zip).
+-->
 
 1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
 2. use [instructions for Card Edition](https://github.com/lyusupov/SoftRF/wiki/Card-Edition.-Quick-start) to start operating with your delivered **Card Mk.II** device.<br> Begin with **Step 9**.
