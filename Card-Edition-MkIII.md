@@ -164,6 +164,9 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
+> [!IMPORTANT]  
+> **Card Edition Mk.III** is currently supported by recent [**Maintenance Update 1.9.2**](https://github.com/lyusupov/SoftRF/releases/tag/1.9.2) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+
 Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-Mark-III.-Quick-start) to start operating with your delivered **Card Mk.III** device.<br>
 
 <br>
