@@ -1,6 +1,8 @@
+<!--
 > [!IMPORTANT]  
 > For the time being, users of **Card Edition Mark III** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by themselves.<br>
 > <br>
+-->
 
 <!--
 > [!TIP]  
