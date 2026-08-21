@@ -215,18 +215,35 @@ The buzzer makes a four-tone sound at boot time to indicate completion of initia
 
 It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
 
+
+https://github.com/user-attachments/assets/22d6f9df-4e96-4315-ac8d-6abe5bf33ddd
+
+<br>
+
 When air traffic situation needs attention from a pilot - the **Card Mk.III** makes one tone beep.
+
+<br>
 
 ## Button
 
 When unit is **Off**:<br>
 - press and release the button to turn the unit **On**.
 
+
+https://github.com/user-attachments/assets/0188259e-f6ed-4651-874c-1f60564cd9bb
+
+<br>
+
 When unit is **On**:<br>
 - press, keep holding for 2 seconds then release the button to turn the unit **Off**.
 
 > [!IMPORTANT]
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
+
+
+https://github.com/user-attachments/assets/296fcb37-a642-41fb-9a61-df698b05974d
+
+<br>
 
 ## Bluetooth LE
 
