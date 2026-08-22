@@ -12,6 +12,8 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#battery-life)
+* [Solar panel](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#solar-panel)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#webtop)
@@ -243,6 +245,27 @@ This is a list of mobile applications that are known good to operate with the **
 * [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">47 mA</p>
+Sleep|<p align="center">TBD</p> 
+
+Operating time from a full charge depends on your actual battery capacity.
+
+<br>
+
+## Solar panel
+
+Best current supply from the solar panel rated to **0.25W @ 5V** will likely not exceed **50 mA**.<br>
+This means that the panel can be considered as a supplemental power source to extend the SoftRF device operating time from
+a fully charged battery.
 
 <br>
 
