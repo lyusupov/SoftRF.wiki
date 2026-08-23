@@ -60,7 +60,7 @@ Function|Pin
 <br>
 
 **Signal levels**: 3.3 Volt<br>
-**Transfer settings**: 38400 bps, 8N1<br>
+**Connection settings**: 38400 bps, 8N1<br>
 
 <br>
 
