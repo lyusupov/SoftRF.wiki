@@ -246,7 +246,7 @@ Function|Pin
 **Rx**D|GPIO 44
 
 **Signal levels**: 3.3 Volt<br>
-**Transfer settings**: 38400 bps, 8N1<br>
+**Connection settings**: 38400 bps, 8N1<br>
 
 You can use the WebUI [Settings page](https://github.com/lyusupov/SoftRF/wiki/Settings#nmea-output) to redirect NMEA/GDL90/D1090 output onto the Serial port/pins.
 
