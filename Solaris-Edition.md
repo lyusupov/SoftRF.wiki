@@ -284,7 +284,7 @@ Power|<p align="center">3V3</p>|<p align="center">VCC</p>
 Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 **Signal levels**: 3.3 Volt<br>
-**Transfer settings**: 38400 bps, 8N1<br>
+**Connection settings**: 38400 bps, 8N1<br>
 
 <br>
 
