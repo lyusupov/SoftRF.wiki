@@ -135,7 +135,7 @@ IO 19|<p align="center">1PPS</p>
 3V3|<p align="center">V_BCKP</p>
 
 **Signal levels**: 3.3 Volt<br>
-**Transfer settings**: 9600 bps, 8N1<br>
+**Connection settings**: 9600 bps, 8N1<br>
 
 ### Sensor wiring (optional)
 
