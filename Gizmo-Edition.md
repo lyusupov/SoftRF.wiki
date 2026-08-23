@@ -300,7 +300,7 @@ IO 40|<p align="center">TXD</p>
 IO 39|<p align="center">PPS</p>
 
 **Signal levels**: 3.3 Volt<br>
-**Transfer settings**: 9600 bps, 8N1<br>
+**Connection settings**: 9600 bps, 8N1<br>
 
 ### Sensor
 
