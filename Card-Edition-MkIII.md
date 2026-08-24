@@ -297,9 +297,9 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 <img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/7/-/7-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg" width="500">
 
 
-SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [International Standard Atmosphere (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
+SoftRF operates with [**Pressure Altitude**](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [**International Standard Atmosphere** (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
 
-The values from **Goermicro SPA06 air pressure sensor** are in use for:
+The values from **Goermicro SPA06 air pressure sensor** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) are in use for:
 1) reporting of your aircraft climb or descent rate over radio. So other traffic will be able to anticipate convergence with you and make an avoidance maneuver well in advance ; <sup>4</sup>
 2) reporting of your aircraft Pressure Altitude and climb/descent rate over NMEA or GDL90 data protocols to an application software connected to your **Card Mark III**, such as: **XCSoar**, **LK8000**, **ForeFlight**, **Avare**, **SkyDemon**, etc...
 
