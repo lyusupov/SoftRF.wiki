@@ -294,6 +294,9 @@ Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/
 
 ## Air pressure sensor
 
+<img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/7/-/7-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg" width="500">
+
+
 SoftRF operates with [Pressure Altitude](https://en.wikipedia.org/wiki/Pressure_altitude) that belongs to the [International Standard Atmosphere (ISA)](https://en.wikipedia.org/wiki/International_Standard_Atmosphere) definition.
 
 The values from Goermicro SPA06 air pressure sensor are in use for:
