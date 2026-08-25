@@ -333,7 +333,7 @@ Sleep&nbsp;<sup>5</sup>|<p align="center">0.6 mA</p>
 
 <br>
 
-These screenshot are courtesy of Seeed Studio Lab.
+These screenshots are courtesy of Seeed Studio Lab.
 
 ### Active
 
