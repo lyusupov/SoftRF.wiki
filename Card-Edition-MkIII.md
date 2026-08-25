@@ -19,6 +19,8 @@
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
 * [Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#air-pressure-sensor)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
+* [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#battery-life)
+    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Card-Editio-MkIIIn#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
@@ -315,6 +317,60 @@ Protocol|Id
 ---|---
 OGNTP<br>Legacy<br>P3I<br>ADS-B<br>ADS-L<br>PRoL|![](https://github.com/user-attachments/assets/4e81e60c-1ebc-4737-a7a8-c7030908b6f4)
 FANET|![](https://github.com/user-attachments/assets/b664d0f3-2e45-4f76-a66b-86de369a54c9)
+
+<br>
+
+## Battery life
+
+Current consumption from 3.7 Volt battery:
+
+Mode|Average current
+---|--- 
+Active|<p align="center">40 mA</p>
+Sleep&nbsp;<sup>5</sup>|<p align="center">0.6 mA</p>
+
+<sup>5</sup> - the value may vary depending on the firmware version
+
+<br>
+
+These screenshot are courtesy of Seeed Studio Lab.
+
+### Active
+
+<img width="800" src="https://github.com/user-attachments/assets/6e61634d-114e-4cd3-84e8-2b5b2c1d9525" />
+
+<br>
+
+### Sleep
+
+<img width="800" src="https://github.com/user-attachments/assets/900d1f65-c056-4944-9205-35564c71fb51" />
+
+<br>
+<br>
+
+Operating time from a full charge depends on your actual battery capacity.
+
+When battery charge level is getting low - the green LED will start flashing to indicate that charging is necessary.<br>
+When battery charge level is almost "zero" - the **Card Mark III** will enter into low power (`deep sleep`) mode.
+
+### Charging
+
+* device is **ON**
+
+Use a Bluetooth LE app, such as [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator), to monitor charging progress / battery voltage.
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/6d9913b4-e072-400e-bf8c-b3a2e3b87f8e" width="400">
+
+<br>
+<br>
+
+* device is in **Sleep**
+
+A tool like that can help to realize when charging process is complete.
+
+<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">
 
 <br>
 
