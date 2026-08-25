@@ -432,7 +432,7 @@ Recommended connection method is Bluetooth LE.
 
 Please, use the [**Troubleshooting Info** ](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#troubleshooting) page for a **Card Edition**.
 
-Location of **S**erial **W**ire **D**ebug (SWD) pads on the **MeshTracker X1** PCB is shown in this photo.
+Location of **S**erial **W**ire **D**ebug (SWD) pads on the **MeshTracker X1** PCB is shown in this photo _( courtesy of Seeed Studio Lab )_.
 
 <br>
 
