@@ -25,6 +25,7 @@
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#additional-information-on-meshtracker-x1)
+* [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#troubleshooting)
 
 <br>
 
@@ -425,4 +426,16 @@ Recommended connection method is Bluetooth LE.
 
 1. [Seeed Studio MeshTracker X1 Wiki](https://wiki.seeedstudio.com/meshtracker_x1_intro/)
 
+<br>
 
+## Troubleshooting
+
+Please, use the [**Troubleshooting Info** ](https://github.com/lyusupov/SoftRF/wiki/Card-Edition#troubleshooting) page for a **Card Edition**.
+
+Location of **S**erial **W**ire **D**ebug (SWD) pads on the **MeshTracker X1** PCB is shown on this photo.
+
+<br>
+
+<img width="800" src="https://github.com/user-attachments/assets/635667c2-5df3-4829-b15c-311957e2d258" />
+
+<br>
