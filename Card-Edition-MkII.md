@@ -267,7 +267,7 @@ Operating time from a full charge depends on your actual battery capacity.
 <img width="300" src="https://github.com/user-attachments/assets/646df210-5995-40a0-af10-9a45b7ccfb39" />
 
 Best current supply from the solar panel rated to **0.25W @ 5V** will likely not exceed **50 mA**.<br>
-This means that the panel can be considered as a supplemental power source to extend the SoftRF device operating time from
+This means that the panel can be considered as an auxiliary power source to extend the SoftRF device operating time from
 a fully charged battery.
 
 <br>
