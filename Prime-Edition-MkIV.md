@@ -209,7 +209,7 @@ When unit is **On**:<br>
 
 Button(s)|Function
 ---|---
-press and release BOOT|cycle between aircraft info pages in [OLED Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV.-Screen-pages#text) screen
+press and release BOOT|cycle between [OLED information pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV.-Screen-pages)
 press BOOT, keep holding then release|put the unit into **Sleep**<br><br><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg" width="200">
 BOOT with RESET|enter into Espressif Service Mode
 BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
