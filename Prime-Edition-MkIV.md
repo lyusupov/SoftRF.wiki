@@ -30,7 +30,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 <!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)-->
 ![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)
 
-**LilyGO&#174; T-Beam 1W LR2021** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+**LilyGO&#174; T-Beam 1W LR2021** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
 * 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
 * 2.4 GHz ISM band
