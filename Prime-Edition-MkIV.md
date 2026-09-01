@@ -226,7 +226,7 @@ There are four different screens available:
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
 * [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>4</sup>
 
-<sup>4</sup> - 'Baro' page is not available when the air pressure sensor is missing ;<br>
+<sup>4</sup> - 'Baro' page is not available when _( external )_ air pressure sensor is missing ;<br>
 
 One can use [BOOT button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#boot-button-function) to switch between these screens.
 
