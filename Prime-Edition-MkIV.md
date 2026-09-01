@@ -158,7 +158,14 @@ Number|Part|Qty|Picture|Source
 > [!IMPORTANT]  
 > For the time being, users of **Prime Edition Mk.IV** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 
-Use [instructions for **Prime Edition Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Quick-start) to start operating with your delivered **Prime Mk.IV** device.<br> 
+1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to LilyGO T-Beam 1W** is pre-installed on your board.<br>
+If it is not - take the bootloader from [this location](https://github.com/adafruit/tinyuf2/actions/runs/31623052489/artifacts/9152551790) then use this illustration to install it by yourself. <br>Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#boot-button-function) before flashing.
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-20.jpg)
+
+<br>
+
+2. Use [instructions for **Prime Edition Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Quick-start) to start operating with your delivered **Prime Mk.IV** device.<br> 
 
 <br>
 
