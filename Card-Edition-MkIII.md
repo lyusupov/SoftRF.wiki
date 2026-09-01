@@ -37,7 +37,7 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 <img width="800" src="https://github.com/user-attachments/assets/be6f471a-1dc9-428b-84e3-a81b67e528ff" />
 
-**Seeed&#174; MeshTracker X1** uses he most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+**Seeed&#174; MeshTracker X1** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
 * 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
 * 2.4 GHz ISM band
