@@ -142,6 +142,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 2|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1005010562378335.html)
 3|NP-F550 battery|1|![](https://ae-pic-a1.aliexpress-media.com/kf/S7ac643fe1a12467bb727971b6aec2eb8F.jpg_640x640.jpg)|[AliExpress](https://www.aliexpress.com/item/1005007778449134.html)
+4|NP-F550 charger|1|![](https://ae-pic-a1.aliexpress-media.com/kf/S204a4028f7b842508d0937136562887c3.jpg_640x640.jpg)|[AliExpress](https://aliexpress.ru/item/1005007778449134.html?sku_id=12000042176067977)
 
 <br>
 
@@ -149,7 +150,7 @@ Number|Part|Qty|Picture|Source
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|---
-4|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
+5|Bosch BMP280 pressure sensor|1|![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/bom/bmp-280.jpg)|[AliExpress](http://s.click.aliexpress.com/e/Ole590MC)<br>
 
 <br>
 
