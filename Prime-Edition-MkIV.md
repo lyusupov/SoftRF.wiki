@@ -213,7 +213,7 @@ When unit is **On**:<br>
 
 <br>-->
 
-### BOOT button function
+### BOOT button
 
 Button(s)|Function
 ---|---
@@ -221,6 +221,14 @@ press and release BOOT|cycle between [information pages of the OLED display](htt
 press BOOT, keep holding then release|put the unit into **Sleep**<br><br><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime3-23.jpg" width="200">
 BOOT with RESET|enter into Espressif Service Mode
 BOOT short after RESET|enter into [bootloader](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/ESP32S3/Bootloader) mode
+
+<br>
+
+### USER button
+
+- **Text** view &nbsp;&nbsp; - cycle between aircraft info pages <sup>4</sup> <br>
+
+<sup>4</sup> - applicable when more than one aircraft is received
 
 <br>
 
@@ -232,9 +240,9 @@ There are four different screens available:
 * [Radio](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#radio)
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#status)
 * [Text](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#text)
-* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>4</sup>
+* [Baro](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Screen-pages#baro) <sup>5</sup>
 
-<sup>4</sup> - 'Baro' page is not available when _( external )_ air pressure sensor is missing ;<br>
+<sup>5</sup> - 'Baro' page is not available when _( external )_ air pressure sensor is missing ;<br>
 
 One can use [BOOT button](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#boot-button-function) to switch between these screens.
 
