@@ -259,7 +259,12 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 ## Sensor
 
-One can solder an external [I<sup>2</sup>C air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional) as follows:
+<img width="400" src="https://github.com/user-attachments/assets/d296a35c-5979-4ded-b8b5-1e9506f76d33" />
+
+<br>
+<br>
+
+One can wire an external [I<sup>2</sup>C air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional) as follows:
 
 ### Sensor wiring
 
