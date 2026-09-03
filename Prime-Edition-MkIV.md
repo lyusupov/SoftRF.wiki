@@ -109,7 +109,7 @@ Card||**`micro-SD`** _(SPI only)_|**`micro-SD`** _(SPI only)_
 New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 * **PROS**
-    * can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz
+    * can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz<br><br><img width="400" src="https://github.com/user-attachments/assets/026b5d02-570b-47fc-8091-4658cab66b2d" /><br>
     * able to **transmit more than 1 Watt** of power in the world regions where it is allowed
 
 * **CONS**
