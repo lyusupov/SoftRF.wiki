@@ -264,8 +264,7 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 ## Sensor
 
-<img width="400" src="https://github.com/user-attachments/assets/8f47a261-3869-4f97-b2e4-acd7aa4fbf06" />
-<!--<img width="400" src="https://github.com/user-attachments/assets/d296a35c-5979-4ded-b8b5-1e9506f76d33" />-->
+<img width="400" src="https://github.com/user-attachments/assets/c26faf1a-59a8-4a3d-ab7c-c8d94b0e1083" />
 
 <br>
 <br>
