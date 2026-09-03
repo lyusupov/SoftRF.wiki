@@ -33,7 +33,7 @@ The **Concorde** is a synergy of two leading edge technologies in one portable u
 
 It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price (100+ USD).<br>
+The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price ( 100+ USD ).<br>
 <img src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_1.jpg" width="600">
 
 ## Compatibility <sup>1</sup>
