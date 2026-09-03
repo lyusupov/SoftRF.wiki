@@ -293,7 +293,7 @@ One more OLED screen page is available when the sensor is active:
 
 ## Serial port
 
-There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W LR2021 MCU.
+There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W MCU.
 
 Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
 ---|---|--
