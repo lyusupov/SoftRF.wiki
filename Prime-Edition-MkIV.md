@@ -259,7 +259,8 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 ## Sensor
 
-<img width="400" src="https://github.com/user-attachments/assets/d296a35c-5979-4ded-b8b5-1e9506f76d33" />
+<img width="400" src="https://github.com/user-attachments/assets/8f47a261-3869-4f97-b2e4-acd7aa4fbf06" />
+<!--<img width="400" src="https://github.com/user-attachments/assets/d296a35c-5979-4ded-b8b5-1e9506f76d33" />-->
 
 <br>
 <br>
@@ -270,10 +271,10 @@ One can wire an external [I<sup>2</sup>C air pressure sensor](https://github.com
 
 LilyGO&#174; T-Beam 1W LR2021|BMP280
 ---|--- 
-3V3|<p align="center">VCC</p>
 GND|<p align="center">GND</p>
-SCL|<p align="center">SCL</p> 
+3V3|<p align="center">VCC</p>
 SDA|<p align="center">SDA</p> 
+SCL|<p align="center">SCL</p> 
 
 The sensor is to be detected at boot time:
 
@@ -296,10 +297,10 @@ There is an option to connect an external RS-232C device to UART pins of the Lil
 
 Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
 ---|---|--
+Ground|<p align="center">GND</p>|<p align="center">GND</p>
+Power|<p align="center">3V3</p>|<p align="center">VCC</p>
 **Tx**D|<p align="center">TXD</p>|<p align="center">**Rx**D</p>
 **Rx**D|<p align="center">RXD</p>|<p align="center">**Tx**D</p>
-Power|<p align="center">3V3</p>|<p align="center">VCC</p>
-Ground|<p align="center">GND</p>|<p align="center">GND</p>
 
 **Signal levels**: 3.3 Volt<br>
 **Connection settings**: 38400 bps, 8N1<br>
