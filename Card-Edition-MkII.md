@@ -25,7 +25,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Card Edition Mark II** is based on third-party's hardware - [**LilyGO T-Echo Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (50+ USD).
+**Card Edition Mark II** is based on third-party's hardware - [**LilyGO T-Echo Card**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price ( 50+ USD ).
 
 <img width="600" src="https://img.tindie.com/images/resize/gtNq9v50P-ayaFmLIY9Mo2yzAig=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2009.jpg" />
 
