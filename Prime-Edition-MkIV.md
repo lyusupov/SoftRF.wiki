@@ -25,7 +25,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price.
+**Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price ( 50+ USD ).
 
 <!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)-->
 ![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)
