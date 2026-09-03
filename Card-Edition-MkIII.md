@@ -33,7 +33,7 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Card Edition Mark III** is based on third-party's hardware - [**Seeed SenseCAP MeshTracker X1**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price (40+ USD).
+**Card Edition Mark III** is based on third-party's hardware - [**Seeed SenseCAP MeshTracker X1**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bill-of-materials) product, which is available for direct purchase from manufacturer at more or less reasonable price ( 40+ USD ).
 
 <img width="800" src="https://github.com/user-attachments/assets/be6f471a-1dc9-428b-84e3-a81b67e528ff" />
 
