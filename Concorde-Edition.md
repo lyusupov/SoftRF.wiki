@@ -314,5 +314,5 @@ Operating time from a full charge depends on your actual battery capacity.
 ## Additional information on T-Display P4
 
 1. [LilyGO&#174; T-Display P4 on GitHub](https://github.com/Xinyuan-LilyGO/T-Display-P4)
-
+2. [LilyGO&#174; T-Display P4 video on Facebook](https://www.facebook.com/watch/?v=1390437936617023)
 
