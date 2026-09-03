@@ -172,6 +172,13 @@ If it is not - take the bootloader from [this location](https://github.com/adafr
 
 <br>
 
+When the bootloader is ready to accept a firmware binary - the **T-Beam 1W** OLED screen looks like that:
+
+<img width="400" src="https://github.com/user-attachments/assets/6a6f0129-4d42-463a-bcb5-e2c0c876a4d6" />
+
+<br>
+<br>
+
 2. Use [instructions for **Prime Edition Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Quick-start) to start operating with your delivered **Prime Mk.IV** device.<br> 
 
 <br>
