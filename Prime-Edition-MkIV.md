@@ -91,7 +91,7 @@ Flash memory|4 MB|8 MB|**`16 MB`**
 PSRAM|8 MB|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **`Classic`** and LE|5 LE only|5 LE only
-sub-1GHz radio|SX1276 or SX1262|SX1262 or LR1121|SX1262 or **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz radio|SX1276 or SX1262|SX1262 or LR1121|SX1262&nbsp;( 2025 )<br> or<br>**LR2021**&nbsp;( 2026 ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 Max. Tx power|20 or 22 dBm|22 dBm|**33 dBm** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 PMU|AXP192 or AXP2101|AXP2101|
 Battery|18650 Li-Ion|18650 Li-Ion|F550 Li-Ion
@@ -103,6 +103,19 @@ IMU||**`QMI8658`**|
 Magnetometer||**`QMC6310`**|
 RTC||**`PCF8563`**|
 Card||**`micro-SD`** _(SPI only)_|**`micro-SD`** _(SPI only)_
+
+### Summary
+
+New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+* **PROS**
+    * can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz
+    * able to **transmit more than 1 Watt** of power in the world regions where it is allowed
+
+* **CONS**
+    * no built-in **air pressure**, IMU and magnetometer sensors
+    * uses a budget class GNSS module
+    * unable to self-charge F550 battery when connected to a USB power source
 
 <br>
 
