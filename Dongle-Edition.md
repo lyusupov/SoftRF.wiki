@@ -267,7 +267,7 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 > [!IMPORTANT]  
 > EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**]() method instead.
 
-> [!TIP]  
+> [!TIP]
 > One more third-party [**Online Tool**](https://gh4chris.github.io/SoftRF-online-configurator/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) has been contributed recently.
 
 If you are an application developer and you think about to add the Dongle configuration menu into your software, please, use:
