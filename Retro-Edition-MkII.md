@@ -394,7 +394,7 @@ Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/
 >
 > radio protocols only.<br>
 
-> [!TIP]  
+> [!TIP]
 > One more third-party [**Online Tool**](https://gh4chris.github.io/SoftRF-online-configurator/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) has been contributed recently.
 
 If you are an application developer and you think about to add the **Retro** configuration menu into your software, please, use:
