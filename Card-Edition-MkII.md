@@ -150,6 +150,9 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 > * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
 > * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
 
+> [!TIP]
+> One more third-party [**Online Tool**](https://gh4chris.github.io/SoftRF-online-configurator/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) has been contributed recently.
+
 ### Default settings
 
 Protocol|Aircraft type
