@@ -195,6 +195,8 @@ Basic (radio) settings description is located [here](https://github.com/lyusupov
 >
 > <img width="533" src="https://github.com/user-attachments/assets/50f830c2-acbf-4e33-bd1b-784ab686f568" />
 
+> [!TIP]
+> One more third-party [**Online Tool**](https://gh4chris.github.io/SoftRF-online-configurator/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) has been contributed recently.
 
 ### Default settings
 
