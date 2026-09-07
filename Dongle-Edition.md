@@ -16,7 +16,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#optional-equipment)
 * [Alternative power source](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#alternative-power-source)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#additional-information-on-t-motion-board) 
-* [What's new in year 2021 variant of LilyGO&#174;&nbsp;&&nbsp;SoftRF T-Motion](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#t-motion-of-year-2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [What's new in year 2021 variant of LilyGO&#174;&nbsp;&&nbsp;SoftRF T-Motion](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition#t-motion-of-year-2021)
 
 **Dongle Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight "USB stick" form factor.
 
@@ -265,7 +265,10 @@ Procedure of settings change is explained [here](https://github.com/lyusupov/Sof
 Settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/Settings).
 
 > [!IMPORTANT]  
-> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+> EASA **ADS-L** radio protocol selection is not applicable with current version of **SoftRF Tool** app for Android - use [**Online Tool**]() method instead.
+
+> [!TIP]  
+> One more third-party [**Online Tool**](https://gh4chris.github.io/SoftRF-online-configurator/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) has been contributed recently.
 
 If you are an application developer and you think about to add the Dongle configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
@@ -301,7 +304,7 @@ There is also an option to purchase a molded plastic enclosure as a part of the 
 <br>
 <br>
 
-2. **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+2. **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
 
 <img src="https://files.gitter.im/5a0a9683d73408ce4f7e7d3e/4BBO/WT-USB-1.jpg" width="500"><br>
 
