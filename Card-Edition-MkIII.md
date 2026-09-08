@@ -145,6 +145,13 @@ New **Card Edition Mark III** ![](https://github.com/lyusupov/SoftRF/raw/master/
 
 <br>
 
+> [!TIP]
+> For numerous happy users of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) there is [**a scenario**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#use-of-multiple-softrf-units)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
+> to continue operate this device in the same way as before <br>
+> while dedicating [**Card Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
+
+<br>
+
 ## Disclaimer
 
 Source code of SoftRF firmware for Card Edition Mark III is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
@@ -430,7 +437,7 @@ Recommended connection method is Bluetooth LE.
 
 ## Use of multiple SoftRF units
 
-In this example we will operate
+In this scenario we will operate
 * [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) with **FANET** radio protocol
 * [**Card Edition Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) with **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) radio protocol
 
