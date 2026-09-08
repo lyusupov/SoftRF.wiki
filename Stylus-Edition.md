@@ -178,7 +178,7 @@ When unit is **On**:<br>
 - touch and release Touch button to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#screen-pages) available, or
 - touch and keep holding Touch button for 2-3 seconds to turn the unit **Off**.
 
-<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" height="635" width="600">
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Bracelet-3.jpg" width="600">
 
 ### Reset button function
 
