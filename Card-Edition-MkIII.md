@@ -24,7 +24,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
-* [Use of multiple SoftRF devices](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#use-of-multiple-softrf-units)
+* [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#use-of-multiple-softrf-units)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#additional-information-on-meshtracker-x1)
 * [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#troubleshooting)
 
