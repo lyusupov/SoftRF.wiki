@@ -17,6 +17,7 @@
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#serial-port)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
+* [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
 
 <br>
@@ -359,6 +360,40 @@ Power|<p align="center">3V3</p>|<p align="center">VCC</p>
 
 <p>&nbsp;&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/skyview-46.jpg" height="347" width="243"></p>
 
+<br>
+
+<br>
+
+## Use of multiple SoftRF units
+
+In this example we will operate
+* [**Prime Edition Mark IV**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) with **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) radio protocol
+* [**Prime Edition  Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) with **ADS-L** radio protocol
+
+One can use SoftRF WebUI to select
+* an appropriate radio protocol and 
+* NMEA data output over built-in Bluetooth LE port
+
+<img width="800" src="https://github.com/user-attachments/assets/df7b730e-db46-41b2-80d9-61cb1489371a" />
+
+<br>
+<br>
+
+Connect each of the devices to XCSoar application.
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-3.jpg)
+
+<br>
+
+The picture below indicates that two proper NMEA flows are accepted by XCSoar as valid data sources
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-4.jpg)
+
+The radar screen is able to show air traffic that comes over two different radio protocols
+
+<img width="600" src="https://github.com/user-attachments/assets/87ad771c-e039-462b-b6ac-c9b8cf4b0bd2" />
+
+<br>
 <br>
 
 ## Additional information on T-Beam 1W board
