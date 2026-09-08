@@ -120,6 +120,13 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 
 <br>
 
+> [!TIP]
+> For numerous happy users of SoftRF [**Prime Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) there is [**a scenario**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
+> to continue operate this device in the same way as before <br>
+> while dedicating [**Prime Mark IV**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
+
+<br>
+
 ## Disclaimer
 
 SoftRF firmware for **Prime Edition Mark IV** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
@@ -366,7 +373,7 @@ Power|<p align="center">3V3</p>|<p align="center">VCC</p>
 
 ## Use of multiple SoftRF units
 
-In this example we will operate
+In this scenario we will operate
 * [**Prime Edition Mark IV**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) with **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) radio protocol
 * [**Prime Edition  Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) with **ADS-L** radio protocol
 
