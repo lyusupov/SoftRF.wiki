@@ -432,7 +432,7 @@ Recommended connection method is Bluetooth LE.
 
 In this example we will operate
 * [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) with **FANET** radio protocol
-* [**Card Edition Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII) with **ADS-B** radio protocol
+* [**Card Edition Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) with **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) radio protocol
 
 Follow [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#settings) section of this page to assign **ADS-B** to **Card Mk.III**
 
