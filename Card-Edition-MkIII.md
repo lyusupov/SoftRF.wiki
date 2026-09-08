@@ -24,6 +24,7 @@
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
+* [Use of multiple SoftRF devices](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#use-of-multiple-softrf-units)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#additional-information-on-meshtracker-x1)
 * [Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#troubleshooting)
 
@@ -424,6 +425,35 @@ Recommended connection method is Bluetooth LE.
 <img src="https://media.printables.com/media/prints/1070854/images/8102520_36e1eb5f-c692-4ce8-817c-b074fe51f542_5787b8db-163a-4535-a59f-abc128feba6d/thumbs/inside/1600x1200/jpg/img_5162.webp" width="400">
 
 <br>-->
+
+<br>
+
+## Use of multiple SoftRF units
+
+In this example we will operate
+* [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) with **FANET** radio protocol
+* [**Card Edition Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII) with **ADS-B** radio protocol
+
+Follow [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#settings) section of this page to assign **ADS-B** to **Card Mk.III**
+
+<br>
+
+Connect each of the devices to XCSoar application.
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-3.jpg)
+
+<br>
+
+The picture below indicates that two proper NMEA flows are accepted by XCSoar as valid data sources
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/duo-4.jpg)
+
+The radar screen is able to show air traffic that comes over two different radio protocols
+
+<img width="600" src="https://github.com/user-attachments/assets/5c39fe47-61eb-4471-acce-b2190bd80e2a" />
+
+<br>
+<br>
 
 ## Additional information on MeshTracker X1
 
