@@ -136,7 +136,7 @@ Number|Part|Qty|Picture|Source
 
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
-<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
+<img width="538" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />
 
 <br>
 <br>
