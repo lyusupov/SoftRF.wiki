@@ -180,7 +180,7 @@ Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Editio
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 <!--<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />-->
-<img width="538" height="661" src="https://github.com/user-attachments/assets/9304bdec-0022-41ab-b758-71facd057ba8" />
+<img width="538" src="https://github.com/user-attachments/assets/9304bdec-0022-41ab-b758-71facd057ba8" />
 
 <br>
 <br>
