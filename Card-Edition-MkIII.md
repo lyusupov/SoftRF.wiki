@@ -1,8 +1,8 @@
 <!--[](https://files.seeedstudio.com/wiki/SenseCAP/MeshTrackerX1/X1First.png)-->
 <!--<img width="540" src="https://github.com/user-attachments/assets/507117cb-0dff-4f2d-99fa-6a10f7c6d225" />-->
-<img width="600" src="https://i.imgur.com/qnjRIPD.jpeg" />
+<!--<img width="600" src="https://i.imgur.com/qnjRIPD.jpeg" />-->
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-1.jpg)
 
-<br>
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#compatibility-1)
@@ -100,11 +100,11 @@ It means that this device is approved by corresponding agencies for:
 ## Card Mark III vs Card 
 
 
-This is a <sub>_( reposted )_</sub> picture of **Card Mk.III**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) _( left )_ and [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( right )_ Editions, side by side.
+This is a <!--<sub>_( reposted )_</sub>--> picture of [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) _( left )_ and **Card Mk.III**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  _( right )_ Editions, side by side.
 
-<img width="700" src="https://github.com/user-attachments/assets/2b8fd929-ed6c-445a-a305-84161d7ba1c5" />
+<!--<img width="700" src="https://github.com/user-attachments/assets/2b8fd929-ed6c-445a-a305-84161d7ba1c5" />-->
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-2.jpg)
 
-<br>
 <br>
 
 Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk III&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
@@ -169,7 +169,7 @@ If you have issues with bringing up your new MeshTracker X1 or just not happy wi
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://i.imgur.com/uEdT5Vy.jpeg)<!--(https://pbs.twimg.com/media/HN0oNXUbIAA6cR_.jpg)(https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/3/-/3-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg)-->|[Seeed&nbsp;Store](https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html)
+1|Seeed<br>SenseCAP<br>**MeshTracker X1**|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-3.jpg)<!--![](https://i.imgur.com/uEdT5Vy.jpeg) (https://pbs.twimg.com/media/HN0oNXUbIAA6cR_.jpg)(https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/3/-/3-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg)-->|[Seeed&nbsp;Store](https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html)
 
 <br>
 
