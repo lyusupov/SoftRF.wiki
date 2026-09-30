@@ -1,7 +1,7 @@
 1. Download ESP32-P4 firmware binary into your **Concorde Edition**. Follow [**these instructions**](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/binaries/README.md#esp32-p4) ;
 
 2. Install ESP32-C6 firmware binary into Wi-Fi/Bluetooth co-processor of the **Concorde**
-   * take the ESP32-C6 firmware binary from [**this location**](https://github.com/Xinyuan-LilyGO/T-Display-P4/tree/main/firmware/%5BT-Display-P4%5D%5Besp32c6_slave_esp_hosted_mcu_network_adapter%5D) ;
+   * take the ESP32-C6 firmware binary from [**this location**](https://github.com/Xinyuan-LilyGO/T-Display-P4/tree/v1/firmware/%5BT-Display-P4%5D%5Besp32c6_slave_esp_hosted_mcu_network_adapter%5D)<!--(https://github.com/Xinyuan-LilyGO/T-Display-P4/tree/main/firmware/%5BT-Display-P4%5D%5Besp32c6_slave_esp_hosted_mcu_network_adapter%5D)--> ;
    * use wires and USB adapter specified in the [**Recommended List**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#recommended) ;
    * connect the adapter to the **Concorde Edition** as explained there: https://github.com/Xinyuan-LilyGO/T-Display-P4/issues/14 <br>
 
