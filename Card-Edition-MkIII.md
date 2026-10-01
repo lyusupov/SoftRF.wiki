@@ -17,6 +17,7 @@
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#buzzer)
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
+* [ADS-B receive example](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#ads-b-receive-example)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#air-pressure-sensor)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#battery-life)
@@ -187,7 +188,8 @@ Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Editio
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 <!--<img width="538" height="661" src="https://github.com/user-attachments/assets/29e4649c-bb39-4244-a5b4-2ba049466fab" />-->
-<img width="538" src="https://github.com/user-attachments/assets/9304bdec-0022-41ab-b758-71facd057ba8" />
+<!--<img width="538" src="https://github.com/user-attachments/assets/9304bdec-0022-41ab-b758-71facd057ba8" />-->
+<img width="600" src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-4.jpg" />
 
 <br>
 <br>
@@ -290,7 +292,7 @@ These Bluetooth LE services are available:
 
 This is a list of mobile applications that are known good to operate with the **Card Mk.III** over Bluetooth LE:
 * [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
 * [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
 * [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
@@ -303,6 +305,22 @@ This is a list of mobile applications that are known good to operate with the **
 * [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 Please, use the [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE) for **Badge Edition** to get more information.
+
+<br>
+
+## ADS-B receive example
+
+Likely the most simple way to check ADS-B receive feature ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) is to use [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) app for Android.
+
+See this **Settings** screenshot as a reference
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-5.jpg)
+
+<br>
+
+A few tips to understand **Map view** layout
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-6.jpg)
 
 <br>
 
