@@ -324,6 +324,13 @@ A few tips to understand **Map view** layout
 
 <br>
 
+These are some traffic details shown by **XCSoar** app.<br>
+One can consider it as an evidence that **Card Mk.3** built-in antenna is usable for ADS-B Rx purpose up to 70+ km in range.
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-7.jpg)
+
+<br>
+
 ## Air pressure sensor
 
 <img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/7/-/7-100093876-sensecap-meshtracker-x1-for-meshtastic.jpg" width="500">
