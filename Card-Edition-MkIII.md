@@ -325,7 +325,7 @@ A few tips to understand **Map view** layout
 <br>
 
 These are some traffic details shown by **XCSoar** app.<br>
-One can consider it as an evidence that **Card Mk.3** built-in antenna is usable for ADS-B Rx purpose up to 70+ km in range.
+One can consider it as an evidence that **Card Mk.3** built-in antenna is usable for ADS-B receive purpose **up to 70+ km** in range.
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-7.jpg)
 
