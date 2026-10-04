@@ -21,7 +21,7 @@
 * [Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#air-pressure-sensor)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#battery-life)
-    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Card-Editio-MkIIIn#charging)
+    * [Charging](https://github.com/lyusupov/SoftRF/wiki/Card-Editio-MkIII#charging)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#optional-equipment)
     * [SkyView](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#skyview)
     * [WebTop](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#webtop)
