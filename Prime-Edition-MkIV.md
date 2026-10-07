@@ -219,6 +219,9 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 
 868 MHz antenna that comes with the LilyGO&#174; T-Beam 1W LR2021 is quite useful for it's original purpose.
 
+> [!TIP]  
+> The factory antenna specs are available [on the LilyGO GitHub page](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/docs/datasheet/T-Beam-1W-Sub1G.pdf)
+
 <img width="400" src="https://github.com/user-attachments/assets/9f649977-da9c-4bb0-9195-860d8c1efc3f" />
 
 <br>
