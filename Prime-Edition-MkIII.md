@@ -23,7 +23,7 @@
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#optional-equipment)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#additional-information-on-t-beam-supreme-board) 
-* [Upgrade of sub-1GHz radio with most recent **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#upgrade-of-sub-1ghz-radio-with-most-recent-semtech-lr1121) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Upgrade of sub-1GHz radio with **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII#upgrade-of-sub-1ghz-radio-with-semtech-lr1121)
 
 <br>
 
@@ -423,7 +423,7 @@ When battery charge level is almost "zero" - the system will indicate "**LOW BAT
     * [LinuxGizmos](https://linuxgizmos.com/new-esp32-dev-kit-equipped-with-6-axis-imu-1-3-oled-and-flexible-wireless-connectivity/) 
     * [ELECTRONICS LAB](https://www.electronics-lab.com/lilygo-softrf-t-beamsupreme/)
 
-## Upgrade of sub-1GHz radio with most recent Semtech LR1121
+## Upgrade of sub-1GHz radio with Semtech LR1121
 
 The upgrade is now possible by obtaining this new **LilyGO T-Beam LR1121 Core** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) board then installing it into the **Supreme** base by yourself.
 
