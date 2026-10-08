@@ -22,7 +22,8 @@ Below is a complete description of older SoftRF **Prime MkII** design which is s
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#battery-life)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#additional-information-on-t-beam-board) <!-- ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) -->
-* [What's new in rev. 1.2 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v12) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Upgrade of sub-1GHz radio with most recent **Semtech LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#upgrade-of-sub-1ghz-radio-with-most-recent-semtech-lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [What's new in rev. 1.2 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v12)
 * [What's new in rev. 1.0 and 1.1 of TTGO T-Beam](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII#t-beam-v10-v11)
 
 **Prime Edition Mark II** is a successor of original SoftRF [**Prime Edition**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition).
@@ -208,6 +209,50 @@ Operating time from a full charge depends on your actual battery capacity.
 4. [TTN Forum thread](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973)
 5. [Introduction video](https://youtu.be/w1Saxj4Ete4), made by Lily Zhong<!-- 6. [YouTube video review](https://www.youtube.com/watch?v=cjVwTf8iDFY), made by Andreas Spiess -->
 6. [Naviter Oudie settings](https://github.com/ivonovak/SoftRF-Naviter-Oudie/wiki)
+
+<br>
+
+## Upgrade of sub-1GHz radio with most recent Semtech LR2021
+
+The upgrade is possible by obtaining a **LilyGO T-LR2021** module.
+
+> [!TIP]
+> The module pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<br>
+
+<img src="https://github.com/user-attachments/assets/638819bd-cfa0-420f-a393-723e0921a9f0" width="800">
+
+<br>
+<br>
+<br>
+
+The module is pin compatible with HPDTeK HPD-13A _( SX1276 based )_ one.<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime2_LR2021_1.jpg" width="800">
+
+<br>
+<br>
+<br>
+
+Apply this protocol setting to select **ADS-B @ 1090 MHz**.
+
+<br>
+
+<img width="721" src="https://github.com/user-attachments/assets/b9808cc4-7520-4d61-a379-d2aeada57a8f" />
+
+<br>
+<br>
+<br>
+
+The radio has been initialized by SoftRF firmware and is able to receive ADS-B ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime2_LR2021_2.jpg" width="600">
+
+<br>
+<br>
 
 ## T-Beam V1.2
 
