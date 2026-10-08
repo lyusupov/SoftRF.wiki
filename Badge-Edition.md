@@ -29,7 +29,7 @@
 * [Expansion module](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#expansion-module) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#optional-equipment)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#additional-information-on-t-echo-board)
-* [Upgrade of sub-1GHz radio with most recent **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#upgrade-of-sub-1ghz-radio-with-most-recent-semtech-lr1121) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Upgrade of sub-1GHz radio with **Semtech LR1121**](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition#upgrade-of-sub-1ghz-radio-with-semtech-lr1121)
 
 **Badge Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight board form factor.
 
@@ -536,7 +536,7 @@ For more details, please, read a separate [**Expansion module** page](https://gi
 <br>
 <br>
 
-## Upgrade of sub-1GHz radio with most recent Semtech LR1121
+## Upgrade of sub-1GHz radio with Semtech LR1121
 
 <br>
 
