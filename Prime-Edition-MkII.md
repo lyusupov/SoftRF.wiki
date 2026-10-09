@@ -235,7 +235,7 @@ The module is pin compatible with HPDTeK HPD-13A _( SX1276 based )_ one.<br>
 <br>
 <br>
 
-Apply this protocol setting to select **ADS-B @ 1090 MHz**.
+Apply this protocol setting to select **ADS-B ES @ 1090 MHz**.
 
 <br>
 
@@ -245,7 +245,7 @@ Apply this protocol setting to select **ADS-B @ 1090 MHz**.
 <br>
 <br>
 
-The radio has been initialized by SoftRF firmware and is able to receive ADS-B ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+The radio has been initialized by SoftRF firmware and is able to receive ADS-B ES ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
