@@ -268,8 +268,9 @@ Recommended connection method is Bluetooth LE.
 ## Additional information on T-Impulse Plus product
 
 1. [LilyGO&#174; product info](https://lilygo.cc/products/t-lmpulse-plus)
-2. LilyGO&#174; **T-Impulse Plus** [Video on YouTube](https://www.youtube.com/watch?v=1MDTfxwB4cw)
-3. LilyGO&#174; **T-Impulse Plus** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus)
-4. [Schematics](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus/blob/main/project/T-Impulse-Plus_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+2. [LilyGO&#174; **T-Impulse Plus** Wiki](https://wiki.lilygo.cc/products/t-impulse-series/t-impulse-plus/)
+3. LilyGO&#174; **T-Impulse Plus** [Video on YouTube](https://www.youtube.com/watch?v=1MDTfxwB4cw)
+4. LilyGO&#174; **T-Impulse Plus** [product support pages on GitHub](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus)
+5. [Schematics](https://github.com/Xinyuan-LilyGO/T-Impulse-Plus/blob/main/project/T-Impulse-Plus_V1.0.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 
