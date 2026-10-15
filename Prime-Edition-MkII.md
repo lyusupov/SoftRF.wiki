@@ -228,6 +228,7 @@ The upgrade is possible by obtaining a **LilyGO T-LR2021** module.
 <br>
 
 The module is pin compatible with HPDTeK HPD-13A _( SX1276 based )_ one.<br>
+**Schematics:** https://github.com/Xinyuan-LilyGO/T-Display-P4/blob/main/project/LR2021_868_915_V1.0.pdf
 
 <img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime2_LR2021_1.jpg" width="800">
 
