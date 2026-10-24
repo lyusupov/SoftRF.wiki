@@ -434,7 +434,7 @@ Recommended connection method is Bluetooth LE.
 
 **SoftRF** [**WebTop USB**](https://github.com/lyusupov/SoftRF/wiki/WebTop-USB) (USB to Wi-Fi adapter)
 
-<!--<p><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-9.jpg" height="331">&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card-10.jpg" height="331"></p>-->
+<p><img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Card3-8.jpg" width="600"></p>
 
 <br>
 
