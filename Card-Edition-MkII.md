@@ -175,7 +175,7 @@ If you are an application developer and you think about to add the **Card Mk.II*
 
 ## LEDs
 
-Green LED **A** indicates unit power on status.<br>
+Green LED **C** indicates unit power on status.<br>
 <!--Flashing green LED indicates low battery charge level.-->
 
 <br>
@@ -190,14 +190,14 @@ When air traffic situation needs attention from a pilot - the **Card Mk.II** mak
 
 ## Buttons
 
-### User button (A) function
+### User button (C) function
 
 When unit is **Off**:<br>
-- press and release the button **A** to turn the unit **On**.
+- press and release the button **C** to turn the unit **On**.
 
 When unit is **On**:<br>
-- press and release button **A** to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages) available, or
-- press, keep holding for 2 seconds then release the button **A** to turn the unit **Off**.
+- press and release button **C** to cycle between [screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages) available, or
+- press, keep holding for 2 seconds then release the button **C** to turn the unit **Off**.
 
 > [!IMPORTANT]
 > The **Off** button function has no effect until completion of boot sequence indicated by the buzzer sound.
