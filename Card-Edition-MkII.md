@@ -1,5 +1,8 @@
 <!--<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-ECHO-CARD_8.jpg" />-->
-<img width="600" src="https://img.tindie.com/images/resize/mVa0Li0uYeTfmlXGjrvmbJC0iNQ=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2005.jpg" />
+<!--<img width="600" src="https://img.tindie.com/images/resize/mVa0Li0uYeTfmlXGjrvmbJC0iNQ=/p/full-fit-in/2336x1752/i/56359/products/2026-08-03T03:58:46.816Z-H791%E4%BA%A7%E5%93%81%E5%9B%BE%2005.jpg" />-->
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card2-1.jpg)
+
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#compatibility-1)
 * [Card Mark II vs Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#card-mark-ii-vs-card)
@@ -65,6 +68,12 @@ No "bells and whistles" so far.<br>
 <br>
 
 ## Card Mark II vs Card 
+
+This is a picture of [**Card Classic**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) &nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) _( left )_ and **Card Mk.II**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  _( right )_ Editions, side by side.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Card2-2.jpg)
+
+<br>
 
 Edition|[Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Card Mk II&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---
