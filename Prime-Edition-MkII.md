@@ -217,11 +217,12 @@ Operating time from a full charge depends on your actual battery capacity.
 The upgrade is possible by obtaining a **LilyGO T-LR2021** module.
 
 > [!TIP]
-> The module _( p/n H809-A )_ pictured below has been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+> The modules _( p/n H809-A )_ pictured below have been delivered from [**LilyGO Store**](https://lilygo.cc/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/638819bd-cfa0-420f-a393-723e0921a9f0" width="800">
+<!--<img src="https://github.com/user-attachments/assets/638819bd-cfa0-420f-a393-723e0921a9f0" width="800">-->
+<img width="800"  src="https://github.com/user-attachments/assets/da5a9aec-264e-4ac0-8ddc-bbba89e88675" />
 
 <br>
 <br>
