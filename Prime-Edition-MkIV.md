@@ -83,7 +83,7 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 ## Prime Mark IV vs Mark III and II
 
-This is a picture of **Prime Editions** [**Mark II**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) , [**Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) and **Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) side by side.
+This is a picture of **Prime Editions** [**Mark II**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) _( left )_ , [**Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)  _( center )_ and **Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  _( right )_ , side by side.
 
 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime4-2.jpg)
 
