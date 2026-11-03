@@ -237,6 +237,15 @@ The module is pin compatible with HPDTeK HPD-13A _( SX1276 based )_ one.<br>
 <br>
 <br>
 
+Solder antenna jumper wire as follows:
+
+<br>
+
+<img width="600" src="https://github.com/user-attachments/assets/a5c3bbda-d189-48ad-a55c-8a0947ed32fb" />
+
+<br>
+<br>
+
 Apply this protocol setting to select **ADS-B ES @ 1090 MHz**.
 
 <br>
