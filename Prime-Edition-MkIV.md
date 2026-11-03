@@ -1,4 +1,7 @@
-![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_8.jpg?width=600)
+<!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_8.jpg?width=600)-->
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime4-1.jpg)
+
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-out-remark)
@@ -80,6 +83,11 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 ## Prime Mark IV vs Mark III and II
 
+This is a picture of **Prime Editions** [**Mark II**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif) , [**Mark III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) and **Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) side by side.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime4-2.jpg)
+
+<br>
 <br>
 
 T-Beam|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|[Supreme](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|1W ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
