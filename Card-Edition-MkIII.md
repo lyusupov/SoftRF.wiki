@@ -138,7 +138,8 @@ Thickness (mm)|6.5|8
 ### Summary
 
 New **Card Edition Mark III** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
-* can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz
+* can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz or
+* can **receive UAT** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 978 MHz
 * able to **receive L5** band from GNSS constellations
 * has **1.5 times** more of **battery capacity** than Classic Card does
 * built-in **air pressure sensor** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) and vibration motor
@@ -150,7 +151,7 @@ New **Card Edition Mark III** ![](https://github.com/lyusupov/SoftRF/raw/master/
 > [!TIP]
 > For numerous happy users of SoftRF [**Card Edition**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) there is [**a scenario**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#use-of-multiple-softrf-units)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
 > to continue operate this device in the same way as before <br>
-> while dedicating [**Card Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
+> while dedicating [**Card Mark III**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or **UAT**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
 
 <br>
 
