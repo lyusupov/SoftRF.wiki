@@ -334,6 +334,9 @@ One can consider it as an evidence that **Card Mk.3** built-in antenna is usable
 
 ## UAT receive example
 
+> [!IMPORTANT]
+> For the time being, in order to use the **UAT** feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by him/herself.<br>
+
 Choose **UAT** radio protocol first, then store this setting.
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-9.jpg)
