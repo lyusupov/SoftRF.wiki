@@ -44,8 +44,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 * sub-1 GHz band
 * 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
 * 2.4 GHz ISM band
-* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#ads-b)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
-* FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#ads-b-receive-example)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* FSK modem @ 1041 KBPS - [**ADS-B UAT @ 978 MHz**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#uat-receive-example)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 <img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
 
