@@ -76,7 +76,7 @@ It was shown to public by our own "proof-of-concept" study for :
 
 However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W LR2021**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
-SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 MHz radio frequency.<br>
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 _( or 978 )_ MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
 
 <br>
