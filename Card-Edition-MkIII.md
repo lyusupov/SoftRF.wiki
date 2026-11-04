@@ -18,6 +18,7 @@
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
 * [ADS-B receive example](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#ads-b-receive-example)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [UAT receive example](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#uat-receive-example)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Air pressure sensor](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#air-pressure-sensor)
 * [Device Id](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#device-id)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#battery-life)
@@ -328,6 +329,20 @@ These are some traffic details shown by **XCSoar** app.<br>
 One can consider it as an evidence that **Card Mk.3** built-in antenna is usable for ADS-B receive purpose **up to 70+ km** in range.
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-7.jpg)
+
+<br>
+
+## UAT receive example
+
+Choose **UAT** radio protocol first, then store this setting.
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-9.jpg)
+
+<br>
+
+There is no actual UAT @ 978 MHz traffic at this location but we have used [**a self-made test signal source**](https://github.com/lyusupov/UAT-test-signal) for validation of this feature.
+
+![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-10.jpg)
 
 <br>
 
