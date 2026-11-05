@@ -120,6 +120,7 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 * **PROS**
     * can **receive ADS-B** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 1090 MHz<br><br><img width="400" src="https://github.com/user-attachments/assets/a386479b-1c9b-401b-9537-8a1f5325b85f" /><br>
     * can **receive UAT** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) air traffic @ 978 MHz<br>
+<br><img width="400"  src="https://github.com/user-attachments/assets/1ad4cee0-213e-481d-af0b-1deae92d6d8a" /><br>
     * able to **transmit more than 1 Watt** of power in the world regions where it is allowed
 
 * **CONS**
@@ -134,6 +135,9 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 > For numerous happy users of SoftRF [**Prime Mk.III**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) there is [**a scenario**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>
 > to continue operate this device in the same way as before <br>
 > while dedicating [**Prime Mark IV**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or **UAT**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
+
+> [!IMPORTANT]
+> For the time being, in order to use the **UAT** feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
 
 <br>
 
