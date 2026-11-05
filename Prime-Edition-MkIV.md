@@ -68,6 +68,11 @@ and statement "**fully compatible**".<br>
 No "bells and whistles" so far.<br>
 <sup>2</sup> - Reception of traffic 'downlink' frames only.
 
+> [!IMPORTANT]
+> For the time being, in order to use the **UAT** receive feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+
+<br>
+
 ## ADS-B Out remark
 
 No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
