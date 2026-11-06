@@ -19,6 +19,7 @@
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#serial-port)
 * [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
 * [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#flight-recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#aircrafts-database)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)
@@ -378,6 +379,19 @@ One more OLED screen page is available when the sensor is active:
 <br>
 
 For details, please, visit the [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) page.
+
+<br>
+
+## Aircrafts database
+
+The **Prime Edition Mark IV** is able to use internal flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
+
+> [!IMPORTANT]
+> For the time being, in order to use the database feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-17.jpg)
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Aircrafts-database).
 
 <br>
 
