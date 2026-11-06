@@ -16,8 +16,9 @@
 * [Antennas](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#antennas)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#screen-pages)
-* [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
 * [Serial port](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#serial-port)
+* [Sensor](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor)
+* [Flight Recorder](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#flight-recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)
@@ -313,6 +314,22 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 <br>
 
+## Serial port
+
+There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W MCU.
+
+Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
+---|---|--
+Ground|<p align="center">GND</p>|<p align="center">GND</p>
+Power|<p align="center">3V3</p>|<p align="center">VCC</p>
+**Tx**D|<p align="center">TXD</p>|<p align="center">**Rx**D</p>
+**Rx**D|<p align="center">RXD</p>|<p align="center">**Tx**D</p>
+
+**Signal levels**: 3.3 Volt<br>
+**Connection settings**: 38400 bps, 8N1<br>
+
+<br>
+
 ## Sensor
 
 <img width="400" src="https://github.com/user-attachments/assets/c26faf1a-59a8-4a3d-ab7c-c8d94b0e1083" />
@@ -346,19 +363,21 @@ One more OLED screen page is available when the sensor is active:
 
 <br>
 
-## Serial port
+## Flight Recorder
 
-There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W MCU.
+**Prime Mark IV** is able to operate as **Flight Recorder** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
-Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
----|---|--
-Ground|<p align="center">GND</p>|<p align="center">GND</p>
-Power|<p align="center">3V3</p>|<p align="center">VCC</p>
-**Tx**D|<p align="center">TXD</p>|<p align="center">**Rx**D</p>
-**Rx**D|<p align="center">RXD</p>|<p align="center">**Tx**D</p>
+> [!IMPORTANT]
+> [**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor) and **micro-SD card** are required for this function.
 
-**Signal levels**: 3.3 Volt<br>
-**Connection settings**: 38400 bps, 8N1<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime3-28.jpg" width="800">
+
+<br>
+<br>
+
+For details, please, visit the [**Flight Recorder**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII.-Flight-Recorder) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) page.
 
 <br>
 
