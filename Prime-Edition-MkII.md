@@ -260,8 +260,31 @@ The radio has been initialized by SoftRF firmware and is able to receive ADS-B E
 
 <br>
 
-<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime2_LR2021_2.jpg" width="600">
+<img width="721" src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Prime2_LR2021_2.jpg">
 
+<br>
+<br>
+
+Apply this protocol setting to select **ADS-B UAT @ 978 MHz**.
+
+> [!IMPORTANT]
+> For the time being, in order to use **UAT** @ 978 MHz receive feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+
+<br>
+
+<img width="716" src="https://github.com/user-attachments/assets/d74d812f-f136-43ac-b9de-1356c94a97bc" />
+
+<br>
+<br>
+<br>
+
+The radio is able to receive ADS-B UAT ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) as well
+
+<br>
+
+<img width="721" src="https://github.com/user-attachments/assets/5b46ba36-12cf-41e2-9628-328a9925274f" />
+
+<br>
 <br>
 <br>
 
