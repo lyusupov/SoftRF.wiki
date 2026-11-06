@@ -365,7 +365,7 @@ One more OLED screen page is available when the sensor is active:
 
 ## Flight Recorder
 
-**Prime Mark IV** is able to operate as **Flight Recorder** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+**Prime Mark IV** is able to operate as a **Flight Recorder** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 
 > [!IMPORTANT]
 > [**Air pressure sensor**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#sensor) and **micro-SD card** are required for this function.
