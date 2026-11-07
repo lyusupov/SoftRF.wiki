@@ -5,6 +5,7 @@
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#compatibility-1)
 * [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-out-remark)
+* [Certificates](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#certificates) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Prime Mark IV vs Mark III and II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#prime-mark-iv-vs-mark-iii-and-ii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
@@ -86,6 +87,18 @@ However, as a certified and instrument rated pilot with 20+ years of experience,
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 _( or 978 )_ MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
+
+<br>
+
+## Certificates
+
+Effective from August 19 of year 2026 the **LilyGO T-Beam 1W** has the following certificate of compliance :
+
+* (US) FCC ID : [**2ASYE-T-BEAM-1W**](https://fccid.io/2ASYE-T-BEAM-1W)
+
+and effective from July 8 of year 2026 the product has these certificates as well :
+
+* (EU) CE : [**EMC**](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/CE-EMC__compressed_d556a6af-cd37-41f0-83e9-1dfe4057da7d.pdf?v=1793004171) , [**RED**](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/CE-RF__compressed_2cb05366-01aa-465f-bffd-49310ef038e5.pdf?v=1793004169)
 
 <br>
 
