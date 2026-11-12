@@ -350,7 +350,15 @@ Choose **UAT** radio protocol first, then store this setting.
 
 <br>
 
-There is no actual UAT @ 978 MHz traffic at this location but we have used [**a self-made test signal source**](https://github.com/lyusupov/UAT-test-signal) for validation of this feature.
+There is no actual UAT @ 978 MHz traffic at our location.<br>
+In order to validate this feature we have used [**a self-made test signal source**](https://github.com/lyusupov/UAT-test-signal).
+
+<img src="https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/uat-normal-8.jpg" width="700">
+
+<br>
+<br>
+
+Open the Map view of [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app
 
 ![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/Card3-10.jpg)
 
