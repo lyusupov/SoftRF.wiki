@@ -432,7 +432,9 @@ Use a Bluetooth LE app, such as [**SoftRF Configurator**](https://github.com/egz
 
 A tool like that can help to realize when charging process is complete.
 
-<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">
+<!--<img src="https://pcus.ru/image/cache/catalog/products/debug/usb-device/usb-doctor22-1000x1340.JPG" width="250">-->
+<img width="300" src="https://github.com/user-attachments/assets/ff82eafb-4fef-437c-86cf-3c7793be86f2" />
+<br>
 
 <br>
 
