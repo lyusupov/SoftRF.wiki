@@ -1,8 +1,13 @@
 
-<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-Impulse-Plus_5.jpg" />
+<!--<img width="600" src="https://lilygo.cc/cdn/shop/files/LILYGO-T-Impulse-Plus_5.jpg" />-->
+<img width="800" height="476" alt="Stylus-1" src="https://github.com/user-attachments/assets/0c45a01b-6d6c-4d93-b3eb-597b2d7d373f" />
+
+<br>
+<br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#compatibility-1)
 * [Stylus vs Bracelet](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#stylus-vs-bracelet)
+* [Stylus vs Card Mark II](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#stylus-vs-card-mark-ii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition#quick-start)
@@ -84,6 +89,17 @@ New **Stylus Edition** ![](https://github.com/lyusupov/SoftRF/raw/master/documen
 * **10**-th generation&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) of **u-blox GNSS** chip
 * built-in **vibration** motor and **4 Mbytes** of flash memory storage
 
+<br>
+
+## Stylus vs Card Mark II
+
+This is a picture of SoftRF [**Card Mk.II**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII) and **Stylus** Editions, side by side.
+
+<br>
+
+<img width="600" alt="Stylus-2" src="https://github.com/user-attachments/assets/67e42e02-4bb8-47c7-9d98-7252998ce17f" />
+
+<br>
 <br>
 
 ## Disclaimer
