@@ -12,6 +12,7 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
+* [Speaker](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#speaker)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
@@ -187,6 +188,14 @@ The buzzer makes a four-tone sound at boot time to indicate completion of initia
 It plays a short melody at very first GNSS fix. A positive GNSS fix is required to start transmitting of radio packets and to decode received ones properly.
 
 When air traffic situation needs attention from a pilot - the **Card Mk.II** makes one tone beep.
+
+## Speaker
+
+The speaker is in use to give voice traffic alerts. Watch this video with audio enabled.
+
+https://github.com/user-attachments/assets/0543ae7b-2d60-4757-babf-b9be252c7a93
+
+<br>
 
 ## Buttons
 
