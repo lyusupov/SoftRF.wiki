@@ -14,6 +14,7 @@ Hardware
 * [Card MkII](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Card](https://github.com/lyusupov/SoftRF/wiki/Card-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Stylus](https://github.com/lyusupov/SoftRF/wiki/Stylus-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [Nodara](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 * [Airventure](https://github.com/lyusupov/SoftRF/wiki/Airventure-Edition)
 * [Pocket](https://github.com/lyusupov/SoftRF/wiki/Pocket-Edition)
 * [Nano](https://github.com/lyusupov/SoftRF/wiki/Nano-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
