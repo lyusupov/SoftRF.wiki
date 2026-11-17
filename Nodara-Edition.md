@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#compatibility-3)
+* [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#screen-pages)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#required)
@@ -27,6 +28,30 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+## Screen pages
+
+There are four different screens available:
+* [Radar](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#radar)
+* [Text](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#text)
+* [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
+* [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
+
+You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#function-button) to switch between these screens.
+
+The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages).
+
+<br>
+
+![](https://github.com/user-attachments/assets/576504c2-79d1-4ef1-a26b-f2a297656769)|![](https://github.com/user-attachments/assets/235515d0-c06b-4aaf-b16c-79904a023a56)|![](https://github.com/user-attachments/assets/053f4bb2-82fc-44d5-82ac-19a1bf66ee23)|![](https://github.com/user-attachments/assets/86957b08-ebcd-41b4-8fc8-5b7b25ccabf6)
+:---:|:---:|:---:|:---:
+
+<!--<img width="600" height="291" alt="Nodara-1" src="https://github.com/user-attachments/assets/86957b08-ebcd-41b4-8fc8-5b7b25ccabf6" />
+<img width="600" height="276" alt="Nodara-2" src="https://github.com/user-attachments/assets/053f4bb2-82fc-44d5-82ac-19a1bf66ee23" />
+<img width="600" height="298" alt="Nodara-3" src="https://github.com/user-attachments/assets/576504c2-79d1-4ef1-a26b-f2a297656769" />
+<img width="600" height="263" alt="Nodara-4" src="https://github.com/user-attachments/assets/235515d0-c06b-4aaf-b16c-79904a023a56" />-->
+
+<br>
 
 ## Disclaimer
 
