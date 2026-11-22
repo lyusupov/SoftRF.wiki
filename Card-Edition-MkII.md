@@ -197,6 +197,29 @@ https://github.com/user-attachments/assets/0543ae7b-2d60-4757-babf-b9be252c7a93
 
 <br>
 
+### Voice files installation
+
+1. Power on the **Card Mk.II** and wait until completion of the boot sequence. Connect the device to your PC using the USB cable provided
+
+2. A pop-up message may come up to indicate that some disk needs to apply a certain format procedure. Confirm to format this 4 Mbyte storage with default FAT filesystem settings. Recommended volume name is **DATA**
+
+3. Create **Audio** folder on the disk
+
+4. Download [this ZIP file](https://github.com/lyusupov/SoftRF/raw/master/software/data/Audio/google_speech_voices.zip) from [this location](https://github.com/lyusupov/SoftRF/tree/master/software/data/Audio)
+
+5. Extract certain files from the ZIP archive into the **Audio** folder. The filesystem of your USB disk should look like that:
+
+<br>
+
+<img width="800" src="https://github.com/user-attachments/assets/97b1af41-b728-490c-93ec-9de2a0cfd822" />
+
+6. Make safe disconnect of the **Card Mk.II** disk from the PC.
+
+7. Reboot the **Card Mk.II** by press and release of RESET button.
+
+<br>
+<br>
+
 ## Buttons
 
 ### User button (C) function
