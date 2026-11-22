@@ -12,7 +12,8 @@
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#settings)
 * [LEDs](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buzzer)
-* [Speaker](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#speaker)
+* [Speaker](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#speaker)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+    * [Voice files installation](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#voice-files-installation)
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#buttons)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#screen-pages)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkII#bluetooth-le)
@@ -217,7 +218,6 @@ https://github.com/user-attachments/assets/0543ae7b-2d60-4757-babf-b9be252c7a93
 
 7. Reboot the **Card Mk.II** by press and release of RESET button.
 
-<br>
 <br>
 
 ## Buttons
