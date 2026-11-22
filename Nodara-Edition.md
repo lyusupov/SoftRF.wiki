@@ -8,6 +8,30 @@
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bill-of-materials)
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#required)
+* [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#quick-start)
+* [Settings](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#settings)
+* [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bluetooth-le)
+* [Display care](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#display-care)
+<!-- * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#aircrafts-database) -->
+
+<br>
+
+**Nodara Edition** is a variant of [SoftRF](https://github.com/lyusupov/SoftRF) DIY GA proximity awareness device been implemented in a small, lightweight product form factor.
+
+The **Nodara** is a synergy of two leading edge technologies in one miniature unit:
+1) [**SoftRF**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII) advanced radio, GNSS and air traffic processing core with data stream output, and
+2) [**SkyView**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) air traffic visualization engine for an e-Paper display.  
+
+It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
+<br>
+The **Nodara Edition** is based on third-party's hardware - [**Radioddity&#174; Nodara**](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#required) product, which is available for direct purchase from manufacturer at more or less reasonable price (70+ USD).<br>
+
+The **Radioddity&#174; Nodara** is an example of cutting edge technology. It contains:
+* Nordic nRF52840 Low Power MCU ;
+* Semtech SX1262 Long Range Low Power RF Transceiver <!--**with TCXO** clock source -->;
+* Quectel L76K Low Power GNSS (GPS/GLONASS/BD) Receiver module ;
+* GooDisplay® 2.13" SPI e-Paper display ;
+* Puya Semiconductor P25Q32 4 Mbytes QSPI flash memory storage
 
 <br>
 
@@ -37,7 +61,7 @@ There are four different screens available:
 * [Status](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#status)
 * [UTC Clock](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages#utc-clock)
 
-You can use [Function button](https://github.com/lyusupov/SoftRF/wiki/Handheld-Edition#function-button) to switch between these screens.
+You can use [**button A**](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#function-button) to switch between these screens.
 
 The screens are better explained on [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Screen-pages).
 
@@ -86,3 +110,93 @@ Number|Part|Qty|Picture|Source
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
 <br>
+
+
+## Quick start
+
+1. follow [these instructions](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries#nrf52840) to install the firmware ;
+2. use [instructions for Badge Edition](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Quick-start) to start operating with your delivered **Nodara** device.<br>
+
+<br>
+
+## Settings
+
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+
+<!--![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Handheld-3.jpg)-->
+
+Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
+
+Basic (radio) settings description is located [here](https://github.com/lyusupov/SoftRF/wiki/Settings).<br>
+e-Paper UI settings description is located [there](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings).
+
+> [!IMPORTANT]  
+> EASA **ADS-L** radio protocols selection is not applicable with current version of **SoftRF Tool** app for Android - use
+> * [**SoftRF Configurator**](https://github.com/egzumer/softrf_configurator) app or
+> * [**Online Tool**](http://soaringweather.no-ip.info/SoftRF/basic.html) method instead.
+
+If you are an application developer and you think about to add the **Nodara** configuration menu into your software, please, use:
+* [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
+* [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+<br>
+
+## Bluetooth LE
+
+Factory default data output setting is to deliver GNSS and air traffic information over Bluetooth LE in NMEA plain-text format.
+
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-24.jpg)
+
+<br>
+
+This data is sufficient for an app _(such as XCSoar)_ to facilitate a **Radar** view: 
+
+<br>
+
+![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/Badge-13.jpg)
+
+<br>
+
+These Bluetooth LE services are available:
+* UART (both HM-10 and Nordic ones)
+* Battery
+* Bluefruit device information
+* OTA firmware update
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-26.jpg" height="515" width="300">
+
+<br>
+<br>
+
+This is a list of mobile applications that are known good to operate with the **Nodara Edition** over Bluetooth LE:
+* [SoftRF Tool](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* [SoftRF Configurator](https://github.com/egzumer/softrf_configurator) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+* [XCSoar](https://play.google.com/store/apps/details?id=org.xcsoar)
+* [LK8000](https://play.google.com/store/apps/details?id=org.lk8000.beta)
+* [Bluefruit Connect](https://play.google.com/store/apps/details?id=com.adafruit.bluefruit.le.connect)
+* [nRF Connect for Mobile](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp)
+* [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal)
+* [FlySkyHy](https://flyskyhy.com/)
+* [XCTrack](https://xctrack.org/)
+* [Enroute Flight Navigation](https://akaflieg-freiburg.github.io/enroute/)
+* [VFRnav](https://vfrnav.com/)
+* [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+
+For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+
+<!--## Aircrafts database
+
+The **Nodara Edition** is able to use internal 4 Mbyte flash memory storage to operate with 'Aircrafts Database' ( [OGN DDB](http://wiki.glidernet.org/ddb) ):
+
+<p><img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-37.jpg" width="300">&nbsp;&nbsp;<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-38.jpg" width="300"></p>
+
+For details, please, read this [**Aircrafts database** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Aircrafts-database)
+
+<br>-->
+
+## Display care
+
+For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
+
+<br>
+
