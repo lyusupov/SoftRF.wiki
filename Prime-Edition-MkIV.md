@@ -24,7 +24,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)
-* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w-board) 
+* [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w2-board) 
 
 <br>
 
@@ -32,12 +32,17 @@
 
 It is supposed to require minimal skills from a builder to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 
-**Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price ( 50+ USD ).
+**Prime Edition Mark IV** is based upon a partner's hardware - [**LilyGO&#174; T-Beam 1W2 LR2021**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials) board, which is available for direct purchase from manufacturer at more or less reasonable price ( 50+ USD ).
+
+<br>
 
 <!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)-->
-![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)
+<!--![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)-->
+<img width="800" src="https://ae-pic-a1.aliexpress-media.com/kf/S9b7a0c0358824ba79c387202694864352.jpg" />
 
-**LilyGO&#174; T-Beam 1W LR2021** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+<br>
+
+**LilyGO&#174; T-Beam 1W2** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
 * 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
 * 2.4 GHz ISM band
@@ -83,7 +88,7 @@ It was shown to public by our own "proof-of-concept" study for :
 - 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
 - 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
 
-However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W LR2021**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 50 USD for the **LilyGO&#174; T-Beam 1W2**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
 
 SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 _( or 978 )_ MHz radio frequency.<br>
 Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
@@ -92,7 +97,7 @@ Any attempt to contribute the transmit feature into SoftRF from aside will be bl
 
 ## Certificates
 
-Effective from August 19 of year 2026 the **LilyGO T-Beam 1W** has the following certificate of compliance :
+Effective from August 19 of year 2026 the **LilyGO T-Beam 1W2** has the following certificate of compliance :
 
 * (US) FCC ID : [**2ASYE-T-BEAM-1W**](https://fccid.io/2ASYE-T-BEAM-1W)
 
@@ -111,9 +116,9 @@ This is a picture of **Prime Editions** [**Mark II**](https://github.com/lyusupo
 <br>
 <br>
 
-T-Beam|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|[Supreme](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|1W ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+T-Beam|[Classic](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkII)|[Supreme](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIII) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|1W2 ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 ---|---|---|---
-First appearance|2018|2023|2025/26
+First appearance|2018|2023|2026
 Manufacturer|LilyGO|LilyGO|LilyGO
 SoC|ESP32|ESP32-**S3**|ESP32-**S3**
 LF clock source||**`32K XTAL`**|
@@ -121,7 +126,7 @@ Flash memory|4 MB|8 MB|**`16 MB`**
 PSRAM|8 MB|8 MB|8 MB
 Wi-Fi|802.11 b/g/n|802.11 b/g/n|802.11 b/g/n
 Bluetooth|4.2 **`Classic`** and LE|5 LE only|5 LE only
-sub-1GHz radio|SX1276 or SX1262|SX1262 or LR1121|SX1262&nbsp;( 2025 )<br> or<br>**LR2021**&nbsp;( 2026 ) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+sub-1GHz radio|SX1276 or SX1262|SX1262 or LR1121|**LR2021**&nbsp; ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 Max. Tx power|20 or 22 dBm|22 dBm|**33 dBm** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 PMU|AXP192 or AXP2101|AXP2101|
 Battery|18650 Li-Ion|18650 Li-Ion|F550 Li-Ion
@@ -167,11 +172,11 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 SoftRF firmware for **Prime Edition Mark IV** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
 Author of SoftRF firmware:
-- will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W LR2021 board. Ask for support from seller or manufacturer ;
-- reserves the right to suspend or terminate support of LilyGO&#174; T-Beam 1W LR2021 in the firmware at any time.
+- will reject any hardware related claims associated with LilyGO&#174; T-Beam 1W2 board. Ask for support from seller or manufacturer ;
+- reserves the right to suspend or terminate support of LilyGO&#174; T-Beam 1W2 in the firmware at any time.
 
-For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W LR2021 board. However things my change over the time...<br>
-If you have issues with bringing up your new LilyGO&#174; T-Beam 1W LR2021 or just not happy with the board - be prepared to execute your Purchase Protection plan.
+For the time being ( May '26 ) there were **no** critical hardware issues reported for current version of the LilyGO&#174; T-Beam 1W2 board. However things my change over the time...<br>
+If you have issues with bringing up your new LilyGO&#174; T-Beam 1W2 or just not happy with the board - be prepared to execute your Purchase Protection plan.
 
 <br>
 
@@ -181,13 +186,13 @@ If you have issues with bringing up your new LilyGO&#174; T-Beam 1W LR2021 or ju
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam 1W **LR2021**&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM-1W_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)
+1|LilyGO&#174;<br>T-Beam 1W2 **LR2021**&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM-1W_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)<br>[AliExpress](https://www.aliexpress.com/item/1005013576418979.html)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
 
 > [!IMPORTANT]  
-> Make sure that you are ordering **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) variant of LilyGO&#174; T-Beam 1W device.<br>
+> Make sure that you are ordering **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) variant of LilyGO&#174; T-Beam 1W2 device.<br>
 > Earlier made **SX1262** or **LR1121** variants use previous Semtech radios which are not able to receive ADS-B @ 1090 MHz or UAT @ 978 MHz.
 
 <br>
@@ -221,14 +226,14 @@ Number|Part|Qty|Picture|Source
 > [!IMPORTANT]  
 > **Prime Edition Mk.IV** is currently supported by recent [**Maintenance Update 1.9.3**](https://github.com/lyusupov/SoftRF/releases/tag/1.9.3) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
 
-1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to LilyGO T-Beam 1W** is pre-installed on your board.<br>
+1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to LilyGO T-Beam 1W2** is pre-installed on your board.<br>
 If it is not - take the bootloader from [this location](https://github.com/adafruit/tinyuf2/releases/download/0.36.0/tinyuf2-lilygo_ttgo_tbeam_1w-0.36.0.zip) then use this illustration to install it by yourself. <br>Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#boot-button-function) before flashing.
 
 ![](https://raw.githubusercontent.com/lyusupov/SoftRF/master/documents/images/ham-20.jpg)
 
 <br>
 
-When the bootloader is ready to accept a firmware binary - the **T-Beam 1W** OLED screen looks like that:
+When the bootloader is ready to accept a firmware binary - the **T-Beam 1W2** OLED screen looks like that:
 
 <img width="400" src="https://github.com/user-attachments/assets/6a6f0129-4d42-463a-bcb5-e2c0c876a4d6" />
 
@@ -252,7 +257,7 @@ Description of Web UI settings is located [here](https://github.com/lyusupov/Sof
 <br>
 <br>
 
-868 MHz antenna that comes with the LilyGO&#174; T-Beam 1W LR2021 is quite useful for it's original purpose.
+868 MHz antenna that comes with the LilyGO&#174; T-Beam 1W2 is quite useful for it's original purpose.
 
 > [!TIP]  
 > The factory antenna specs are available [on the LilyGO GitHub page](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/docs/datasheet/T-Beam-1W-Sub1G.pdf)
@@ -330,9 +335,9 @@ The screens are better explained on [this page](https://github.com/lyusupov/Soft
 
 ## Serial port
 
-There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W MCU.
+There is an option to connect an external RS-232C device to UART pins of the LilyGO&#174; T-Beam 1W2 MCU.
 
-Function|LilyGO&#174; T-Beam 1W LR2021|RS-232 adapter
+Function|LilyGO&#174; T-Beam 1W2|RS-232 adapter
 ---|---|--
 Ground|<p align="center">GND</p>|<p align="center">GND</p>
 Power|<p align="center">3V3</p>|<p align="center">VCC</p>
@@ -355,7 +360,7 @@ One can wire an external [I<sup>2</sup>C air pressure sensor](https://github.com
 
 ### Sensor wiring
 
-LilyGO&#174; T-Beam 1W LR2021|BMP280
+LilyGO&#174; T-Beam 1W2|BMP280
 ---|--- 
 GND|<p align="center">GND</p>
 3V3|<p align="center">VCC</p>
@@ -472,7 +477,7 @@ The radar screen is able to show air traffic that comes over two different radio
 <br>
 <br>
 
-## Additional information on T-Beam 1W board
+## Additional information on T-Beam 1W2 board
 
 1. [LilyGO&#174; product info](https://lilygo.cc/en-us/products/t-beam-1w)
 2. Schematics: [V1.1](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/T-Beam_1W_V1.1.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
