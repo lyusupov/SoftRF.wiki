@@ -38,9 +38,8 @@ It is supposed to require minimal skills from a builder to begin with and gives 
 
 <!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_9.jpg?width=400)-->
 <!--![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-BEAM_1W.jpg?width=800)-->
-<img width="800" src="https://ae-pic-a1.aliexpress-media.com/kf/S9b7a0c0358824ba79c387202694864352.jpg" />
-
-<br>
+![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Beam-1W2-LILYGO_9.jpg?width=800)
+<!--<img width="800" src="https://ae-pic-a1.aliexpress-media.com/kf/S9b7a0c0358824ba79c387202694864352.jpg" />-->
 
 **LilyGO&#174; T-Beam 1W2** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
 * sub-1 GHz band
@@ -479,6 +478,6 @@ The radar screen is able to show air traffic that comes over two different radio
 
 ## Additional information on T-Beam 1W2 board
 
-1. [LilyGO&#174; product info](https://lilygo.cc/en-us/products/t-beam-1w)
+1. [LilyGO&#174; product info](https://lilygo.cc/en-us/products/t-beam-1w2)
 2. Schematics: [V1.1](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/master/schematic/T-Beam_1W_V1.1.pdf)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 3. [LilyGO&#174; GitHub](https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series)
