@@ -186,7 +186,7 @@ If you have issues with bringing up your new LilyGO&#174; T-Beam 1W2 or just not
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Beam 1W2 **LR2021**&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM-1W_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)<br>[AliExpress](https://www.aliexpress.com/item/1005013576418979.html)
+1|LilyGO&#174;<br>T-Beam 1W2 **LR2021**&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM-1W_3.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/en-us/products/t-beam-1w)<br>[AliExpress](https://www.aliexpress.com/item/1005013576418979.html)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
