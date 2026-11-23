@@ -125,6 +125,10 @@ Number|Part|Qty|Picture|Source
 [<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 <!--![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Handheld-3.jpg)-->
+<img width="538" src="https://github.com/user-attachments/assets/7e7c0ba1-ccdf-4d33-9d22-b9c9111d7a28" />
+
+<br>
+<br>
 
 Procedure of settings change is explained [on this page](https://github.com/lyusupov/SoftRF/wiki/Badge-settings).
 
