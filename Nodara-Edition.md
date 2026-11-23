@@ -11,6 +11,7 @@
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#settings)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bluetooth-le)
+* [Two seater](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#two-seater)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#display-care)
 <!-- * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#aircrafts-database) -->
 
@@ -183,6 +184,28 @@ This is a list of mobile applications that are known good to operate with the **
 * [SkyTraffic Radar](https://github.com/Adelsdorfer/SkyTraffic_Radar) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 For more information, please, read this [**Bluetooth LE** page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Bluetooth-LE).
+
+## Two seater
+
+One may consider to use [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) as a second traffic display in a multiple seat aircraft.
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-29.jpg" height="543" width="600">
+
+<br>
+<br>
+
+Recommended wireless connection method of the **SkyView** to the **Nodara** is: **Bluetooth LE**<br>
+This is an example of the [**EZ** settings](https://github.com/lyusupov/SoftRF/wiki/SkyView-settings):
+
+<img src="https://github.com/lyusupov/SoftRF/raw/master/documents/images/Badge-30.jpg" height="457" width="300">
+
+<br>
+
+> [!IMPORTANT]  
+> There is only one active Bluetooth LE connection possible.<br>
+> When the [**SkyView EZ**](https://github.com/lyusupov/SoftRF/wiki/SkyView-EZ) is connected to the **Nodara** - you will not be able to use your smartphone app together with the SoftRF unit at the same time.
+
+<br>
 
 <!--## Aircrafts database
 
