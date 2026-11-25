@@ -150,7 +150,7 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 
 * **CONS**
     * no built-in **air pressure**, IMU and magnetometer sensors
-    * uses a budget class GNSS module
+    * uses a budget class GNSS receiver
     * unable to self-charge F550 battery when connected to a USB power source
 
 <!--<img width="400" src="https://github.com/user-attachments/assets/026b5d02-570b-47fc-8091-4658cab66b2d" />-->
