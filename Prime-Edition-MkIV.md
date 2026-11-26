@@ -417,7 +417,12 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 ## Enclosure
 
-3MF / STL files of a 3D printable enclosure are available at these locations:
+<!--3MF / STL files of a 3D printable enclosure are available at these locations:-->
+Since T-Beam 1W2 is a direct successor of 1W product - 
+an enclosure  for the 1W will likely fit 1W2 as well with an exception of 2nd antenna connector.
+
+One can 3D print any of two enclosures below then make a cut appropriate for 2nd antenna with a Dremel tool.
+
 1) [**LilyGO T-Beam 1W Enclosure**](https://www.printables.com/model/1509835-t-beam-1w-enclosure)
 
 <img src="https://media.printables.com/media/prints/1aeaf394-367c-4d17-907f-3f9fc2e6102f/images/11376716_b501a616-3955-4c27-be67-75b740a2c2b3_52d94af8-9c7a-44f8-82dc-b18bee05e050/thumbs/inside/1600x1200/jpg/tbeam_3d_components.webp" width="800">
