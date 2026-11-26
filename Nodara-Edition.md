@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#compatibility-3)
+* [Nodara vs Badge](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#nodara-vs-badge)
 * [Screen pages](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#screen-pages)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bill-of-materials)
@@ -13,6 +14,7 @@
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#two-seater)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#display-care)
+* [Links](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#additional-information-on-radioddity-nodara)
 <!-- * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#aircrafts-database) -->
 
 <br>
@@ -53,6 +55,32 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far.
+
+<br>
+
+## Nodara vs Badge
+
+Edition|[Badge](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)|Nodara&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+---|---|---
+First appearance|2021|2026
+Manufacturer|LilyGO|Radioddity
+SoC|Nordic nRF52840|Nordic nRF52840
+QSPI flash memory|2 MB|4 MB
+sub-1GHz radio|Semtech SX1262|Semtech SX1262
+sub-1GHz antenna|external, SMA|external, SMA
+NFC antenna|internal, PCB|
+Battery|Li-Ion<br>850 mAh- T-Echo<br>2400 mAh - Plus|Li-Ion 2500 mA
+GNSS receiver|HZM AT6558|HZM AT6558
+Display|1.54" e-Paper **with backlight**|2.13" e-Paper
+USB|2.0 device|2.0 device
+LEDs|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|red, green, blue
+Buzzer|1 pc.- Plus|
+Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|
+Expansion|[power and GPIO adapter&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|
+Water and dust<br>resistance||[IP67](https://en.wikipedia.org/wiki/IP_code)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+Certificates|[FCC](https://fccid.io/2ASYE-T-ECHO)&nbsp;&nbsp;[CE](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ECHO-CE.pdf?v=1678678124)|TBD
+
+<br>
 
 ## Screen pages
 
@@ -226,4 +254,9 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 For e-Paper display care recommendations, please, read [this page](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Display-care).
 
 <br>
+
+## Additional information on Radioddity Nodara
+
+1. [User Manual](https://radioddity.s3.amazonaws.com/Radioddity_Nodara_User_Manual_EN_20261014.pdf)
+
 
