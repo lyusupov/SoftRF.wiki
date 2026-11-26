@@ -4,6 +4,7 @@
 <br>
 
 * [Compatibility](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#compatibility-3)
+* [ADS-B Out remark](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-out-remark)
 * [Display brightness](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#display-brightness)
 * [AMOLED vs TFT](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#amoled-vs-tft)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#disclaimer)
@@ -18,10 +19,10 @@
 * [Buttons](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#buttons)
 * [Voice traffic alerts](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#voice-traffic-alerts)
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
-* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 * [Ethernet](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ethernet)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
+<!--* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)-->
 
 <br>
 
@@ -33,8 +34,20 @@ The **Concorde** is a synergy of two leading edge technologies in one portable u
 
 It is supposed to require minimal skills from a user to begin with and gives an opportunity to evaluate if the SoftRF technology is appropriate for your needs.<br>
 <br>
-The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price ( 100+ USD ).<br>
+The **Concorde** is based on third-party's hardware - [**LilyGO&#174; T-Display P4**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#required) **LR2021 AMOLED** product, which is available for direct purchase from manufacturer at more or less reasonable price ( 100+ USD ).<br>
 <img src="https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_1.jpg" width="600">
+
+**LilyGO&#174; T-Display P4** uses the most recent and advanced Semtech [**LR2021**](https://www.semtech.com/products/wireless-rf/lora-plus/lr2021) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) multi-band radio on the market
+* sub-1 GHz band
+* 2.1 GHz [S-band](https://en.wikipedia.org/wiki/S_band) 
+* 2.4 GHz ISM band
+* OOK modem @ 2 MBPS - [**ADS-B ES @ 1090 MHz**](https://github.com/lyusupov/SoftRF/wiki/SoftRF-LoRa-module#ads-b)  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+* FSK modem @ 1041 KBPS - **ADS-B UAT @ 978 MHz**  ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
+<img width="300" src="https://github.com/user-attachments/assets/3c6ccbb3-f5c8-40d4-8d4f-97f254246318" />
+
+<br>
+<br>
 
 ## Compatibility <sup>1</sup>
 Type|Protocol|FLARM|OGN tracker|PilotAware|Skytraxx|SoftRF
@@ -45,6 +58,7 @@ Radio|FLARM AIR V7|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/
 &nbsp;|<p align="center">FANET+</p>||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">SRD&nbsp;860<br>ADS-L</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_yellow_32.png)</p>
 &nbsp;|<p align="center">1090&nbsp;ES<br>ADS-B</p>|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)<sup>2</sup></p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)<sup>2</sup></p>
+&nbsp;|<p align="center">978&nbsp;UAT<br>ADS-B</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)<sup>2</sup></p>
 Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|Garmin GDL90|||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
 &nbsp;|<p align="center">Dump1090 &nbsp;</p>|||||<p align="center">![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/check-mark_32.png)</p>
@@ -54,7 +68,22 @@ Data|FLARM NMEA|<p align="center">![](https://github.com/lyusupov/SoftRF/raw/mas
 and statement "**fully compatible**".<br>
 &nbsp;&nbsp;&nbsp;&nbsp; SoftRF implements only a reasonable minimum of the protocols specs.
 No "bells and whistles" so far ;<br>
-<sup>2</sup> - Receive of traffic 'downlink' frames only. Companion [**ADS-B receiver**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver) device is required<br>
+<sup>2</sup> - Reception of traffic 'downlink' frames only.
+<!--<sup>2</sup> - Receive of traffic 'downlink' frames only. Companion [**ADS-B receiver**](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver) device is required<br>-->
+
+<br>
+
+## ADS-B Out remark
+
+No doubts that an amateur-built non-certified low-cost ADS-B transponder is possible.<br>
+It was shown to public by our own "proof-of-concept" study for :
+- 1090 ES (["ADSB-Out" GitHub project](https://github.com/lyusupov/ADSB-Out)) in 2017, and
+- 978 UAT (["UAT-test-signal" GitHub project](https://github.com/lyusupov/UAT-test-signal)) in 2018 .
+
+However, as a certified and instrument rated pilot with 20+ years of experience, in no way I will give a tool for every looser in the world, all he/she can afford is to spend 100+ USD for the **LilyGO&#174; T-Display P4 LR2021**, to abuse the ADS-B technology and compromise my own flight safety and flight safety of every other air law abiding pilot.
+
+SoftRF firmware does intentionally exclude every possibilities to transmit anything on 1090 _( or 978 )_ MHz radio frequency.<br>
+Any attempt to contribute the transmit feature into SoftRF from aside will be blocked at very early stage.
 
 <br>
 
@@ -98,11 +127,11 @@ In general a lot of Chinese DIY electronics manufacturers are known to behave th
 * they may arbitrary change schematics and electronic components from one batch to the next one.
 
 Author of SoftRF firmware:
-* will reject any hardware related claims associated with LilyGO&#174; T-Display P4 AMOLED product. Ask for support from seller or manufacturer ;
-* reserves the right to suspend or terminate support of LilyGO&#174; T-Display P4 AMOLED in the firmware at any time.
+* will reject any hardware related claims associated with LilyGO&#174; T-Display P4 LR2021 AMOLED product. Ask for support from seller or manufacturer ;
+* reserves the right to suspend or terminate support of LilyGO&#174; T-Display P4 LR2021 AMOLED in the firmware at any time.
 
 For the time being ( Feb'26 ) there were **no** critical hardware issues reported for current version of the T-Display P4 product. However things my change over the time...<br>
-If you have issues with bringing up your new LilyGO&#174; T-Display P4 AMOLED or just not happy with the product - be prepared to execute your Purchase Protection plan.
+If you have issues with bringing up your new LilyGO&#174; T-Display P4 LR2021 AMOLED or just not happy with the product - be prepared to execute your Purchase Protection plan.
 
 <br>
 
@@ -112,10 +141,16 @@ If you have issues with bringing up your new LilyGO&#174; T-Display P4 AMOLED or
 
 Number|Part|Qty|Picture|Source
 ---|---|---|---|--- 
-1|LilyGO&#174;<br>T-Display P4<br>AMOLED&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)<br>[AliExpress](https://www.aliexpress.com/item/1005011923191044.html)
+1|LilyGO&#174;<br>T-Display P4<br>**LR2021**<br>AMOLED&nbsp;<sup>3</sup>|1|![](https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg)|[LilyGO&nbsp;Store](https://lilygo.cc/products/t-display-p4)<br>[AliExpress](https://www.aliexpress.com/item/1005011923191044.html)
 
 <sup>3</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **KR**, **IL**.<br>
+
+> [!IMPORTANT]  
+> Make sure that you are ordering **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) variant of LilyGO&#174; T-Display P4 device.<br>
+> Earlier made **SX1262** or **LR1121** variants use previous Semtech radios which are not able to receive ADS-B @ 1090 MHz or UAT @ 978 MHz.
+
+<br>
 
 ### Recommended
 
@@ -134,6 +169,7 @@ Number|Part|Qty|Picture|Source
 ---|---|---|---|---
 4|SMA female to MMCX male adapter|1|![](https://github.com/user-attachments/assets/a8e0803a-d0bf-4e94-a735-42c7c97c545d)|[AliExpress](https://www.aliexpress.com/item/1005003394135716.html)<br>
 5|Antenna <br>868 MHz <sup>4</sup>|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[EBay](http://www.ebay.com/itm/868mhz-antenna-868-mhz-WHIP-ANTENNA-Ham-Radio-long-range-transceiver-RF-Solution-/262595176897)<br>[AliExpress 1](https://www.aliexpress.com/item/868MHz-whip-wireless-antenna-RF-Solution-antenna-SMA-Male-1pcs/32811207766.html)&nbsp;[2](https://www.aliexpress.com/item/Antenna-868-Mhz-3dbi-Rubber-antenna-with-SMA-Plug-straight-connector/1553321879.html)
+6|Antenna <br>1090 MHz|1|![](https://github.com/lyusupov/SoftRF/blob/master/documents/images/bom/ant1.jpg)|[AliExpress](https://www.aliexpress.com/item/1005010562378335.html)
 
 <sup>4</sup> - **868 MHz** variant is applicable for these world regions: **EU**, **RU**, **NZ**, **SA**, **IN** ;<br>
 &nbsp;&nbsp;&nbsp;&nbsp; **915 MHz** - **US**, **CA**, **AU**, **IL**, **KR** ;<br>
@@ -270,7 +306,7 @@ For details, please, read this [**Aircrafts database** page](https://github.com/
 
 <br>
 
-## ADS-B receiver
+<!--## ADS-B receiver
 
 An RTL-SDR USB dongle is a companion device for **Concorde Edition** that helps to receive ADS-B traffic at 1090 MHz.
 
@@ -290,7 +326,7 @@ WebUI of the **Concorde** has a status line dedicated to the RTL-SDR feature.
 > 1. There is a USB Type-A port hardware design limitation of the LilyGO&#174; T-Display P4 Version 1.0 - the port can supply power to connected USB device only when an external 5 Volt input power is fed over Type-C connector ;
 > 2. Hot plug of an RTL-SDR dongle is **not supported** at this time.
 
-<br>
+<br>-->
 
 ## Ethernet
 
