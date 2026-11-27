@@ -9,7 +9,7 @@
 * [Prime Mark IV vs Mark III and II](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#prime-mark-iv-vs-mark-iii-and-ii)
 * [Disclaimer](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#disclaimer)
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#bill-of-materials)
-    * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required)
+    * [Required](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#required) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/updated-icon.gif)
     * [Recommended](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#recommended)
     * [Optional](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#quick-start)
