@@ -70,9 +70,9 @@ QSPI flash memory|2 MB|4 MB
 sub-1GHz radio|Semtech SX1262|Semtech SX1262
 sub-1GHz antenna|external, SMA|external, SMA
 NFC antenna|internal, PCB|
-Battery|Li-Ion<br>850 mAh- T-Echo<br>2400 mAh - Plus|Li-Ion 2500 mA
+Battery|Li-Ion<br>850 mAh- T-Echo<br>2400 mAh - Plus|Li-Ion 2500 mA&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 GNSS receiver|HZM AT6558|HZM AT6558
-Display|1.54" e-Paper **with backlight**|2.13" e-Paper
+Display|1.54" e-Paper **with backlight**|2.13" e-Paper&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
 USB|2.0 device|2.0 device
 LEDs|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|red, green, blue
 Buzzer|1 pc.- Plus only|
