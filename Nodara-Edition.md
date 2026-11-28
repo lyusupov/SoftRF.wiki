@@ -1,4 +1,5 @@
-<img src="https://www.radioddity.com/cdn/shop/files/Radioddity_Nodara_Meshtastic_Radio_Blue_Front_Angle_01_resize.webp" width="800">
+<!--<img src="https://www.radioddity.com/cdn/shop/files/Radioddity_Nodara_Meshtastic_Radio_Blue_Front_Angle_01_resize.webp" width="800">-->
+<img width="800" src="https://github.com/user-attachments/assets/2b294673-cc8a-449c-8f83-0abbb2995a90" />
 
 <br>
 <br>
@@ -74,7 +75,7 @@ GNSS receiver|HZM AT6558|HZM AT6558
 Display|1.54" e-Paper **with backlight**|2.13" e-Paper
 USB|2.0 device|2.0 device
 LEDs|`visible` - red, green, blue<br>`obscured` - CHARGE, GNSS PPS|red, green, blue
-Buzzer|1 pc.- Plus|
+Buzzer|1 pc.- Plus only|
 Sensors|touch<br>air pressure Bosch BME280&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>_optional_ TDK MPU-9250 IMU<br>_optional_ [TDK ICM-20948 IMU](https://lilygo.cc/products/t-icm-20948)<br>_optional_ [Bosch &nbsp;&nbsp; BHI260 IMU](https://lilygo.cc/products/t-bhi260ap)|
 Expansion|[power and GPIO adapter&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)](https://github.com/lyusupov/SoftRF/wiki/Badge-Edition.-Expansion-module)|
 Water and dust<br>resistance||[IP67](https://en.wikipedia.org/wiki/IP_code)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
