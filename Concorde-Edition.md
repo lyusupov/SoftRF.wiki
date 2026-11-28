@@ -148,7 +148,7 @@ Number|Part|Qty|Picture|Source
 
 > [!IMPORTANT]  
 > Make sure that you are ordering **LR2021** ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) variant of LilyGO&#174; T-Display P4 device.<br>
-> Earlier made **SX1262** or **LR1121** variants use previous Semtech radios which are not able to receive ADS-B @ 1090 MHz or UAT @ 978 MHz.
+> Earlier made **SX1262** variant uses previous Semtech radio which is not able to receive ADS-B @ 1090 MHz or UAT @ 978 MHz.
 
 <br>
 
