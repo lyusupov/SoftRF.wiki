@@ -71,8 +71,10 @@ and statement "**fully compatible**".<br>
 No "bells and whistles" so far.<br>
 <sup>2</sup> - Reception of traffic 'downlink' frames only.
 
+<!--
 > [!IMPORTANT]
 > For the time being, in order to use **UAT** @ 978 MHz receive feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by him/herself.<br>
+-->
 
 <br>
 
@@ -184,8 +186,10 @@ Number|Part|Qty|Picture|Source
 
 ## Quick start
 
+<!--
 > [!IMPORTANT]  
 > **Card Edition Mk.III** is currently supported by recent [**Maintenance Update 1.9.2**](https://github.com/lyusupov/SoftRF/releases/tag/1.9.2) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+-->
 
 Use [**these instructions**](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-Mark-III.-Quick-start) to start operating with your delivered **Card Mk.III** device.<br>
 
@@ -341,8 +345,10 @@ One can consider it as an evidence that **Card Mk.3** built-in antenna is usable
 
 ## UAT receive example
 
+<!--
 > [!IMPORTANT]
 > For the time being, in order to use the **UAT** feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#nrf52840) by him/herself.<br>
+-->
 
 Choose **UAT** radio protocol first, then store this setting.
 
