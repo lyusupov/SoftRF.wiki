@@ -75,8 +75,10 @@ and statement "**fully compatible**".<br>
 No "bells and whistles" so far.<br>
 <sup>2</sup> - Reception of traffic 'downlink' frames only.
 
+<!--
 > [!IMPORTANT]
 > For the time being, in order to use **UAT** @ 978 MHz receive feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+-->
 
 <br>
 
@@ -161,8 +163,10 @@ New **Prime Edition Mark IV** ![](https://github.com/lyusupov/SoftRF/raw/master/
 > to continue operate this device in the same way as before <br>
 > while dedicating [**Prime Mark IV**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg) for the purpose of **ADS-B**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) or **UAT**&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg) receive, when necessary.
 
+<!--
 > [!IMPORTANT]
 > For the time being, in order to use the **UAT** feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+-->
 
 <br>
 
@@ -222,8 +226,10 @@ Number|Part|Qty|Picture|Source
 > For the time being, users of **Prime Edition Mk.IV** should [**build the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by themselves.
 -->
 
+<!--
 > [!IMPORTANT]  
 > **Prime Edition Mk.IV** is currently supported by recent [**Maintenance Update 1.9.3**](https://github.com/lyusupov/SoftRF/releases/tag/1.9.3) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)  only.
+-->
 
 1. Make sure that [**TinyUF2** bootloader](https://github.com/adafruit/tinyuf2/releases) **specific to LilyGO T-Beam 1W2** is pre-installed on your board.<br>
 If it is not - take the bootloader from [this location](https://github.com/adafruit/tinyuf2/releases/download/0.36.0/tinyuf2-lilygo_ttgo_tbeam_1w-0.36.0.zip) then use this illustration to install it by yourself. <br>Put ESP32-S3 into [**Service Mode**](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#boot-button-function) before flashing.
