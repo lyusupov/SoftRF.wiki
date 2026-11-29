@@ -265,10 +265,21 @@ The radio has been initialized by SoftRF firmware and is able to receive ADS-B E
 <br>
 <br>
 
+One can access to **Prime Mark II** "raw" ADS-B air traffic data by means of the WebUI.<br>
+Open this URL up in a browser: http://192.168.1.1/modes
+
+<br>
+<img width="600" src="https://github.com/user-attachments/assets/4afc0fe1-25be-40a0-ba7e-a63998415079" />
+
+<br>
+<br>
+
 Apply this protocol setting to select **ADS-B UAT @ 978 MHz**.
 
+<!--
 > [!IMPORTANT]
 > For the time being, in order to use **UAT** @ 978 MHz receive feature - one should [**build and install the SoftRF firmware binary**](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/source#esp32) by him/herself.<br>
+-->
 
 <br>
 
