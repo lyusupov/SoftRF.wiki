@@ -21,6 +21,7 @@
 * [Aircrafts database](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#aircrafts-database)
 * [Ethernet](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ethernet)
 * [Battery life](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#battery-life)
+* [ADS-B Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-troubleshooting)
 * [Links](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#additional-information-on-t-display-p4)
 <!--* [ADS-B receiver](https://github.com/lyusupov/SoftRF/wiki/Concorde-Edition#ads-b-receiver)&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)-->
 
@@ -346,6 +347,17 @@ Off|<p align="center">0 mA</p>|<p align="center">0 mA</p>
 
 Operating time from a full charge depends on your actual battery capacity.
 
+<br>
+
+## ADS-B Troubleshooting
+
+One can access to **Concorde** "raw" ADS-B air traffic data by means of the WebUI.<br>
+Open this URL up in a browser: http://192.168.1.1/modes
+
+<br>
+<img width="600" src="https://github.com/user-attachments/assets/4afc0fe1-25be-40a0-ba7e-a63998415079" />
+
+<br>
 <br>
 
 ## Additional information on T-Display P4
