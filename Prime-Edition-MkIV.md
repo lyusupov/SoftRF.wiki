@@ -24,6 +24,7 @@
 * [Enclosure](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#enclosure)
 * [Optional equipment](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#optional-equipment)
 * [Use of multiple SoftRF units](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#use-of-multiple-softrf-units)
+* [ADS-B Troubleshooting](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#ads-b-troubleshooting)
 * [Useful links](https://github.com/lyusupov/SoftRF/wiki/Prime-Edition-MkIV#additional-information-on-t-beam-1w2-board) 
 
 <br>
@@ -486,6 +487,18 @@ The picture below indicates that two proper NMEA flows are accepted by XCSoar as
 The radar screen is able to show air traffic that comes over two different radio protocols
 
 <img width="600" src="https://github.com/user-attachments/assets/87ad771c-e039-462b-b6ac-c9b8cf4b0bd2" />
+
+<br>
+<br>
+<br>
+
+## ADS-B Troubleshooting
+
+One can access to **Prime Mark IV** "raw" ADS-B air traffic data by means of the WebUI.<br>
+Open this URL up in a browser: http://192.168.1.1/modes
+
+<br>
+<img width="600" src="https://github.com/user-attachments/assets/4afc0fe1-25be-40a0-ba7e-a63998415079" />
 
 <br>
 <br>
