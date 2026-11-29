@@ -12,6 +12,7 @@
     * [Required](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#required)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#settings)
+* [Buttons](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#buttons)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#bluetooth-le)
 * [Two seater](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#two-seater)
 * [Display care](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#display-care)
@@ -151,7 +152,7 @@ Number|Part|Qty|Picture|Source
 
 ## Settings
 
-[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600" height="444">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
+[<img src="https://github.com/lyusupov/SoftRF/blob/master/documents/images/SoftRF_Tool-7.jpg" width="600">](https://github.com/lyusupov/SoftRF/wiki/SoftRF-Configuration-Tool)
 
 <!--![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Handheld-3.jpg)-->
 <img width="538" src="https://github.com/user-attachments/assets/7e7c0ba1-ccdf-4d33-9d22-b9c9111d7a28" />
@@ -172,6 +173,25 @@ e-Paper UI settings description is located [there](https://github.com/lyusupov/S
 If you are an application developer and you think about to add the **Nodara** configuration menu into your software, please, use:
 * [C/C++ header file](https://github.com/lyusupov/SoftRF/blob/master/software/app/interface/SoftRF.h) and
 * [example of usage](https://github.com/lyusupov/SoftRF/blob/master/software/firmware/source/SkyWatch/NMEAHelper.cpp#L467) (in **SkyWatch**)
+
+<br>
+
+## Buttons
+
+<img src="https://www.radioddity.com/cdn/shop/files/Radioddity_Nodara_Meshtastic_Radio_Blue_Port_Edge_resize.webp" width="400">
+
+### Power button
+
+When unit is in **Off**:<br>
+- press and keep holding Power button up to 5 seconds to turn the unit **On**.
+
+When unit is **On**:<br>
+- press and keep holding Power button up to 5 seconds to turn the unit **Off**.
+
+### Button A
+
+When unit is **On**:<br>
+- press and release button A to cycle between the [**Screen Pages**](https://github.com/lyusupov/SoftRF/wiki/Nodara-Edition#screen-pages)
 
 <br>
 
