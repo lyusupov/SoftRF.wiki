@@ -1,5 +1,5 @@
 <!--![](https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM-1W_8.jpg?width=600)-->
-![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime4-1.jpg)
+![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/Prime4-3.jpg)
 
 <br>
 
