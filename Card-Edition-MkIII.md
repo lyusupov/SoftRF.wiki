@@ -13,7 +13,7 @@
 * [Bill of materials](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bill-of-materials)
 * [Quick start](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#quick-start)
 * [Settings](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#settings)
-* [LED](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#led)
+* [LEDs](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#leds)
 * [Buzzer](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#buzzer)
 * [Button](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#button)
 * [Bluetooth LE](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le)
@@ -231,10 +231,13 @@ If you are an application developer and you think about to add the **Card Mk.III
 
 <br>
 
-## LED
+## LEDs
 
-Green LED indicates unit power on status.<br>
-Flashing green LED indicates low battery charge level.
+**Green** LED indicates the unit power on status.<br>
+Flashing **green** LED indicates low battery charge level.
+
+Flashing **Blue** LED indicates that the device is looking for a [Bluetooth connection](https://github.com/lyusupov/SoftRF/wiki/Card-Edition-MkIII#bluetooth-le) _( with any smartphone or tablet )_.<br>
+Steady **Blue** LED indicates that the Bluetooth connection is established.
 
 ## Buzzer
 
