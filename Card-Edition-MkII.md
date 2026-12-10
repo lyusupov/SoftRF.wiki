@@ -93,7 +93,7 @@ USB|2.0 device|2.0 device
 LED|green|3 pcs. RGB
 Button(s)|1 pc.|3 pcs.
 Buzzer|1 pc.|1 pc.
-Audio||MAX98357 I2S DAC/AMP<br>1W speaker<br>MP34DT05  MEMS microphone
+Audio||MAX98357 I2S DAC/AMP&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>1W speaker&nbsp;![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)<br>MP34DT05  MEMS microphone
 Sensors|QMA6100P accelerometer<br>light<br>temperature|TDK InvenSense ICM-20948 IMU
 Water and dust<br>resistance|[IP65](https://en.wikipedia.org/wiki/IP_code)|[IP66](https://en.wikipedia.org/wiki/IP_code)
 Certificates|[FCC](https://fcc.report/FCC-ID/Z4T-T1000-E)&nbsp;&nbsp;[CE](https://files.seeedstudio.com/Seeed_Certificate/documents_certificate/114993369-CE.pdf)|pending
